@@ -35,6 +35,7 @@ library
                       Lainbit.Mobile.Model
                       Lainbit.Mobile.Notebook
                       Lainbit.Mobile.Pieces
+                      Lainbit.Mobile.Planning
                       Lainbit.Mobile.Practice
                       Lainbit.Mobile.Rehearsal
                       Lainbit.Mobile.Rich

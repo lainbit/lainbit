@@ -19,13 +19,12 @@ module Lainbit.Mobile.Screen.Exam.Desk
   , spentOn
   ) where
 
-import Data.List (find, sort)
+import Data.List (find)
 import Data.Map.Strict qualified as Map
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Data.Time.Calendar (Day, fromGregorian, gregorianMonthLength, toGregorian)
-import Lainbit.Calendar (monthName)
+import Data.Time.Calendar (Day)
 import Lainbit.Exam
   ( Board (..)
   , Change (..)
@@ -231,13 +230,15 @@ logo board across down =
         Just file -> image [keyed "mark", wide, tall, contain, padding 5 8 5 8] ("exams/" <> file <> ".png")
         Nothing ->
           row
-            [keyed "bubbles", hug, place Middle Middle, gap 6]
+            [keyed "bubbles", hug, place Middle Middle, gap (dot * 0.57)]
             [ column
-                ([keyed (number index), if index == 1 then fill foreground else stroke 2 foreground] <> circle 11)
+                ([keyed (number index), if index == 1 then fill foreground else stroke 2 foreground] <> circle dot)
                 []
             | index <- [0 :: Int .. 2]
             ]
     ]
+  where
+    dot = (across - 16) * 0.218
 
 fileOf :: Board -> Maybe Text
 fileOf = \case
@@ -271,32 +272,12 @@ examMenu model choice at = menu model End 220 at $ case choice of
      in [ entry (number minutes) (spentOn minutes) (minutes == now) (Spend weekday minutes)
         | minutes <-
             Set.toList
-              (Set.insert now (Set.fromList [0, 15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 480]))
+              (Set.insert now (Set.fromList Exam.levels))
         ]
   Importance track ->
     [ entry name name (Exam.weightOf model.exam track == weight) (Weigh track weight)
     | (weight, name) <- [(Priority, "Priorizar"), (Normal, "Normal"), (Excluded, "Fora do plano")]
     ]
-  DayOf board day ->
-    let (year, month, date) = toGregorian day
-     in [ entry (number n) (number n) (n == date) (Schedule board (Just (fromGregorian year month n)))
-        | n <- [1 .. gregorianMonthLength year month]
-        ]
-  MonthOf board day ->
-    let (year, month, date) = toGregorian day
-     in [ entry (number n) (monthName n) (n == month) (Schedule board (Just (fromGregorian year n date)))
-        | n <- [1 .. 12]
-        ]
-  YearOf board day ->
-    let (year, month, date) = toGregorian day
-        (thisYear, _, _) = toGregorian model.today
-     in [ entry
-            (T.pack (show n))
-            (T.pack (show n))
-            (n == year)
-            (Schedule board (Just (fromGregorian n month date)))
-        | n <- sort ([year | year `notElem` [thisYear .. thisYear + 3]] <> [thisYear .. thisYear + 3])
-        ]
   AboutTopic -> []
   AboutPaper _ -> []
   Grading _ _ -> []

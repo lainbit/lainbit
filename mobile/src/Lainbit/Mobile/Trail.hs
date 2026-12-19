@@ -19,7 +19,7 @@ import Lainbit.Mobile.Screen.Course (course)
 import Lainbit.Mobile.Screen.Customize (customize)
 import Lainbit.Mobile.Screen.Discipline (discipline)
 import Lainbit.Mobile.Screen.Drawer (drawer, pageOptions)
-import Lainbit.Mobile.Screen.Exam (exam)
+import Lainbit.Mobile.Screen.Exam (exam, shownAt)
 import Lainbit.Mobile.Screen.Exam.Dates (warningMenu)
 import Lainbit.Mobile.Screen.Exam.Desk (examMenu)
 import Lainbit.Mobile.Screen.Exam.Essay (gradeMenu)
@@ -150,7 +150,7 @@ view model =
       Discipline slug -> "topic-" <> slug
       Projects -> "projects"
       Review -> "review"
-      Vestibular corner' -> "exam-" <> T.pack (show corner')
+      Vestibular corner' -> "exam-" <> T.pack (show (shownAt model corner'))
 
 shortWindow :: Double
 shortWindow = 480

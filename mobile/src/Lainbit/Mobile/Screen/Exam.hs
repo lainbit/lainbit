@@ -1,8 +1,9 @@
 module Lainbit.Mobile.Screen.Exam
   ( exam
+  , shownAt
   ) where
 
-import Data.Maybe (isJust)
+import Data.Maybe (isNothing)
 import Lainbit.Exam (Plan (..))
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Screen.Exam.Dates (dates)
@@ -20,7 +21,7 @@ import Lainbit.Mobile.Screen.Exam.Week (weekPlan)
 import Native.View
 
 exam :: Model -> Corner -> View Msg
-exam model = \case
+exam model corner' = case shownAt model corner' of
   Subjects -> subjectList model
   Essays -> essays model
   Composing wanted -> composing model wanted
@@ -30,8 +31,11 @@ exam model = \case
   Questions -> questions model
   Sisu -> sisu model
   Dates -> dates model
-  Today | isPlanned -> todayPlan model
-  Week | isPlanned -> weekPlan model
-  _ -> setup model
-  where
-    isPlanned = isJust model.exam.started
+  Today -> todayPlan model
+  Week -> weekPlan model
+  Setup -> setup model
+
+shownAt :: Model -> Corner -> Corner
+shownAt model corner'
+  | isNothing model.exam.started, corner' `elem` [Today, Week] = Setup
+  | otherwise = corner'

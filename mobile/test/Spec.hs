@@ -45,6 +45,7 @@ import Lainbit.Mobile.Model
   , propertiesOf
   )
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Planning qualified as Planning
 import Lainbit.Mobile.Practice
   ( Practice (..)
   , Round (..)
@@ -738,21 +739,49 @@ main = hspec $ do
         offers texts model = all (`elem` keysIn (app.view model)) texts
     it "asks for a plan first and then opens the day" $ do
       asked' <- steps [Tab (Vestibular Today)]
-      offers ["exam-setup", "ready"] asked' `shouldBe` True
+      offers ["exam-setup", "exam-Setup", "ready"] asked' `shouldBe` True
       ready <- planned
       ready.screens `shouldBe` [Vestibular Today]
-      offers ["exam-today", "strip"] ready `shouldBe` True
+      offers ["exam-today", "exam-Today", "strip"] ready `shouldBe` True
       ready.exam.started `shouldSatisfy` isJust
-    it "chooses a date, the time of a day and what matters" $ do
-      let at = Contact 0 300 400
-          day = fromGregorian 2030 11 3
-      opened <- steps [Tab (Vestibular Setup), Choose (ExamMenu (Hours 0) at)]
+    it "chooses the time of a day from the week" $ do
+      opened <- steps [Tab (Vestibular Setup), Choose (ExamMenu (Hours 0) (Contact 0 300 400))]
       offers ["menu"] opened `shouldBe` True
       chosen <- app.update (Replan (Exam.Spend 0 180)) opened
       offers ["menu"] chosen `shouldBe` False
       take 1 chosen.exam.week `shouldBe` [180]
-      dated <- app.update (Replan (Exam.Schedule Exam.Inep (Just day))) chosen
-      offers ["pieces"] dated `shouldBe` True
+    it "marks the day of an exam on its calendar" $ do
+      let day = fromGregorian 2030 11 3
+          onSetup msgs = steps (Tab (Vestibular Setup) : msgs)
+          datesOf model = map (.date) model.exam.exams
+      opened <- onSetup [Arranging (Planning.Unfolding Exam.Inep)]
+      offers ["planner", "calendar"] opened `shouldBe` True
+      offers ["unmark"] opened `shouldBe` False
+      dated <- app.update (Replan (Exam.Schedule Exam.Inep (Just day))) opened
+      datesOf dated `shouldBe` [Just day]
+      offers ["planner"] dated `shouldBe` False
+      again <- app.update (Arranging (Planning.Unfolding Exam.Inep)) dated
+      again.planning.month `shouldBe` day
+      offers ["unmark"] again `shouldBe` True
+    it "never goes without an exam" $ do
+      let toggle board = Replan (Exam.Enrol board)
+          boardsOf model = map (.board) model.exam.exams
+      stuck <- steps [Tab (Vestibular Setup), toggle Exam.Inep]
+      boardsOf stuck `shouldBe` [Exam.Inep]
+      offers ["stuck"] stuck `shouldBe` True
+      both <- app.update (toggle Exam.Fuvest) stuck
+      offers ["stuck"] both `shouldBe` False
+      swapped <- app.update (toggle Exam.Inep) both
+      boardsOf swapped `shouldBe` [Exam.Fuvest]
+    it "opens the week day by day only when asked" $ do
+      plain <- steps [Tab (Vestibular Setup)]
+      offers ["week"] plain `shouldBe` False
+      custom <- app.update (Arranging Planning.DayByDay) plain
+      offers ["week"] custom `shouldBe` True
+      same <- app.update (Replan (Exam.Spend 0 90)) custom
+      offers ["week"] same `shouldBe` True
+      rhythmic <- app.update (Replan (Exam.Rhythm Exam.blank.week)) same
+      offers ["week"] rhythmic `shouldBe` False
     it "skips a subject already known and takes it back" $ do
       let topic = head' (Exam.topicsIn Exam.blank Writing)
           finished model = Exam.isFinished model.progress topic

@@ -28,6 +28,7 @@ import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Planning (arranged, noticed, unplanned)
 import Lainbit.Mobile.Practice
   ( Practice (..)
   , Training (Carding, Focusing, Reply)
@@ -97,7 +98,9 @@ update device msg model = case msg of
           Exam.Forget _ -> True
           _ -> maybe False isNew item
     replanned <-
-      replanning (Exam.revised today model.progress change) model {choosing = Nothing}
+      replanning
+        (Exam.revised today model.progress change)
+        model {choosing = Nothing, planning = noticed model.exam change model.planning}
     case item >>= \one -> Exam.studied today one model.exam model.progress of
       Just (topic, reached) -> reviseWith replanned topic reached
       Nothing
@@ -189,6 +192,8 @@ update device msg model = case msg of
     replanning
       (dated model.milestones.ahead step)
       model {milestones = walked today step model.milestones, choosing = Nothing}
+  Arranging step ->
+    pure model {planning = arranged model.today model.exam step model.planning}
   StartClock name place minutes -> do
     now <- getCurrentTime
     keepClock (Just (Clock.set name place minutes now)) model
@@ -379,6 +384,7 @@ update device msg model = case msg of
           , rehearsal = rested named.rehearsal
           , admission = relisted named.admission
           , milestones = unopened named.today
+          , planning = unplanned named.today
           }
     reviseWith now topic change = do
       (today, _) <- moment
