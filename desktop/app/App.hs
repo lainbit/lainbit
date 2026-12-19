@@ -175,5 +175,6 @@ perform app effects = do
       act app Session.createLinked
       greet app
     Capture _ _ -> pure ()
+    Dictate _ -> pure ()
     Save _ -> pure ()
   unless (null effects) requestFrame

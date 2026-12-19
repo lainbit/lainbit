@@ -31,6 +31,7 @@ import Lainbit.Picture (Picture (..))
 import Lainbit.Picture qualified as Picture
 import Lainbit.Rich qualified as Rich
 import Lainbit.Search (finds)
+import Lainbit.Sound qualified as Sound
 import Lainbit.Table qualified as Table
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
@@ -111,6 +112,17 @@ spec = do
       length (Editor.choices asking) `shouldBe` 2
       effects `shouldBe` [Save [Block 0 ""], Capture Camera 0]
       contents shot `shouldBe` [Block 0 ""]
+
+    it "a command asks to record on the line of the command" $ do
+      let asking =
+            foldl'
+              (\model msg -> fst (update msg model))
+              (open "hoje" [] []) {captures = True}
+              [Focus 0 0, Type "/falando" 8]
+          (spoken, effects) = update (Choose 0) asking
+      effects `shouldBe` [Save [Block 0 ""], Dictate 0]
+      map (.content) (Editor.screen (fst (update (Attach (Just 0) "![](sound:a1)") spoken))).body
+        `shouldBe` [Editor.Voice (Picture "sound:a1" "")]
 
     it "the caption of a picture is written as one step" $ do
       let captioned = [Caption 0 "a", Caption 0 "a [b]\n"]
@@ -240,6 +252,9 @@ spec = do
         Picture.fromText
         ["veja ![](picture:a1)", "![]()", "![a]b](picture:a1)", "[a](picture:a1)", "![](a b)"]
         `shouldBe` replicate 5 Nothing
+    it "tells a sound from a picture" $
+      map (fmap (.caption) . Sound.fromText) ["![aula](sound:a1)", "![](picture:a1)"]
+        `shouldBe` [Just "aula", Nothing]
     it "is written as it was read" $
       fmap Picture.toText (Picture.fromText "![x](picture:a1)") `shouldBe` Just "![x](picture:a1)"
   describe "Moment" $ do

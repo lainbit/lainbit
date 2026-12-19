@@ -148,6 +148,7 @@ blockView width tone line writing = do
         Prose tokens -> (Prose.proseRuns tone base tokens, 0)
         Code _ source -> ([(base, source)], 0)
         Figure _ -> ([(base, line.source)], 0)
+        Voice _ -> ([(base, line.source)], 0)
         Divider -> ([], 0)
 
     layout runs = do

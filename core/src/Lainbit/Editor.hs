@@ -31,7 +31,7 @@ import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Completion (Insertion (NewPage, Shoot), Item (..), Lens, Match)
+import Lainbit.Completion (Insertion (NewPage, Shoot, Speak), Item (..), Lens, Match)
 import Lainbit.Completion qualified as Completion
 import Lainbit.Document (Caret (..), Doc (..), Edit (..), Place, Row (..), Span)
 import Lainbit.Document qualified as Document
@@ -47,6 +47,7 @@ import Lainbit.Outline (Block (..))
 import Lainbit.Picture (Picture (..))
 import Lainbit.Picture qualified as Picture
 import Lainbit.Properties (Properties)
+import Lainbit.Sound qualified as Sound
 
 data Model = Model
   { history :: History Doc
@@ -134,6 +135,7 @@ data Effect
   | CopyText Text
   | CreatePage
   | Capture Lens Int
+  | Dictate Int
   deriving stock (Show, Eq)
 
 open :: Text -> [Text] -> [Block] -> Model
@@ -184,6 +186,7 @@ choices model = case model.menu of
   where
     offered = \case
       Shoot _ -> model.captures
+      Speak -> model.captures
       _ -> True
 
 selectedSpan :: Model -> Maybe Span
@@ -392,6 +395,7 @@ update msg model = case msg of
           edited (Document.quiz r.rowId (fst (Completion.accept shown.match item.insertion r.text)) doc) model
         NewPage -> (model {menu = Nothing, awaiting = Just (Awaiting r.rowId shown.match)}, [CreatePage])
         Shoot lens -> (<> [Capture lens r.rowId]) <$> accepted shown.match item.insertion r
+        Speak -> (<> [Dictate r.rowId]) <$> accepted shown.match item.insertion r
         insertion -> accepted shown.match insertion r
 
     linkPage :: Text -> Step
@@ -522,6 +526,7 @@ data Content
   = Prose [Token]
   | Code Text Text
   | Figure Picture
+  | Voice Picture
   | Divider
   deriving stock (Show, Eq)
 
@@ -573,6 +578,7 @@ screen model =
     contentOf :: Text -> Content
     contentOf source
       | Just shape <- Format.codeFrame source = Code (T.strip (T.drop 3 shape.opening)) shape.value
+      | Just sound <- Sound.fromText source = Voice sound
       | Just picture <- Picture.fromText source = Figure picture
       | source == "---" = Divider
       | otherwise = Prose (tokenize (Format.body source))
