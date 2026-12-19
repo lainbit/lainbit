@@ -8,12 +8,11 @@ module Lainbit.Mobile.Screen.Review.Flashcard
 import Data.Maybe (listToMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Calendar (titleOf)
 import Lainbit.Flashcard (hidden)
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Tokens
-import Lainbit.Notes (Card (..))
+import Lainbit.Notes (Card (..), PageName)
 import Lainbit.Outline (Block (..))
 import Native.View
 
@@ -63,8 +62,8 @@ flashcard hue picture compact content =
       | compact = (120, [width 116, height 96, margin 12 24 0 0], [padding 118 22 22 22])
       | otherwise = (210, [width 190, height 164, margin 20 24 0 0], [padding 216 24 26 24])
 
-source :: Card -> View Msg
-source card =
+source :: PageName -> Text -> View Msg
+source page name =
   row
     ( [ keyed "source"
       , hug
@@ -73,11 +72,11 @@ source card =
       , gap 6
       , fill (faded paper 0.12)
       ]
-        <> visiting card
+        <> visiting page
     )
     [ icon "page" 16 (faded paper 0.85) [keyed "icon"]
-    , label ([keyed "name", ink (faded paper 0.85), single] <> captionText) (titleOf card.page)
+    , label ([keyed "name", ink (faded paper 0.85), single] <> captionText) name
     ]
 
-visiting :: Card -> [Attr Msg]
-visiting card = [onTap (Open card.page)]
+visiting :: PageName -> [Attr Msg]
+visiting page = [onTap (Open page)]

@@ -26,6 +26,7 @@ import Lainbit.Mobile.Screen.Exam.Essay (gradeMenu)
 import Lainbit.Mobile.Screen.Exam.Mocks (paperMenu)
 import Lainbit.Mobile.Screen.Exam.Questions (topicMenu)
 import Lainbit.Mobile.Screen.Finder (finder)
+import Lainbit.Mobile.Screen.Finish (finish)
 import Lainbit.Mobile.Screen.Journal (journal)
 import Lainbit.Mobile.Screen.Library (atlas, library)
 import Lainbit.Mobile.Screen.Note (customizer, note)
@@ -132,7 +133,7 @@ view model =
           customizer model name
       | not (null writing) = writing
       | isJust model.naming || current == Welcome = []
-      | otherwise = [tabs model current]
+      | otherwise = tabs model current : [finish model topic | Just topic <- [model.concluded]]
     writing = case model.notebook.front of
       Nothing -> []
       Just name -> toolbar model.notebook name : suggestions (Notebook.sheet name model.notebook) name

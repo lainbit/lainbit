@@ -5,6 +5,7 @@ module Lainbit.Mobile.Lessons
   , computing
   , statusOf
   , nextOnPath
+  , nextAfter
   , nextLesson
   , lessonsIn
   , watched
@@ -65,6 +66,13 @@ nextOnPath :: Model -> Maybe Topic
 nextOnPath model = listToMaybe (having Learning <> having Available)
   where
     having status = filter ((== status) . statusOf model) pathTopics
+
+nextAfter :: Model -> Topic -> Maybe Topic
+nextAfter model topic
+  | topic.slug `elem` essentials = nextOnPath model
+  | otherwise = find isFree (Study.after topic <> Study.topicsOf topic.track)
+  where
+    isFree other = statusOf model other `elem` [Available, Learning]
 
 lessonsIn :: Model -> Topic -> [Lesson]
 lessonsIn model topic = concatMap (\s -> s.lessons) (slices model topic)

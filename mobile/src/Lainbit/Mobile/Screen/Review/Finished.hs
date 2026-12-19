@@ -8,6 +8,8 @@ import Data.List (nubBy)
 import Data.Map.Strict qualified as Map
 import Data.Time.Calendar (addDays)
 import Lainbit.Calendar (titleOf)
+import Lainbit.Curriculum (curriculum)
+import Lainbit.Exam qualified as Exam
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
@@ -18,6 +20,7 @@ import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (Card (..), allCards)
 import Lainbit.Progress (Progress (..))
+import Lainbit.Roadmap (Topic (..))
 import Lainbit.Srs (CardState (..), Grade (..))
 import Lainbit.Study qualified as Study
 import Native.View
@@ -71,11 +74,12 @@ finished model =
             <> "."
             <> returning
         )
-    returning = case length (filter returns (allCards model.pages)) of
+    returning = case length (filter returns (allCards model.pages)) + length (filter comesBack curriculum) of
       0 -> " Amanhã nenhum volta."
       1 -> " Amanhã volta 1."
       amount -> " Amanhã voltam " <> number amount <> "."
     returns card = fmap (.due) (Map.lookup card.cardId model.progress.cards) == Just (addDays 1 model.today)
+    comesBack topic = Exam.waitFor model.today topic.slug model.exam == Just 1
     tally =
       column
         [ keyed "tally"
@@ -113,10 +117,10 @@ finished model =
           ]
             <> body 600 16
         )
-    forgotten = nubBy ((==) `on` (.cardId)) [a.card | a <- past, a.grade == Again]
+    forgotten = nubBy ((==) `on` promptKey) [a.prompt | a <- past, a.grade == Again]
 
-missedList :: [Card] -> View Msg
-missedList cards =
+missedList :: [Prompt] -> View Msg
+missedList prompts =
   column
     [keyed "missed", margin 44 0 0 0, gap 8]
     ( label
@@ -127,23 +131,28 @@ missedList cards =
             <> headingText
         )
         "Vale reler"
-        : map reread cards
+        : map reread prompts
     )
   where
-    reread card =
+    reread prompt =
       column
-        ( [ keyed card.cardId
+        ( [ keyed (promptKey prompt)
           , padding 16 20 16 20
           , corner radius.bar
           , gap 8
           , fill panel
           ]
-            <> visiting card
+            <> visiting (pageOf prompt)
         )
-        [ rich ([keyed "front", ink foreground] <> copyText) (runs "body" accent (Format.body card.front))
+        [ rich
+            ([keyed "front", ink foreground] <> copyText)
+            (runs "body" accent (Format.body (frontOf prompt)))
         , row
             [keyed "page", gap 6]
-            ( label ([keyed "name", ink muted] <> controlText) (titleOf card.page)
+            ( label ([keyed "name", ink muted] <> controlText) (titleOf (pageOf prompt))
                 : [icon "arrow" 16 muted [keyed "arrow"]]
             )
         ]
+    frontOf = \case
+      Flash card -> card.front
+      Recollect topic -> topic.title

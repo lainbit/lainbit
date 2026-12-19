@@ -72,6 +72,7 @@ retreating :: Model -> Maybe Msg
 retreating model
   | isJust model.notebook.front || isJust model.naming = Just Rest
   | isJust model.choosing = Just Close
+  | isJust model.concluded = Just Dismiss
   | Just slug <- model.unfolded = Just (Unfold slug)
   | length model.screens > 1 = Just Back
   | otherwise = Nothing
@@ -84,17 +85,34 @@ update device msg model = case msg of
   Pick index -> pure model {session = choosing index model.session}
   Answer grade -> case facing model.session of
     Nothing -> pure model
-    Just card -> do
+    Just (Flash card) -> do
       (today, _) <- moment
-      let answered = graded today grade (Map.lookup card.cardId model.progress.cards) model.session
-      revise model {session = answered} (Progress.recordReview today card.cardId grade)
+      let before = Relearn today card.cardId (Map.lookup card.cardId model.progress.cards)
+      revise
+        model {session = graded grade before model.session}
+        (Progress.recordReview today card.cardId grade)
+    Just (Recollect topic) -> case Map.lookup topic.slug model.exam.kept of
+      Nothing -> pure model
+      Just kept -> do
+        (today, _) <- moment
+        recalled <-
+          replanning
+            (Exam.recall grade today topic.slug)
+            model {session = graded grade (Restore topic.slug kept) model.session}
+        revise recalled (Progress.recordNote today)
   Undo -> case undone model.session of
     Nothing -> pure model
-    Just (answer, session) -> revise model {session} (Progress.undoReview answer.day answer.card.cardId answer.before)
+    Just (answer, session) -> case answer.revert of
+      Relearn day card before -> revise model {session} (Progress.undoReview day card before)
+      Restore slug kept -> replanning (Exam.restore slug kept) model {session}
   LearnMore -> do
     (today, _) <- moment
     revise model (Study.learnMore today) >>= freshen
   Focus deck -> pure model {session = narrowed deck model.session, choosing = Nothing}
+  Settle topic grade -> do
+    (today, _) <- moment
+    replanning (Exam.settleAs grade today topic.slug) model
+  Dismiss -> pure model {concluded = Nothing}
   Know topic -> reviseWith model topic (Exam.known topic model.progress)
   Replan change -> do
     (today, _) <- moment
@@ -290,7 +308,7 @@ update device msg model = case msg of
     pure
       named
         { notebook = Notebook.rest named.notebook
-        , session = begin (Study.planFor named.today named.progress named.pages).queue
+        , session = awaiting named.today named.progress named.exam named.pages
         }
   TurnMonth back -> pure model {monthsBack = max 0 back}
   ShowEarlier -> pure model {earlier = model.earlier + 10}
@@ -440,6 +458,7 @@ update device msg model = case msg of
       pure
         named
           { choosing = Nothing
+          , concluded = Nothing
           , unfolded = Nothing
           , later = False
           , notice = Nothing
@@ -454,7 +473,12 @@ update device msg model = case msg of
     reviseWith now topic change = do
       (today, _) <- moment
       revised <- revise now (Study.changeTopic today topic change)
-      replanning (Exam.wake today revised.progress) revised
+      let wasFinished = Exam.isFinished now.progress topic
+          concluded
+            | not (Exam.isFinished revised.progress topic) = Nothing
+            | wasFinished = now.concluded
+            | otherwise = Just topic
+      replanning (Exam.wake today revised.progress) revised {concluded}
     revise now change = case now.store of
       Nothing -> pure now {progress = change now.progress}
       Just store -> do

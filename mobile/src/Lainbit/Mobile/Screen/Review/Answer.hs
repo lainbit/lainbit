@@ -3,20 +3,23 @@ module Lainbit.Mobile.Screen.Review.Answer
   ) where
 
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isNothing)
-import Data.Text (Text)
-import Data.Time.Calendar (Day, diffDays)
+import Data.Maybe (fromMaybe, isNothing)
+import Data.Time.Calendar (diffDays)
+import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Lessons (itemPage)
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces (lookOf)
 import Lainbit.Mobile.Rich (runs)
 import Lainbit.Mobile.Screen.Review.Flashcard (filledFront)
-import Lainbit.Mobile.Screen.Review.Grade (GradeLook (..), gradeLook)
+import Lainbit.Mobile.Screen.Review.Grade (GradeLook (..), gradeLook, wait)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
+import Lainbit.Mobile.Writing (isWritten, reading)
 import Lainbit.Notes (Card (..))
 import Lainbit.Outline (Block (..))
 import Lainbit.Progress (Progress (..))
+import Lainbit.Roadmap (Topic (..))
 import Lainbit.Srs (CardState (..), Grade (..))
 import Lainbit.Srs qualified as Srs
 import Native.View
@@ -27,21 +30,50 @@ bottomRoom = 112
 stubbornAfter :: Int
 stubbornAfter = 4
 
-answer :: Model -> Card -> View Msg
-answer model card =
+answer :: Model -> Prompt -> View Msg
+answer model prompt =
   column
     [ keyed ("answer-" <> number (length model.session.past))
     , padding 16 0 bottomRoom 0
     , reveal
     ]
-    [ if null told && null advice
+    [ if null told
         then grades 0
-        else
-          panelled ([column [keyed "lines"] (map written told) | not (null told)] <> advice <> [grades 20])
+        else column [keyed "back", pad 20, corner radius.sheet, fill panel] (told <> [grades 20])
     ]
   where
-    panelled = column [keyed "back", pad 20, corner radius.sheet, fill panel]
+    (told, waitAfter) = case prompt of
+      Flash card -> (solved model card, cardWait model card)
+      Recollect topic -> (recollected model topic, topicWait model topic)
+    grades above
+      | missed model.session = askAgain above
+      | otherwise =
+          row
+            [keyed "grades", gap 6, margin above 0 0 0]
+            [ gradeButton grade (waitAfter grade)
+            | grade <- [minBound .. maxBound]
+            , grade /= Again || isNothing (optionsOf prompt)
+            ]
+
+cardWait :: Model -> Card -> Grade -> Int
+cardWait model card grade = fromIntegral (diffDays (Srs.review model.today grade state).due model.today)
+  where
+    state = Map.lookup card.cardId model.progress.cards
+
+topicWait :: Model -> Topic -> Grade -> Int
+topicWait model topic grade =
+  fromMaybe
+    1
+    (Exam.waitFor model.today topic.slug (Exam.recall grade model.today topic.slug model.exam))
+
+solved :: Model -> Card -> [View Msg]
+solved model card =
+  [column [keyed "lines"] (map written told) | not (null told)]
+    <> [stubborn lapses | lapses >= stubbornAfter]
+  where
     told = maybe id (const (drop 1)) (filledFront card) card.back
+    lapses = maybe 0 (.lapses) (Map.lookup card.cardId model.progress.cards)
+    links = (fst (lookOf model card.page)).tone
     written block =
       rich
         ( [ ink foreground
@@ -51,19 +83,36 @@ answer model card =
             <> [leading 32]
         )
         (runs "body" links block.text)
-    links = (fst (lookOf model card.page)).tone
-    state = Map.lookup card.cardId model.progress.cards
-    advice = [stubborn times | let times = maybe 0 (.lapses) state, times >= stubbornAfter]
-    grades above
-      | missed model.session = askAgain above
-      | otherwise =
-          row
-            [ keyed "grades"
-            , gap 6
-            , margin above 0 0 0
-            ]
-            (map (gradeButton model.today state) offered)
-    offered = [grade | grade <- [minBound .. maxBound], grade /= Again || isNothing card.options]
+
+recollected :: Model -> Topic -> [View Msg]
+recollected model topic
+  | null pages =
+      [ prose
+          [keyed "without-notes"]
+          4.8
+          [ Words ([ink muted] <> plainText) "Você ainda não tem notas deste assunto."
+          , Words
+              ([ink (legible (toneOf topic.track).tone), onTap (Go (Discipline topic.slug))] <> plainText)
+              "Conferir nas aulas"
+          ]
+      ]
+  | otherwise =
+      [column [keyed "notes", margin 0 (-gutter) 0 (hanging - gutter), gap 12] (concat pages)]
+  where
+    plainText = body 400 19 <> [leading 30.4]
+    inset = within (2 * gutter + hanging) model
+    hanging = 12
+    pages =
+      [[reading inset topic.title] | isWritten model topic.title]
+        <> [ [ label
+                 ([keyed ("heading-" <> goal), ink foreground, margin 8 gutter 0 gutter] <> headingText)
+                 goal
+             , reading inset page
+             ]
+           | goal <- topic.goals
+           , let page = itemPage topic goal
+           , isWritten model page
+           ]
 
 stubborn :: Int -> View msg
 stubborn times =
@@ -87,8 +136,8 @@ askAgain above =
     , label ([keyed "name", ink darkInk, single] <> gradeText) "Ver de novo daqui a pouco"
     ]
 
-gradeButton :: Day -> Maybe CardState -> Grade -> View Msg
-gradeButton today state grade =
+gradeButton :: Grade -> Int -> View Msg
+gradeButton grade days =
   column
     [ keyed look.name
     , grow
@@ -102,22 +151,10 @@ gradeButton today state grade =
     , label ([keyed "name", centered, ink darkInk, single] <> gradeText) look.name
     , label
         ([keyed "wait", centered, ink darkInk, alpha 0.78, single] <> body 500 14 <> [leading 22.4])
-        (wait (fromIntegral (diffDays (Srs.review today grade state).due today)))
+        (wait days)
     ]
   where
     look = gradeLook grade
 
 gradeText :: [Attr msg]
 gradeText = actionText <> [leading 25.6]
-
-wait :: Int -> Text
-wait days
-  | days <= 0 = "hoje"
-  | days == 1 = "amanhã"
-  | days < 31 = number days <> " dias"
-  | days < 365 = several (per 30.4) "mês" "meses"
-  | otherwise = several (per 365) "ano" "anos"
-  where
-    per :: Double -> Int
-    per unit = round (fromIntegral days / unit)
-    several amount one many = number amount <> " " <> if amount == 1 then one else many

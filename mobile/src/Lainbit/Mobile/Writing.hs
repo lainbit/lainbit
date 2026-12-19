@@ -1,5 +1,7 @@
 module Lainbit.Mobile.Writing
   ( outline
+  , reading
+  , isWritten
   ) where
 
 import Data.Maybe (isJust)
@@ -47,6 +49,16 @@ outline model page room =
           Filled color -> color
           Inked color -> color
           Bare -> links
+
+reading :: Model -> PageName -> View Model.Msg
+reading model page = opened <$> outline model page Nothing
+  where
+    opened = \case
+      Model.Write name _ -> Model.Open name
+      msg -> msg
+
+isWritten :: Model -> PageName -> Bool
+isWritten model page = not (all (T.null . (.source)) (Editor.screen (Notebook.sheet page model.notebook)).body)
 
 framed :: Block -> View Model.Msg
 framed block

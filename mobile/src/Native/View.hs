@@ -410,6 +410,7 @@ data Handler msg
   | OnSelect (Int -> Int -> msg)
   | OnErase msg
   | OnFollow (Int -> Playback -> msg)
+  deriving stock (Functor)
 
 eventOf :: Handler msg -> Event
 eventOf = \case
@@ -427,6 +428,7 @@ data View msg = View
   , handlers :: [Handler msg]
   , children :: [View msg]
   }
+  deriving stock (Functor)
 
 data Attr msg = AProp Prop | AOn (Handler msg) | AKey Text
 

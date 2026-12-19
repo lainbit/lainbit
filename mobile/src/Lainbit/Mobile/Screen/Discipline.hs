@@ -14,6 +14,7 @@ import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
 import Lainbit.Mobile.Practice (Practice (..))
+import Lainbit.Mobile.Screen.Finish (returning)
 import Lainbit.Mobile.Screen.Note (beneath)
 import Lainbit.Mobile.Screen.Parts (Place (..), jotTool, partList)
 import Lainbit.Mobile.Syllabus (Step (HideTip), Syllabus (..))
@@ -77,16 +78,18 @@ banner model topic =
     84
     150
     [trailTo hue.front path]
-    [ label
-        ( [keyed "headline", balance, ink hue.front, leading 41.44, tracking (-0.015)]
-            <> display 800 37
-        )
-        topic.title
-    , label
-        ([keyed "lead", ink hue.front, margin 14 0 0 0] <> body 500 16 <> [leading 25.6])
-        topic.summary
-    , flow [keyed "actions", margin 24 (-24) (-4) 0] buttons
-    ]
+    ( [ label
+          ( [keyed "headline", balance, ink hue.front, leading 41.44, tracking (-0.015)]
+              <> display 800 37
+          )
+          topic.title
+      , label
+          ([keyed "lead", ink hue.front, margin 14 0 0 0] <> body 500 16 <> [leading 25.6])
+          topic.summary
+      , flow [keyed "actions", margin 24 (-24) (-4) 0] buttons
+      ]
+        <> [shown | status == Learned, shown <- returning model topic]
+    )
   where
     hue = toneOf topic.track
     path

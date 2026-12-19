@@ -24,7 +24,7 @@ deckOptions model at = menu model Start 280 at (map entry (Nothing : map Just (s
       Entry
         { key = deckKey deck
         , name = deckName deck
-        , count = Just (length (cardsOf deck session.queue))
+        , count = Just (length (promptsOf deck session.queue))
         , chosen = deck == session.only
         , msg = Focus deck
         }

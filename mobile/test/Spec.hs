@@ -10,11 +10,11 @@ import Data.IORef (modifyIORef, newIORef, readIORef)
 import Data.List (nub, permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, isJust, listToMaybe, maybeToList)
+import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe, maybeToList)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Data.Time.Calendar (fromGregorian)
+import Data.Time.Calendar (addDays, fromGregorian)
 import Data.Time.Clock (UTCTime (..), addUTCTime)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Dates qualified as Dates
@@ -107,7 +107,7 @@ import Lainbit.Moment (Moment (..))
 import Lainbit.Moment qualified as Moment
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
-import Lainbit.Progress (emptyProgress)
+import Lainbit.Progress (Mark (..), TopicProgress (..), emptyProgress, updateTopic)
 import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
 import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Course (Computing, Enem), Lesson (..), Topic (..), Track (..))
@@ -209,6 +209,11 @@ keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
 
 head' :: [a] -> a
 head' = foldr const (error "nothing here")
+
+frontOf :: Prompt -> Text
+frontOf = \case
+  Flash card -> card.front
+  Recollect topic -> topic.title
 
 deviceOn :: FilePath -> Window -> Device
 deviceOn folder window =
@@ -325,7 +330,7 @@ main = hspec $ do
                  ]
           )
       texts model `shouldBe` [(0, "O que é um gene? #card"), (1, "Um trecho de DNA")]
-      map (.front) model.session.queue `shouldBe` ["O que é um gene?"]
+      map frontOf model.session.queue `shouldBe` ["O que é um gene?"]
     it "joins a line with the one above when erasing at its start" $ do
       model <-
         steps
@@ -804,9 +809,9 @@ main = hspec $ do
                     ]
                 }
             ]
-        start = (open window Nothing (fromGregorian 2026 1 1) emptyProgress) {session = begin deck}
+        start = (open window Nothing (fromGregorian 2026 1 1) emptyProgress) {session = begin (map Flash deck)}
         play = foldl (\model msg -> model >>= app.update msg) (pure start)
-        fronts model = map (.front) model.session.queue
+        fronts model = map frontOf model.session.queue
     it "sends a wrong card to the end and drops a remembered one" $ do
       wrong <- play [ShowAnswer, Answer Again]
       fronts wrong `shouldBe` ["b", "a"]
@@ -818,7 +823,9 @@ main = hspec $ do
             start
               { session =
                   begin
-                    (allCards [Page {name = "P", blocks = Block 0 "2 + 2? #card" : map (Block 1) ["TODO 3", "DONE 4"]}])
+                    ( map Flash $
+                        allCards [Page {name = "P", blocks = Block 0 "2 + 2? #card" : map (Block 1) ["TODO 3", "DONE 4"]}]
+                    )
               , screens = [Review]
               }
           chosen index = app.update (Pick index) quizzed
@@ -873,7 +880,8 @@ main = hspec $ do
           mixed =
             start
               { session =
-                  begin (allCards [page "P" ["a", "b"], page "Redes de computadores" ["c"], page "Q" ["d", "e"]])
+                  begin
+                    (map Flash $ allCards [page "P" ["a", "b"], page "Redes de computadores" ["c"], page "Q" ["d", "e"]])
               , screens = [Review]
               }
           follow = foldl (\now msg -> now >>= app.update msg) (pure mixed)
@@ -884,17 +892,65 @@ main = hspec $ do
       subjects mixed.session
         `shouldBe` [OfTrack Networks, OfPage "P", OfPage "Q", OfPage "Redes de computadores"]
       filtered <- follow [ShowAnswer, onlyQ]
-      map (.front) (selected filtered.session) `shouldBe` ["d", "e"]
+      map frontOf (selected filtered.session) `shouldBe` ["d", "e"]
       filtered.session.revealed `shouldBe` False
       again <- follow [onlyQ, ShowAnswer, Answer Again]
-      map (.front) (selected again.session) `shouldBe` ["e", "d"]
+      map frontOf (selected again.session) `shouldBe` ["e", "d"]
       fronts again `shouldBe` ["a", "b", "e", "c", "d"]
       undone' <- follow ([onlyQ] <> passed <> [Undo])
-      map (.front) (selected undone'.session) `shouldBe` ["d", "e"]
+      map frontOf (selected undone'.session) `shouldBe` ["d", "e"]
       part <- follow ([onlyQ] <> passed <> passed)
       offers part `shouldBe` ["rest"]
       whole <- follow ([onlyQ] <> passed <> passed <> [Focus Nothing])
       fronts whole `shouldBe` ["a", "b", "c"]
+    it "asks about finished topics before the cards and undoes the answer" $ do
+      let today = fromGregorian 2026 1 1
+          slug = "primeiro-programa"
+          progress = updateTopic today slug (TopicProgress (Just Done) Set.empty) emptyProgress
+          ahead = addDays 30 today
+          learnt = Exam.wake today progress Exam.blank
+          back =
+            (open window Nothing ahead progress)
+              { session = awaiting ahead progress learnt [page' "P"]
+              , exam = learnt
+              , screens = [Review]
+              }
+          page' name = Page {name, blocks = [Block 0 "a #card", Block 1 "x"]}
+          title = "Introdução à programação"
+          follow = foldl (\now msg -> now >>= app.update msg) (pure back)
+          keptIn model = Map.lookup slug model.exam.kept
+      fronts back `shouldBe` [title, "a"]
+      filter (`elem` ["goals", "show", "without-notes"]) (keysIn (app.view back))
+        `shouldBe` ["goals", "show"]
+      checking <- follow [ShowAnswer]
+      filter (`elem` ["without-notes", "Errei", "Bom"]) (keysIn (app.view checking))
+        `shouldBe` ["without-notes", "Errei", "Bom"]
+      forgotten <- follow [ShowAnswer, Answer Again]
+      fronts forgotten `shouldBe` ["a"]
+      keptIn forgotten `shouldNotBe` keptIn back
+      undone' <- follow [ShowAnswer, Answer Again, Undo]
+      fronts undone' `shouldBe` [title, "a"]
+      keptIn undone' `shouldBe` keptIn back
+    it "asks how it went when a topic is finished, once" $ do
+      let topic = head' (mapMaybe Study.topicAt ["primeiro-programa"])
+          start' = open window Nothing (fromGregorian 2026 1 1) emptyProgress
+          follow = foldl (\now msg -> now >>= app.update msg) (pure start' {screens = [Discipline topic.slug]})
+          asks = elem "finish" . keysIn . app.view
+          known = MarkAs Done topic
+      done <- follow [known]
+      asks done `shouldBe` True
+      isJust (app.back done) `shouldBe` True
+      elem "returning" (keysIn (app.view done)) `shouldBe` True
+      never <- follow [known, Settle topic Nothing]
+      asks never `shouldBe` True
+      fmap (.due) (Map.lookup topic.slug never.exam.kept) `shouldBe` Just Nothing
+      elem "Voltar a revisar" (keysIn (app.view never)) `shouldBe` True
+      dismissed <- follow [known, Dismiss]
+      asks dismissed `shouldBe` False
+      away <- follow [known, Go Review]
+      asks away `shouldBe` False
+      regretted <- follow [known, MarkAs Studying topic]
+      asks regretted `shouldBe` False
     it "hides the answer until asked" $ do
       let answers = filter ("answer-" `T.isPrefixOf`) . keysIn . app.view
       asked <- play [Go Review]

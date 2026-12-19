@@ -54,7 +54,6 @@ import Lainbit.Store
   , saveExam
   , savePage
   )
-import Lainbit.Study qualified as Study
 import Native.Runtime (Device (..))
 import Text.Read (readMaybe)
 
@@ -182,15 +181,11 @@ freshen :: Model -> IO Model
 freshen model = do
   (today, hour) <- moment
   pages <- maybe (pure model.pages) (\store -> exclusively store (loadPages store)) model.store
-  replanning
-    (Exam.wake today model.progress)
-    model
-      { today
-      , hour
-      , pages
-      , notebook = Notebook.gather (nameOf today) pages
-      , session = begin (Study.planFor today model.progress pages).queue
-      }
+  woken <-
+    replanning
+      (Exam.wake today model.progress)
+      model {today, hour, pages, notebook = Notebook.gather (nameOf today) pages}
+  pure woken {session = awaiting today woken.progress woken.exam pages}
 
 fresh :: Saved
 fresh = Saved 5 [] []

@@ -11,6 +11,7 @@ module Lainbit.Mobile.Model
   , Aspect (..)
   , open
   , propertiesOf
+  , within
   ) where
 
 import Data.List (find)
@@ -138,6 +139,7 @@ data Model = Model
   , today :: Day
   , pages :: [Page]
   , session :: Session
+  , concluded :: Maybe Topic
   , hour :: Int
   , notebook :: Notebook
   , monthsBack :: Int
@@ -175,6 +177,8 @@ data Msg
   | Focus (Maybe Subject)
   | Replan Exam.Change
   | Know Topic
+  | Settle Topic (Maybe Grade)
+  | Dismiss
   | Train Training
   | Practise Focus
   | Propose Text
@@ -249,6 +253,7 @@ open window store today progress =
     , today
     , pages = []
     , session = begin []
+    , concluded = Nothing
     , hour = 12
     , notebook = Notebook.empty (nameOf today)
     , monthsBack = 0
@@ -277,3 +282,6 @@ open window store today progress =
 
 propertiesOf :: Model -> PageName -> Properties.Properties
 propertiesOf model name = maybe Map.empty (.properties) (find (sameName name . (.name)) (map pageInfo model.pages))
+
+within :: Double -> Model -> Model
+within inset model = model {window = Window {across = model.window.across - inset, down = model.window.down}}

@@ -211,10 +211,7 @@ notes model topic lesson =
   where
     hue = toneOf topic.track
     writingEdge = 32
-    narrowed =
-      model
-        { window = Window {across = model.window.across - gutter - writingEdge, down = model.window.down}
-        }
+    narrowed = within (gutter + writingEdge) model
     tool shape msg =
       stack
         [keyed shape, width 38, height 38, onTap msg]

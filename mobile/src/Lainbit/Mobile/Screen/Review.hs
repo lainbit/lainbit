@@ -5,6 +5,7 @@ module Lainbit.Mobile.Screen.Review
 import Data.List (nub)
 import Data.Maybe (isJust)
 import Data.Text qualified as T
+import Lainbit.Calendar (titleOf)
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
@@ -19,6 +20,7 @@ import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (Card (..))
 import Lainbit.Outline (Block (..))
+import Lainbit.Roadmap (Topic (..))
 import Native.View
 
 review :: Model -> View Msg
@@ -27,8 +29,8 @@ review model =
     [keyed "review", padding 8 20 0 20]
     (maybe (finished model) (asking model) (facing model.session))
 
-asking :: Model -> Card -> [View Msg]
-asking model card =
+asking :: Model -> Prompt -> [View Msg]
+asking model prompt =
   [progressBar model.session]
     <> [ row
            [keyed "tools", height 40, margin (-14) 0 14 0]
@@ -38,33 +40,16 @@ asking model card =
            )
        | choosable || undoable
        ]
-    <> [ flashcard
-           hue
-           picture
-           (shown || isJust card.options)
-           [ source card
-           , rich
-               ( [ keyed "front"
-                 , balance
-                 , ink paper
-                 , margin 10 0 0 0
-                 ]
-                   <> if T.length (plainly front) > 90 then small else large
-               )
-               (frontRuns hue.tone front)
-           ]
-       ]
-    <> [optionList model.session hue.tone options | Just options <- [card.options]]
-    <> [if shown then answer model card else maybe showAnswer (const floorSpace) card.options]
+    <> [flashcard hue picture (shown || isJust options) (asked hue shown prompt)]
+    <> [optionList model.session hue.tone found | Just found <- [options]]
+    <> [if shown then answer model prompt else maybe showAnswer (const floorSpace) options]
   where
-    choosable = isJust model.session.only || length (nub (map (.page) model.session.queue)) > 1
+    choosable = isJust model.session.only || length (nub (map pageOf model.session.queue)) > 1
     undoable = not (null model.session.past)
     shown = model.session.revealed
-    (hue, picture) = lookOf model card.page
-    front = Format.body (if shown then maybe card.front (.text) (filledFront card) else card.front)
+    options = optionsOf prompt
+    (hue, picture) = lookOf model (pageOf prompt)
     floorSpace = column [keyed "end", height 112] []
-    large = [leading 30.8, tracking (-0.025)] <> display 700 28
-    small = [leading 27.5, tracking (-0.01)] <> display 700 22
     showAnswer =
       button
         ( [ keyed "show"
@@ -77,7 +62,34 @@ asking model card =
           ]
             <> body 600 18
         )
-        "Mostrar resposta"
+        ( case prompt of
+            Flash _ -> "Mostrar resposta"
+            Recollect _ -> "Já tentei, conferir"
+        )
+
+asked :: Tone -> Bool -> Prompt -> [View Msg]
+asked hue shown = \case
+  Flash card ->
+    let front = Format.body (if shown then maybe card.front (.text) (filledFront card) else card.front)
+        isLong = T.length (plainly front) > 90
+     in [ source card.page (titleOf card.page)
+        , rich
+            ([keyed "front", balance, ink paper, margin 10 0 0 0] <> if isLong then small else large)
+            (frontRuns hue.tone front)
+        ]
+  Recollect topic ->
+    [ source topic.title "Assunto terminado"
+    , label ([keyed "front", balance, ink paper, margin 10 0 0 0] <> large) topic.title
+    , label
+        ([keyed "aloud", ink paper] <> body 400 18 <> [leading 27.9])
+        "Explique cada ponto em voz alta, sem olhar."
+    , column
+        [keyed "goals", margin 18 0 0 0, padding 0 0 0 20, gap 6]
+        [label ([keyed goal, ink paper] <> body 600 18 <> [leading 25.2]) goal | goal <- topic.goals]
+    ]
+  where
+    large = [leading 30.8, tracking (-0.025)] <> display 700 28
+    small = [leading 27.5, tracking (-0.01)] <> display 700 22
 
 progressBar :: Session -> View Msg
 progressBar session =
