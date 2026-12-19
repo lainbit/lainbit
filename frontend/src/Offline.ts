@@ -32,7 +32,8 @@ const keep = async (request: Request, response: Response): Promise<void> => {
 };
 
 const fromCache = async (request: Request): Promise<Response | undefined> =>
-  caches.match(request, { ignoreVary: true });
+  (await caches.match(request, { ignoreVary: true, cacheName: current })) ??
+  (await caches.match(request, { ignoreVary: true }));
 
 const fresh = async (request: Request, fallback?: string): Promise<Response> => {
   try {
@@ -74,7 +75,9 @@ const stale = (event: Fetching): Promise<Response> => {
 };
 
 const isFresh = (path: string): boolean =>
-  path === "/" || path.endsWith(".html") || path === "/app.js" || path === "/style.css";
+  path === "/" ||
+  path.endsWith(".html") ||
+  ["/app.js", "/style.css", "/roadmap.json", "/roadmap.en.json"].includes(path);
 
 scope.addEventListener("install", (event) => {
   event.waitUntil(
