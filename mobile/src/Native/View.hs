@@ -17,6 +17,7 @@ module Native.View
   , Event (..)
   , Signal (..)
   , Contact (..)
+  , Playback (..)
   , Handler (..)
   , Attr
   , Color (..)
@@ -40,6 +41,7 @@ module Native.View
   , field
   , image
   , sketch
+  , player
   , hint
   , size
   , bold
@@ -96,6 +98,7 @@ module Native.View
   , onType
   , onSelect
   , onErase
+  , onFollow
   , settle
   ) where
 
@@ -105,7 +108,19 @@ import Data.Text (Text)
 import Data.Word (Word32)
 import Prelude hiding (cycle)
 
-data Widget = Column | Row | Scroll | Label | Button | Field | Image | Stack | Slide | Flow | Supple
+data Widget
+  = Column
+  | Row
+  | Scroll
+  | Label
+  | Button
+  | Field
+  | Image
+  | Stack
+  | Slide
+  | Flow
+  | Supple
+  | Player
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Color
@@ -259,6 +274,7 @@ data Prop
   | Caret Int Int
   | Motion [Tween]
   | Daylight
+  | Film Text Int
   deriving stock (Show, Eq)
 
 data PropKey
@@ -306,6 +322,7 @@ data PropKey
   | KCaret
   | KMotion
   | KDaylight
+  | KFilm
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 propKey :: Prop -> PropKey
@@ -355,8 +372,9 @@ propKey = \case
   Caret _ _ -> KCaret
   Motion _ -> KMotion
   Daylight -> KDaylight
+  Film _ _ -> KFilm
 
-data Event = Tap | Change | Select | Erase
+data Event = Tap | Change | Select | Erase | Follow
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Contact = Contact
@@ -366,7 +384,15 @@ data Contact = Contact
   }
   deriving stock (Show, Eq)
 
-data Signal = Tapped Contact | Typed Text Int | Selected Int Int | Erased
+data Playback = Waiting | Playing | Paused | Buffering | Ended | Stuck | Blocked
+  deriving stock (Show, Eq)
+
+data Signal
+  = Tapped Contact
+  | Typed Text Int
+  | Selected Int Int
+  | Erased
+  | Followed Int Playback
   deriving stock (Show, Eq)
 
 raisedBy :: Signal -> Event
@@ -375,6 +401,7 @@ raisedBy = \case
   Typed _ _ -> Change
   Selected _ _ -> Select
   Erased -> Erase
+  Followed _ _ -> Follow
 
 data Handler msg
   = OnTap msg
@@ -382,6 +409,7 @@ data Handler msg
   | OnType (Text -> Int -> msg)
   | OnSelect (Int -> Int -> msg)
   | OnErase msg
+  | OnFollow (Int -> Playback -> msg)
 
 eventOf :: Handler msg -> Event
 eventOf = \case
@@ -390,6 +418,7 @@ eventOf = \case
   OnType _ -> Change
   OnSelect _ -> Select
   OnErase _ -> Erase
+  OnFollow _ -> Follow
 
 data View msg = View
   { widget :: Widget
@@ -428,6 +457,9 @@ button attrs content = build Button (AProp (Text content) : attrs) []
 field attrs content = build Field (AProp (Text content) : attrs) []
 image attrs source = build Image (AProp (Source Kept source) : attrs) []
 sketch attrs source = build Image (AProp (Source Passing source) : attrs) []
+
+player :: [Attr msg] -> Text -> Int -> View msg
+player attrs video start = build Player (AProp (Film video start) : attrs) []
 
 rich :: [Attr msg] -> [Run] -> View msg
 rich attrs runs = build Label (AProp (Runs runs) : attrs) []
@@ -556,6 +588,9 @@ onSelect = AOn . OnSelect
 
 onErase :: msg -> Attr msg
 onErase = AOn . OnErase
+
+onFollow :: (Int -> Playback -> msg) -> Attr msg
+onFollow = AOn . OnFollow
 
 settle :: View msg -> View msg
 settle = go []

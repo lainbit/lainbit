@@ -5,6 +5,9 @@ module Native.Android.Attributes
 
 import Control.Monad (void, when)
 import Data.Bits (complement, (.&.), (.|.))
+import Data.Text (Text)
+import Data.Text qualified as T
+import Data.Text.Encoding (decodeUtf8)
 import Native.Android.Constants
 import Native.Android.Layout
 import Native.Android.Lettering
@@ -99,9 +102,15 @@ assign stage prop live = case prop of
     call (group live) setClipChildren False
     call (group live) setClipToPadding False
   Daylight -> call stage.activity setDaylight True
+  Film video start | live.kind == Player -> do
+    page <- decodeUtf8 <$> readAsset stage "player.html"
+    call (webView live) loadPage (premiere video start) page "text/html" "utf-8" ""
   _ -> pure ()
   where
     change = update stage live
+
+premiere :: Text -> Int -> Text
+premiere video start = "https://bit.lain.app/?video=" <> video <> "&start=" <> T.pack (show start)
 
 unassign :: Stage -> PropKey -> Live -> Jni ()
 unassign stage key live = case key of

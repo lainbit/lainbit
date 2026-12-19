@@ -2,6 +2,7 @@ module Native.Runtime
   ( App (..)
   , Window (..)
   , Device (..)
+  , Steering (..)
   , Platform (..)
   , Runtime
   , start
@@ -41,7 +42,11 @@ data Device = Device
   , asset :: Text -> IO ByteString
   , copy :: Text -> IO ()
   , play :: Text -> IO ()
+  , steer :: Steering -> IO ()
   }
+
+data Steering = Resume | Halt | SeekTo Int
+  deriving stock (Show, Eq)
 
 data App model msg = App
   { initial :: IO model
@@ -94,6 +99,7 @@ answering signal handler = case (signal, handler) of
   (Typed content at, OnType toMsg) -> Just (toMsg content at)
   (Selected from to, OnSelect toMsg) -> Just (toMsg from to)
   (Erased, OnErase msg) -> Just msg
+  (Followed seconds phase, OnFollow toMsg) -> Just (toMsg seconds phase)
   _ -> Nothing
 
 retreat :: Runtime -> Platform -> IO Bool

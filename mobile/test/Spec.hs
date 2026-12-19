@@ -196,19 +196,22 @@ keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
 head' :: [a] -> a
 head' = foldr const (error "nothing here")
 
+deviceOn :: FilePath -> Window -> Device
+deviceOn folder window =
+  Device
+    { window
+    , folder
+    , browse = const (pure ())
+    , asset = bank
+    , copy = const (pure ())
+    , play = const (pure ())
+    , steer = const (pure ())
+    }
+
 main :: IO ()
 main = hspec $ do
   let window = Window {across = 412, down = 915}
-      app =
-        trail
-          Device
-            { window
-            , folder = "."
-            , browse = const (pure ())
-            , asset = bank
-            , copy = const (pure ())
-            , play = const (pure ())
-            }
+      app = trail (deviceOn "." window)
       steps =
         foldl
           (\model msg -> model >>= app.update msg)
@@ -515,15 +518,7 @@ main = hspec $ do
       folder <- (</> "lainbit-first-steps") <$> getTemporaryDirectory
       removePathForcibly folder
       createDirectoryIfMissing True folder
-      let device =
-            Device
-              { window
-              , folder
-              , browse = const (pure ())
-              , asset = bank
-              , copy = const (pure ())
-              , play = const (pure ())
-              }
+      let device = deviceOn folder window
           launch = (trail device).initial
       first <- launch
       first.screens `shouldBe` [Welcome]

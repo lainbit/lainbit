@@ -14,6 +14,7 @@ import android.view.WindowInsetsController;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputConnectionWrapper;
+import android.webkit.WebChromeClient;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.window.OnBackInvokedDispatcher;
@@ -29,6 +30,8 @@ public final class MainActivity
     native long start(String folder);
 
     native void stop(long session);
+
+    WebChromeClient.CustomViewCallback fullscreen;
 
     private float touchX;
     private float touchY;
@@ -46,6 +49,8 @@ public final class MainActivity
     native void inset(long session, int left, int top, int right, int bottom);
 
     native void laid(long session, int view, int width, int height);
+
+    native void followed(long session, int view, int seconds, int phase);
 
     native void wake(long session);
 
@@ -68,7 +73,9 @@ public final class MainActivity
         });
         getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
                 OnBackInvokedDispatcher.PRIORITY_DEFAULT, () -> {
-                    if (!back(session)) {
+                    if (fullscreen != null) {
+                        fullscreen.onCustomViewHidden();
+                    } else if (!back(session)) {
                         finish();
                     }
                 });
@@ -111,6 +118,10 @@ public final class MainActivity
     public void onLayoutChange(View view, int left, int top, int right, int bottom, int oldLeft,
             int oldTop, int oldRight, int oldBottom) {
         laid(session, view.getId(), right - left, bottom - top);
+    }
+
+    void follow(int view, int seconds, int phase) {
+        followed(session, view, seconds, phase);
     }
 
     void setDaylight(boolean on) {

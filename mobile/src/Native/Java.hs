@@ -11,6 +11,9 @@ data Context
 data Activity
 data MainActivity
 data Entry
+data Player
+data WebView
+data ValueCallback
 data Resources
 data DisplayMetrics
 data AssetManager
@@ -113,6 +116,13 @@ instance Java EditText where
 instance Java Entry where
   type Super Entry = EditText
   className = "lainbit/MainActivity$Entry"
+instance Java WebView where
+  type Super WebView = ViewGroup
+  className = "android/webkit/WebView"
+instance Java Player where
+  type Super Player = WebView
+  className = "lainbit/Player"
+instance Java ValueCallback where className = "android/webkit/ValueCallback"
 instance Java ImageView where
   type Super ImageView = View
   className = "android/widget/ImageView"
@@ -201,6 +211,18 @@ runOnUiThread = Method "runOnUiThread"
 
 entry :: New Entry (Ref MainActivity -> Jni (Ref Entry))
 entry = New
+
+theater :: New Player (Ref MainActivity -> Jni (Ref Player))
+theater = New
+
+loadPage :: Method WebView (Text -> Text -> Text -> Text -> Text -> Jni ())
+loadPage = Method "loadDataWithBaseURL"
+
+evaluate :: Method WebView (Text -> Ref ValueCallback -> Jni ())
+evaluate = Method "evaluateJavascript"
+
+destroyPage :: Method WebView (Jni ())
+destroyPage = Method "destroy"
 
 write :: Method Entry (Text -> Jni ())
 write = Method "write"

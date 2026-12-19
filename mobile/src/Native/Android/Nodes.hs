@@ -91,6 +91,7 @@ widget stage = \case
     call input setIncludeFontPadding False
     call input setBackground nil
     pure (upcast input)
+  Player -> upcast <$> new theater stage.activity
   Button -> do
     wording <- make @TextView
     call wording setIncludeFontPadding False
@@ -131,6 +132,7 @@ destroy stage node = do
   gone <- liftIO . atomicModifyIORef' stage.lives $ \known -> (Map.delete node known, Map.lookup node known)
   for_ gone $ \live -> do
     cancelMotions live
+    when (live.kind == Player) $ call (webView live) destroyPage
     forget live.view
 
 root :: Stage -> NodeId -> Jni ()

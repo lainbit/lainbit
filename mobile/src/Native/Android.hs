@@ -9,6 +9,7 @@ module Native.Android
   , typed
   , selected
   , erased
+  , followed
   , back
   , barsChanged
   , laidOut
@@ -51,6 +52,7 @@ import Native.Jni
   , machine
   , new
   , newCache
+  , nil
   , runJni
   , static
   , upcast
@@ -60,6 +62,7 @@ import Native.Runtime
   , Device (..)
   , Platform (..)
   , Runtime
+  , Steering (..)
   , Window (..)
   , dispatch
   , pulse
@@ -67,7 +70,7 @@ import Native.Runtime
   , retreat
   , start
   )
-import Native.View (Contact (..), Signal (..))
+import Native.View (Contact (..), Playback (..), Signal (..), Widget (Player))
 
 type JObject = Raw
 
@@ -124,6 +127,7 @@ open env this folder app = do
           , asset = onStage stage env . readAsset stage
           , copy = onStage stage env . copied stage
           , play = onStage stage env . played stage
+          , steer = onStage stage env . steered stage
           }
   runtime <- start (app device) (platform stage env)
   pure Session {stage, runtime, downloader}
@@ -188,6 +192,16 @@ silenced stage = do
   liftIO (readIORef stage.player) >>= traverse_ (\player -> call player release *> forget player)
   liftIO (writeIORef stage.player Nothing)
 
+steered :: Stage -> Steering -> Jni ()
+steered stage steering = do
+  lives <- liftIO (readIORef stage.lives)
+  for_ lives $ \live -> when (live.kind == Player) $ call (webView live) evaluate script nil
+  where
+    script = case steering of
+      Resume -> "resume()"
+      Halt -> "halt()"
+      SeekTo seconds -> "seek(" <> T.pack (show seconds) <> ")"
+
 expecting :: Stage -> Jni ()
 expecting stage = do
   waiting <- liftIO (readIORef stage.expected)
@@ -222,6 +236,20 @@ selected env session viewId from to =
 
 erased :: Env -> Session -> Int32 -> IO ()
 erased env session viewId = signal env session viewId Erased
+
+followed :: Env -> Session -> Int32 -> Int32 -> Int32 -> IO ()
+followed env session viewId seconds phase =
+  signal env session viewId (Followed (fromIntegral seconds) (phaseOf phase))
+
+phaseOf :: Int32 -> Playback
+phaseOf = \case
+  0 -> Ended
+  1 -> Playing
+  2 -> Paused
+  3 -> Buffering
+  10 -> Stuck
+  11 -> Blocked
+  _ -> Waiting
 
 back :: Env -> Session -> IO Bool
 back env session = retreat session.runtime (platform session.stage env)

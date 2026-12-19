@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      html,
+      body,
+      #screen {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        border: 0;
+        background: #0e0c13;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="screen"></div>
+    <script>
+      const stuck = 10;
+      const blocked = 11;
+      const refusals = [100, 101, 150, 153];
+      const asked = new URLSearchParams(location.search);
+      let player;
+
+      const report = () =>
+        lainbit.report(Math.floor(player.getCurrentTime()), player.getPlayerState());
+      const resume = () => player?.playVideo?.();
+      const halt = () => player?.pauseVideo?.();
+      const seek = (seconds) => player?.seekTo?.(seconds, true);
+
+      function onYouTubeIframeAPIReady() {
+        player = new YT.Player("screen", {
+          host: "https://www.youtube-nocookie.com",
+          videoId: asked.get("video"),
+          playerVars: {
+            autoplay: 1,
+            start: asked.get("start"),
+            rel: 0,
+            playsinline: 1,
+            hl: "pt-BR",
+          },
+          events: {
+            onStateChange: report,
+            onError: ({ data }) => lainbit.report(0, refusals.includes(data) ? blocked : stuck),
+          },
+        });
+      }
+
+      setInterval(() => player?.getPlayerState?.() === YT.PlayerState.PLAYING && report(), 1000);
+    </script>
+    <script
+      src="https://www.youtube.com/iframe_api"
+      onerror="lainbit.report(0, stuck)"
+    ></script>
+  </body>
+</html>
