@@ -12,10 +12,11 @@ module Lainbit.Mobile.Footsteps
   , keepPractice
   , keepClock
   , keepTip
+  , keepStudies
   ) where
 
 import Control.Exception (IOException, try)
-import Control.Monad (void, when)
+import Control.Monad (unless, void, when)
 import Data.Aeson (FromJSON, decodeStrict)
 import Data.List (unfoldr)
 import Data.Map.Strict qualified as Map
@@ -34,11 +35,15 @@ import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
+import Lainbit.Mobile.Studies (Studies, everything)
 import Lainbit.Mobile.Syllabus (Syllabus (hasTip), untouched)
-import Lainbit.Notes (PageName)
+import Lainbit.Mobile.Welcome (welcome)
+import Lainbit.Notes (Page (..), PageName)
+import Lainbit.Progress (Progress, emptyProgress)
 import Lainbit.Questions (Answers, Shelf (file))
 import Lainbit.Store
-  ( exclusively
+  ( Store
+  , exclusively
   , loadAnswers
   , loadExam
   , loadPages
@@ -46,6 +51,7 @@ import Lainbit.Store
   , openStore
   , saveAnswers
   , saveExam
+  , savePage
   )
 import Lainbit.Study qualified as Study
 import Native.Runtime (Device (..))
@@ -71,6 +77,7 @@ load device = do
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
   settings <- recalled standard (preferences folder)
   hasTip <- recalled True (hint folder)
+  studies <- greeted store folder progress
   (today, _) <- moment
   freshen
     (open device.window (Just store) today progress)
@@ -82,7 +89,8 @@ load device = do
       , folded
       , settings
       , syllabus = untouched {hasTip}
-      , screens = [beginning settings.start]
+      , screens = [if isJust studies then beginning settings.start else Welcome]
+      , studies
       , folder
       , pace
       , teachers = Map.fromList teachers
@@ -97,6 +105,16 @@ beginning = \case
   OnPages -> Library
   OnCourse -> Course
   OnExam -> Vestibular Today
+
+greeted :: Store -> FilePath -> Progress -> IO (Maybe Studies)
+greeted store folder progress = do
+  wasGreeted <- recalled False (greeting folder)
+  unless wasGreeted $ do
+    pages <- loadPages store
+    when (null pages) (void (savePage store welcome.name welcome.blocks))
+    unless (null pages && progress == emptyProgress) (stored (enrolment folder) (Just everything))
+    stored (greeting folder) True
+  recalled Nothing (enrolment folder)
 
 bundled :: FromJSON a => Device -> Text -> IO (Maybe a)
 bundled device path = decodeStrict <$> device.asset path
@@ -174,7 +192,16 @@ freshen model = do
 fresh :: Saved
 fresh = Saved 5 [] []
 
-saved, footsteps, preferences, tongue, desk, ticking, hint :: FilePath -> FilePath
+saved
+  , footsteps
+  , preferences
+  , tongue
+  , desk
+  , ticking
+  , hint
+  , greeting
+  , enrolment
+    :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
 preferences folder = folder <> "/settings.txt"
@@ -182,6 +209,8 @@ tongue folder = folder <> "/language.txt"
 desk folder = folder <> "/practice.txt"
 ticking folder = folder <> "/clock.txt"
 hint folder = folder <> "/tip.txt"
+greeting folder = folder <> "/greeted.txt"
+enrolment folder = folder <> "/studies.txt"
 
 remember :: Model -> IO Model
 remember model = do
@@ -211,4 +240,9 @@ keepSettings model = do
 keepTip :: Model -> IO Model
 keepTip model = do
   when (isJust model.store) (stored (hint model.folder) model.syllabus.hasTip)
+  pure model
+
+keepStudies :: Model -> IO Model
+keepStudies model = do
+  when (isJust model.store) (stored (enrolment model.folder) model.studies)
   pure model

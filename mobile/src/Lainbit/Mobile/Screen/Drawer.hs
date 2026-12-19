@@ -17,9 +17,10 @@ import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
 import Lainbit.Mobile.Session (Session (..))
+import Lainbit.Mobile.Studies (Studies (..), offered)
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (PageInfo (..), PageName, pageInfo)
-import Lainbit.Roadmap (Status (Learned))
+import Lainbit.Roadmap (Course (Computing, Enem), Status (Learned))
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
 import Native.Runtime (Window (..))
@@ -47,7 +48,9 @@ drawer model =
       ]
       ( column
           [keyed "tree", padding (covering + 20) 16 (covering + 24) 16]
-          ( [places, examPlaces, computingPlaces]
+          ( [switch model, places]
+              <> [examPlaces | isStudying model Enem]
+              <> [computingPlaces | isStudying model Computing]
               <> [ column
                      [ keyed "pinned"
                      , gap 1
@@ -340,3 +343,97 @@ pageOptions model name at removing =
             <> [onTap (Move name to) | to <- maybeToList target]
         )
         [icon shape 18 foreground [keyed "icon", place Middle Middle]]
+
+switch :: Model -> View Model.Msg
+switch model =
+  column
+    [keyed "studies", margin 0 0 14 0]
+    ( row
+        [ keyed "current"
+        , least 54
+        , padding 8 12 8 8
+        , gap 10
+        , onTap (Choose (if isOpen then Menu else StudiesChoice))
+        ]
+        [ marksOf chosen
+        , column
+            [keyed "text", grow, gap 1]
+            [ label ([keyed "caption", ink muted] <> body 500 12.5 <> [leading 15.6]) "Você estuda"
+            , label
+                ([keyed "names", ink foreground] <> body 650 15 <> [leading 18])
+                (T.intercalate " e " (map nameOf chosen))
+            ]
+        , icon "chevron-down" 16 muted [keyed "chevron", turned (if isOpen then 180 else 0)]
+        ]
+        : [options | isOpen]
+    )
+  where
+    isOpen = model.choosing == Just StudiesChoice
+    chosen = (studiesOf model).courses
+    options =
+      column
+        [keyed "options", margin 6 0 0 0, pad 6, corner radius.card, stroke 1 line]
+        [ label
+            ([keyed "hint", ink foreground, margin 6 10 8 10] <> body 400 14 <> [leading 18.9])
+            "Pode marcar mais de uma."
+        , column [keyed "courses", gap 2] (map option offered)
+        , button
+            ( [ keyed "done"
+              , margin 8 0 0 0
+              , pad 10
+              , corner radius.control
+              , fill accent
+              , ink darkInk
+              , onTap (Choose Menu)
+              ]
+                <> body 650 15
+            )
+            "Pronto"
+        ]
+    option course =
+      row
+        ( [keyed (nameOf course), pad 8, corner radius.control, gap 8, onTap (Pursue course)]
+            <> [fill raised | course `elem` chosen]
+        )
+        [ stack
+            [keyed "mark", width 38, height 38, corner radius.control, fill (groundOf course)]
+            [markOf course 28 [place Middle Middle]]
+        , column
+            [keyed "text", grow, gap 2]
+            [ label ([keyed "name", ink foreground] <> body 650 16 <> [leading 20]) (nameOf course)
+            , label
+                ([keyed "hint", ink (mix foreground panel 0.9)] <> body 500 13.5 <> [leading 17.5])
+                (hintOf course)
+            ]
+        , stack
+            ( [keyed "check", width 24, height 24, corner 7]
+                <> (if course `elem` chosen then [fill accent] else [stroke 2 muted])
+            )
+            [icon "check-bold" 15 darkInk [keyed "icon", place Middle Middle] | course `elem` chosen]
+        ]
+
+marksOf :: [Course] -> View Model.Msg
+marksOf chosen =
+  stack
+    [keyed "marks", width 38, height 38, corner radius.control, fill bg]
+    ( case chosen of
+        [one] -> [markOf one 28 [place Middle Middle]]
+        _ ->
+          zipWith
+            (`markOf` 24)
+            chosen
+            [[place Start Start, margin 3 0 0 3], [place End End, margin 0 2 3 0]]
+    )
+
+markOf :: Course -> Double -> [Attr Model.Msg] -> View Model.Msg
+markOf course side attrs =
+  image
+    ([keyed ("mark-" <> nameOf course), width side, height side, contain] <> attrs)
+    (if course == Enem then "marks/exam-today.png" else "marks/course.png")
+
+nameOf, hintOf :: Course -> Text
+nameOf course = if course == Enem then "Vestibular" else "Computação"
+hintOf course = if course == Enem then "Enem, Fuvest e outras" else "Curso de faculdade"
+
+groundOf :: Course -> Color
+groundOf course = rgb (if course == Enem then 0xffd3bf else 0xd9ccff)

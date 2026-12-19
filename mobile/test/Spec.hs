@@ -84,6 +84,7 @@ import Lainbit.Mobile.Rich (Touch (..), touched)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Settings qualified as Settings
+import Lainbit.Mobile.Studies (Studies (..))
 import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
@@ -93,7 +94,7 @@ import Lainbit.Outline (Block (..))
 import Lainbit.Progress (emptyProgress)
 import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
 import Lainbit.Questions qualified as Questions
-import Lainbit.Roadmap (Lesson (..), Topic (..), Track (..))
+import Lainbit.Roadmap (Course (Computing, Enem), Lesson (..), Topic (..), Track (..))
 import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Srs (Grade (..))
@@ -103,6 +104,8 @@ import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
 import Native.Runtime (App (..), Device (..), Window (..))
 import Native.View hiding (Place)
+import System.Directory (createDirectoryIfMissing, getTemporaryDirectory, removePathForcibly)
+import System.FilePath ((</>))
 import Test.Hspec
 
 data Live = Live
@@ -464,6 +467,69 @@ main = hspec $ do
     it "lists the books of the discipline" $ do
       model <- on algorithms []
       has model "books" `shouldBe` True
+  describe "studies" $ do
+    let offers model = (`elem` keysIn (app.view model))
+        newcomer = do
+          model <- steps []
+          pure model {studies = Nothing, screens = [Welcome]}
+        continued msgs begun = foldl (\model msg -> model >>= app.update msg) begun msgs
+        coursesOf model = (.courses) <$> model.studies
+    it "asks a newcomer what to study, without tabs" $ do
+      model <- newcomer
+      offers model "start" `shouldBe` True
+      offers model "tabs" `shouldBe` False
+      offers model "toggle" `shouldBe` False
+    it "leads whoever prepares for an exam to the plan" $ do
+      model <- continued [Embark (Vestibular Setup)] newcomer
+      model.screens `shouldBe` [Vestibular Setup, Journal]
+      coursesOf model `shouldBe` Just [Enem]
+      offers model "Prova" `shouldBe` True
+      offers model "Computação" `shouldBe` False
+    it "keeps at least one course marked" $ do
+      same <- continued [Pursue Enem] newcomer
+      coursesOf same `shouldBe` Just [Enem]
+      swapped <- continued [Pursue Computing, Pursue Enem, Embark Course] newcomer
+      coursesOf swapped `shouldBe` Just [Computing]
+      swapped.screens `shouldBe` [Course, Journal]
+    it "switches courses from the menu" $ do
+      opened <- steps [Choose Menu, Choose StudiesChoice]
+      offers opened "options" `shouldBe` True
+      offers opened "exam" `shouldBe` True
+      without <- app.update (Pursue Enem) opened
+      offers without "exam" `shouldBe` False
+      offers without "options" `shouldBe` True
+    it "greets only once, and never someone who already has notes" $ do
+      folder <- (</> "lainbit-first-steps") <$> getTemporaryDirectory
+      removePathForcibly folder
+      createDirectoryIfMissing True folder
+      let device =
+            Device
+              { window
+              , folder
+              , browse = const (pure ())
+              , asset = bank
+              , copy = const (pure ())
+              , play = const (pure ())
+              }
+          launch = (trail device).initial
+      first <- launch
+      first.screens `shouldBe` [Welcome]
+      map (.name) first.pages `shouldBe` ["Comece por aqui"]
+      length first.session.queue `shouldBe` 3
+      again <- launch
+      again.screens `shouldBe` [Welcome]
+      settled <-
+        (trail device).update (Embark Journal) again >>= (trail device).update (Remove "Comece por aqui")
+      settled.pages `shouldBe` []
+      later <- launch
+      (later.screens, later.pages) `shouldBe` ([Journal], [])
+      mapM_ (removePathForcibly . (folder </>)) ["greeted.txt", "studies.txt"]
+      writeFile (folder </> "pages" </> "Ideias.md") "- uma"
+      known <- launch
+      known.screens `shouldBe` [Journal]
+      map (.name) known.pages `shouldBe` ["Ideias"]
+      coursesOf known `shouldBe` Just [Enem, Computing]
+      removePathForcibly folder
   describe "menu" $ do
     let named name = [NewPage Nothing, Naming "Sem título" name, Rest]
         within = [NewPage (Just "Receitas"), Naming "Sem título" "Doces", Rest]

@@ -39,12 +39,13 @@ import Lainbit.Mobile.Practice (Practice, Training, idle)
 import Lainbit.Mobile.Rehearsal (Rehearsal, Step, unrehearsed)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), standard)
+import Lainbit.Mobile.Studies (Studies, everything)
 import Lainbit.Mobile.Syllabus (Syllabus, untouched)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
 import Lainbit.Progress (Mark (..), Progress (..))
 import Lainbit.Properties qualified as Properties
-import Lainbit.Roadmap (Slug, Topic (..), Track (..))
+import Lainbit.Roadmap (Course, Slug, Topic (..), Track (..))
 import Lainbit.Srs (Grade)
 import Lainbit.Store (Store)
 import Lainbit.Training (Focus)
@@ -54,6 +55,7 @@ import Native.View (Contact)
 
 data Screen
   = Journal
+  | Welcome
   | Library
   | Atlas
   | Note PageName
@@ -89,6 +91,7 @@ data Choice
   | Customizing
   | Removing
   | Menu
+  | StudiesChoice
   | PageOptions PageName Contact
   | PageRemoval PageName Contact
   | Searching
@@ -148,6 +151,7 @@ data Model = Model
   , milestones :: Milestones
   , planning :: Planning
   , syllabus :: Syllabus
+  , studies :: Maybe Studies
   , clock :: Maybe (Clock Corner)
   }
 
@@ -177,6 +181,8 @@ data Msg
   | Arranging Planning.Step
   | Browsing Syllabus.Step
   | Jot Topic Text
+  | Pursue Course
+  | Embark Screen
   | StartClock Text Corner Int
   | ToggleClock
   | StopClock
@@ -252,6 +258,7 @@ open window store today progress =
     , milestones = unopened today
     , planning = unplanned today
     , syllabus = untouched
+    , studies = Just everything
     , clock = Nothing
     }
 

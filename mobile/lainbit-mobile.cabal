@@ -70,6 +70,7 @@ library
                       Lainbit.Mobile.Screen.Parts
                       Lainbit.Mobile.Screen.Projects
                       Lainbit.Mobile.Screen.Review
+                      Lainbit.Mobile.Screen.Start
                       Lainbit.Mobile.Screen.Review.Answer
                       Lainbit.Mobile.Screen.Review.Deck
                       Lainbit.Mobile.Screen.Review.Finished
@@ -78,10 +79,12 @@ library
                       Lainbit.Mobile.Screen.Review.Options
                       Lainbit.Mobile.Session
                       Lainbit.Mobile.Settings
+                      Lainbit.Mobile.Studies
                       Lainbit.Mobile.Syllabus
                       Lainbit.Mobile.Tokens
                       Lainbit.Mobile.Trail
                       Lainbit.Mobile.Update
+                      Lainbit.Mobile.Welcome
                       Lainbit.Mobile.Writing
                       Lainbit.Mobile.Writing.Block
                       Lainbit.Mobile.Writing.CardTag
@@ -125,6 +128,8 @@ test-suite spec
                     , aeson
                     , bytestring
                     , containers
+                    , directory
+                    , filepath
                     , hspec >=2.10 && <2.12
                     , lainbit-core
                     , lainbit-mobile

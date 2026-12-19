@@ -23,7 +23,7 @@ import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
 import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
-import Lainbit.Mobile.Lessons (currentSlice, itemPage, trackKey)
+import Lainbit.Mobile.Lessons (courseOf, currentSlice, itemPage, studiesOf, trackKey)
 import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
@@ -38,6 +38,7 @@ import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Rehearsal (rested)
 import Lainbit.Mobile.Session
+import Lainbit.Mobile.Studies (Studies (..), toggled)
 import Lainbit.Mobile.Syllabus (Syllabus (..), turned)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Notes
@@ -248,6 +249,10 @@ update device msg model = case msg of
       then pure kept
       else reviseWith kept topic (Study.marked Studying topic kept.progress)
   Browsing step -> keepTip model {syllabus = turned step model.syllabus}
+  Pursue course -> keepStudies model {studies = Just (toggled course (studiesOf model))}
+  Embark screen -> do
+    home <- keepStudies model {studies = Just (studiesOf model)} >>= again (Tab Journal)
+    if screen == Journal then pure home else again (Go screen) home
   Jot topic item -> do
     named <- settled model
     let page = itemPage topic item
@@ -365,9 +370,14 @@ update device msg model = case msg of
     training step now =
       keepPractice now {practice = trained now.exam step now.practice, choosing = Nothing}
         >>= practising device
-    entering now = case now.screens of
-      Vestibular Questions : _ -> practising device now {practice = unfocused now.practice}
-      _ -> preparing device now
+    attending now = case (now.studies, listToMaybe now.screens >>= courseOf) of
+      (Just studies, Just course)
+        | studies.latest /= course -> keepStudies now {studies = Just studies {latest = course}}
+      _ -> pure now
+    entering arrived =
+      attending arrived >>= \now -> case now.screens of
+        Vestibular Questions : _ -> practising device now {practice = unfocused now.practice}
+        _ -> preparing device now
     charting now
       | take 1 now.screens == [Atlas] =
           now {charted = chart (max 290 (now.window.across - 40)) (map pageInfo now.pages)}

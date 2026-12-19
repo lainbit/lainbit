@@ -13,6 +13,9 @@ module Lainbit.Mobile.Lessons
   , currentSlice
   , isUnfolded
   , itemPage
+  , studiesOf
+  , isStudying
+  , courseOf
   ) where
 
 import Data.List (find)
@@ -24,10 +27,18 @@ import Data.Text qualified as T
 import Lainbit.Curriculum (essentials)
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Studies (Studies (..), only)
 import Lainbit.Mobile.Syllabus (Syllabus (..))
 import Lainbit.Notes (PageName)
 import Lainbit.Parts (Part (..), partsOf)
-import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..), Track (..))
+import Lainbit.Roadmap
+  ( Course (Computing, Enem)
+  , Lesson (..)
+  , Status (..)
+  , Topic (..)
+  , Track (..)
+  , trackCourse
+  )
 import Lainbit.Study qualified as Study
 
 trackKey :: Track -> Text
@@ -102,3 +113,18 @@ isUnfolded model topic name =
 
 itemPage :: Topic -> Text -> PageName
 itemPage topic item = topic.title <> ", " <> item
+
+studiesOf :: Model -> Studies
+studiesOf model = fromMaybe (only Enem) model.studies
+
+isStudying :: Model -> Course -> Bool
+isStudying model course = course `elem` (studiesOf model).courses
+
+courseOf :: Screen -> Maybe Course
+courseOf = \case
+  Vestibular _ -> Just Enem
+  Discipline slug -> trackCourse . (.track) <$> Study.topicAt slug
+  Course -> Just Computing
+  Areas _ -> Just Computing
+  Projects -> Just Computing
+  _ -> Nothing

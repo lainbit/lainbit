@@ -32,12 +32,13 @@ import Lainbit.Mobile.Screen.Note (customizer, note)
 import Lainbit.Mobile.Screen.Projects (projects)
 import Lainbit.Mobile.Screen.Review (review)
 import Lainbit.Mobile.Screen.Review.Deck (deckOptions)
+import Lainbit.Mobile.Screen.Start (start)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Settings (Settings (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Update (retreating, update)
 import Lainbit.Mobile.Writing.Toolbar (suggestions, toolbar)
-import Lainbit.Roadmap (Course (Enem), Topic (..), trackCourse)
+import Lainbit.Roadmap (Course (Computing, Enem))
 import Lainbit.Study qualified as Study
 import Native.Runtime (App (..), Device, Window (..))
 import Native.View
@@ -63,7 +64,7 @@ view model =
       ([keyed "app", fill bg] <> [daylight | isLight model.settings.theme])
       ( column
           [keyed "shell", wide, tall]
-          ( [topBar | not cramped]
+          ( [topBar (current /= Welcome) | not cramped]
               <> [ stack
                      [keyed "body", grow]
                      ( scroll
@@ -91,6 +92,7 @@ view model =
     cramped = model.window.down < shortWindow && not (null writing)
     layers = case model.choosing of
       Just Menu -> [("menu", drawer model)]
+      Just StudiesChoice -> [("menu", drawer model)]
       Just (PageOptions name at) ->
         [ ("menu", drawer model)
         , ("page-options", pageOptions model name at False)
@@ -124,13 +126,14 @@ view model =
                  ] =
           customizer model name
       | not (null writing) = writing
-      | isJust model.naming = []
+      | isJust model.naming || current == Welcome = []
       | otherwise = [tabs model current]
     writing = case model.notebook.front of
       Nothing -> []
       Just name -> toolbar model.notebook name : suggestions (Notebook.sheet name model.notebook) name
     screenView = \case
       Journal -> journal model
+      Welcome -> start model
       Library -> library model
       Atlas -> atlas model
       Note name -> note model name
@@ -142,6 +145,7 @@ view model =
       Vestibular corner' -> exam model corner'
     screenKey = \case
       Journal -> "journal"
+      Welcome -> "start"
       Library -> "library"
       Atlas -> "atlas"
       Note name -> "note-" <> name
@@ -155,36 +159,39 @@ view model =
 shortWindow :: Double
 shortWindow = 480
 
-topBar :: View Msg
-topBar =
+topBar :: Bool -> View Msg
+topBar hasMenu =
   row
     [keyed "top", height 56, padding 0 10 0 10, gap 4]
-    [ image [keyed "logo", width 40, height 40, contain, onTap (Tab Journal)] "logo.png"
-    , stack
-        [ keyed "toggle"
-        , width 41
-        , height 41
-        , corner radius.control
-        , margin 0 0 0 6
-        , onTap (Choose Menu)
-        ]
-        [icon "panel" 23 muted [place Middle Middle]]
-    , column [keyed "space", grow] []
-    , stack
-        [ keyed "search"
-        , width 38
-        , height 38
-        , onTap (Choose Searching)
-        ]
-        [icon "search" 20 muted [place Middle Middle]]
-    , stack
-        [ keyed "sliders"
-        , width 38
-        , height 38
-        , onTap (Choose (Customization Colors))
-        ]
-        [icon "sliders" 20 muted [place Middle Middle]]
-    ]
+    ( [image [keyed "logo", width 40, height 40, contain, onTap (Tab Journal)] "logo.png"]
+        <> [ stack
+               [ keyed "toggle"
+               , width 41
+               , height 41
+               , corner radius.control
+               , margin 0 0 0 6
+               , onTap (Choose Menu)
+               ]
+               [icon "panel" 23 muted [place Middle Middle]]
+           | hasMenu
+           ]
+        <> [ column [keyed "space", grow] []
+           , stack
+               [ keyed "search"
+               , width 38
+               , height 38
+               , onTap (Choose Searching)
+               ]
+               [icon "search" 20 muted [place Middle Middle]]
+           , stack
+               [ keyed "sliders"
+               , width 38
+               , height 38
+               , onTap (Choose (Customization Colors))
+               ]
+               [icon "sliders" 20 muted [place Middle Middle]]
+           ]
+    )
 
 tabs :: Model -> Screen -> View Msg
 tabs model current =
@@ -198,20 +205,17 @@ tabs model current =
     , fill raised
     , gap (if narrow then 2 else 4)
     ]
-    [ tab "Diário" (current == Journal) 0 (Tab Journal)
-    , tab "Páginas" (onPages current) 0 (Tab Library)
-    , tab "Revisar" (current == Review) (length model.session.queue) (Tab Review)
-    , tab "Prova" onExam 0 (Tab (Vestibular Today))
-    , tab "Computação" onCourse 0 (Tab Course)
-    ]
+    ( [ tab "Diário" (current == Journal) 0 (Tab Journal)
+      , tab "Páginas" (onPages current) 0 (Tab Library)
+      , tab "Revisar" (current == Review) (length model.session.queue) (Tab Review)
+      ]
+        <> [tab "Prova" (course' == Just Enem) 0 (Tab (Vestibular Today)) | isStudying model Enem]
+        <> [tab "Computação" (course' == Just Computing) 0 (Tab Course) | isStudying model Computing]
+    )
   where
     narrow = model.window.across < 400
     side = if narrow then 2 else 3
-    onExam = case current of
-      Vestibular _ -> True
-      Discipline slug -> fmap (trackCourse . (.track)) (Study.topicAt slug) == Just Enem
-      _ -> False
-    onCourse = not (onPages current) && not onExam && current `notElem` [Journal, Review]
+    course' = courseOf current
     onPages = \case
       Library -> True
       Atlas -> True
