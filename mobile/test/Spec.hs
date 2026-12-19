@@ -491,6 +491,13 @@ main = hspec $ do
       swapped <- continued [Pursue Computing, Pursue Enem, Embark Course] newcomer
       coursesOf swapped `shouldBe` Just [Computing]
       swapped.screens `shouldBe` [Course, Journal]
+    it "offers on the journal the course seen last" $ do
+      let onJournal tab = continued [Tab tab, Tab Journal] (steps [])
+      exam <- onJournal (Vestibular Today)
+      (.latest) <$> exam.studies `shouldBe` Just Enem
+      computing <- onJournal Course
+      (.latest) <$> computing.studies `shouldBe` Just Computing
+      keysIn (app.view exam) `shouldNotBe` keysIn (app.view computing)
     it "switches courses from the menu" $ do
       opened <- steps [Choose Menu, Choose StudiesChoice]
       offers opened "options" `shouldBe` True

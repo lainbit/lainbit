@@ -4,8 +4,9 @@ module Lainbit.Mobile.Screen.Journal
   ( journal
   ) where
 
-import Data.List (sortOn)
-import Data.Maybe (maybeToList)
+import Control.Applicative ((<|>))
+import Data.List (find, sortOn)
+import Data.Maybe (isJust, maybeToList)
 import Data.Ord qualified as Ord
 import Data.Set (Set)
 import Data.Set qualified as Set
@@ -34,16 +35,22 @@ import Lainbit.Calendar
   , titleOf
   , weekdayOf
   )
+import Lainbit.Curriculum (curriculum)
+import Lainbit.Exam (Item (..), Plan (..))
+import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Screen.Exam.Desk (Errand (..), counted, errandOf)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Settings (Settings (..))
+import Lainbit.Mobile.Studies (current)
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (outline)
 import Lainbit.Notes (Page (..))
 import Lainbit.Progress qualified as Progress
-import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..))
+import Lainbit.Roadmap (Course (Enem), Lesson (..), Status (..), Topic (..), trackCourse)
+import Lainbit.Study qualified as Study
 import Native.Runtime (Window (..))
 import Native.View
 
@@ -234,19 +241,21 @@ heavens model =
       ]
     action
       | due > 0 = Just ("Revisar " <> counted due "cartão" "cartões", Tab Review)
-      | otherwise = invitation <$> nextOnPath model
+      | current (studiesOf model) /= Enem = invitation <$> nextOnPath model
+      | not (isPlanned model) = Just ("Montar meu plano", Go (Vestibular Setup))
+      | otherwise = begin <$> nextOfExam
+    nextOfExam = find ((== Learning) . statusOf model) ofExam <|> find ((== Available) . statusOf model) ofExam
+    ofExam = filter ((== Enem) . trackCourse . (.track)) curriculum
     invitation topic = case nextLesson model topic of
       Just (index, lesson) -> ("Assistir a " <> lectureName index topic, Visit lesson.url)
-      Nothing ->
-        ( (if statusOf model topic == Learning then "Continuar " else "Começar ") <> topic.title
-        , Go (Discipline topic.slug)
-        )
+      Nothing -> begin topic
+    begin topic =
+      ( (if statusOf model topic == Learning then "Continuar " else "Começar ") <> topic.title
+      , Go (Discipline topic.slug)
+      )
 
 lectureName :: Int -> Topic -> Text
 lectureName index topic = "aula " <> number index <> " de " <> topic.title
-
-counted :: Int -> Text -> Text -> Text
-counted amount one many = number amount <> " " <> if amount == 1 then one else many
 
 data Flight = Flight
   { pace :: Double
@@ -301,103 +310,147 @@ petalOf color flight index =
         }
     flutter axis values = Tween {axis, values, seconds = time / 5, elapsed = 0, curve = easing, cycle = Returning}
 
+data Panel = Panel
+  { hue :: Tone
+  , picture :: Text
+  , caption :: Text
+  , title :: Text
+  , target :: Msg
+  }
+
 dayPanel :: Model -> Maybe (View Msg)
-dayPanel model = do
-  topic <- nextOnPath model
-  let hue = toneOf topic.track
-      panelled caption title msg inside =
-        column
-          [keyed "panel", margin 0 20 28 20, corner radius.sheet, fill raised]
-          [ stack
-              [keyed "head", wide, height 124, fill hue.tone, onTap msg]
-              [ image
-                  [ keyed "scene"
-                  , wide
-                  , tall
-                  , filledAt 0.5 0.6
-                  ]
-                  ("scenery/" <> hue.scene <> "-thumb.webp")
-              , image
-                  [ keyed "art"
-                  , width 104
-                  , height 104
-                  , contain
-                  , place End End
-                  , margin 0 12 6 0
-                  ]
-                  (art topic.track)
-              , column
-                  [keyed "title", wide, place Start End, padding 0 120 16 22, gap 4]
-                  [ label
-                      ( [ keyed "caption"
-                        , ink hue.front
-                        , alpha 0.85
-                        , single
-                        ]
-                          <> body 600 13.5
-                          <> [leading 20.9]
-                      )
-                      caption
-                  , label
-                      ( [ keyed "name"
-                        , ink hue.front
-                        , leading 25.3
-                        , tracking (-0.01)
-                        ]
-                          <> display 650 22
-                      )
-                      title
-                  ]
-              ]
-          , column [keyed "body", padding 12 14 14 14] inside
-          ]
-  pure $ case nextLesson model topic of
-    Just (index, lesson) ->
-      panelled
-        (capitalized (lectureName index topic))
-        lesson.title
-        (Visit lesson.url)
-        (upcoming (drop index (lessonsIn model topic)))
-    Nothing ->
-      panelled
-        (if statusOf model topic == Learning then "Continue de onde parou" else "Próximo assunto")
-        topic.title
-        (Go (Discipline topic.slug))
-        [remark topic.summary]
+dayPanel model
+  | current (studiesOf model) /= Enem = lecturePanel model <$> nextOnPath model
+  | isPlanned model = Just (planPanel model)
+  | otherwise =
+      Just $
+        panelled
+          Panel
+            { hue = orange
+            , picture = drawing "sheet"
+            , caption = "Primeiro passo"
+            , title = "Montar meu plano"
+            , target = Go (Vestibular Setup)
+            }
+          [remark "Para saber o que estudar hoje"]
+
+isPlanned :: Model -> Bool
+isPlanned model = isJust model.exam.started
+
+panelled :: Panel -> [View Msg] -> View Msg
+panelled shown inside =
+  column
+    [keyed "panel", margin 0 20 28 20, corner radius.sheet, fill raised]
+    [ stack
+        [keyed "head", wide, height 124, fill shown.hue.tone, onTap shown.target]
+        [ image
+            [keyed "scene", wide, tall, filledAt 0.5 0.6]
+            ("scenery/" <> shown.hue.scene <> "-thumb.webp")
+        , image
+            [keyed "art", width 104, height 104, contain, place End End, margin 0 12 6 0]
+            shown.picture
+        , column
+            [keyed "title", wide, place Start End, padding 0 120 16 22, gap 4]
+            [ label
+                ( [keyed "caption", ink shown.hue.front, alpha 0.85, single]
+                    <> body 600 13.5
+                    <> [leading 20.9]
+                )
+                shown.caption
+            , label
+                ( [keyed "name", atMost 2, ink shown.hue.front, leading 25.3, tracking (-0.01)]
+                    <> display 650 22
+                )
+                shown.title
+            ]
+        ]
+    , column [keyed "body", padding 12 14 14 14, gap 2] inside
+    ]
+
+remark :: Text -> View Msg
+remark = label ([keyed "remark", ink muted, padding 6 10 6 10] <> entryText <> [leading 22.5])
+
+entryOf :: [Attr Msg] -> Text -> Text -> View Msg
+entryOf struckOut title detail =
+  column
+    [keyed "entry", grow, gap 2]
+    [ label ([keyed "title", single, ink foreground] <> body 650 15.5 <> [leading 24] <> struckOut) title
+    , label ([keyed "detail", ink muted] <> body 500 13 <> [leading 20.1]) detail
+    ]
+
+planPanel :: Model -> View Msg
+planPanel model = case Exam.pending model.today model.progress model.exam of
+  first : later ->
+    let shown = errandOf model first
+     in panelled
+          Panel
+            { hue = shown.hue
+            , picture = shown.picture
+            , caption =
+                counted (length later + 1) "coisa" "coisas"
+                  <> " para hoje, "
+                  <> Study.duration (sum (map (.minutes) (first : later)))
+            , title = shown.title
+            , target = shown.target
+            }
+          listed
+  [] ->
+    panelled
+      Panel
+        { hue = purple
+        , picture = drawing "sleep"
+        , caption = "Hoje"
+        , title = "Pronto por hoje"
+        , target = Go (Vestibular Today)
+        }
+      (if null listed then [remark "Agora é descansar. Amanhã tem mais."] else listed)
   where
-    remark = label ([keyed "remark", ink muted, padding 6 10 6 10] <> entryText <> [leading 22.5])
+    listed = zipWith errand [0 ..] (Exam.itemsOf model.exam)
+    errand index item =
+      let shown = errandOf model item
+          done = Exam.isDone model.today model.progress model.exam item
+       in row
+            [keyed (number index <> shown.title), padding 8 8 8 10, gap 10]
+            [ column
+                [keyed "view", grow, onTap shown.target]
+                [ entryOf
+                    (if done then [ink muted, struck] else [])
+                    shown.title
+                    (shown.kind <> ", " <> Study.duration item.minutes)
+                ]
+            , mask
+                (if done then "box-done" else "box")
+                28
+                (if done then shown.hue.tone else rim)
+                [keyed "check", onTap (Replan (Exam.Tick index))]
+            ]
+
+lecturePanel :: Model -> Topic -> View Msg
+lecturePanel model topic = case nextLesson model topic of
+  Just (index, lesson) ->
+    panelled
+      (about (capitalized (lectureName index topic)) lesson.title (Visit lesson.url))
+      (upcoming (drop index (lessonsIn model topic)))
+  Nothing ->
+    panelled
+      ( about
+          (if statusOf model topic == Learning then "Continue de onde parou" else "Próximo assunto")
+          topic.title
+          (Go (Discipline topic.slug))
+      )
+      [remark topic.summary]
+  where
+    about caption title target =
+      Panel {hue = toneOf topic.track, picture = art topic.track, caption, title, target}
     upcoming = \case
       [] -> [remark "Última aula da disciplina"]
       later ->
         label
-          ( [ keyed "caption"
-            , ink muted
-            , tracking 0.04
-            , margin 4 10 6 10
-            ]
-              <> tinyText
-          )
+          ([keyed "caption", ink muted, tracking 0.04, margin 4 10 6 10] <> tinyText)
           "DEPOIS DESTA"
           : [ column
-                [ keyed lesson.url
-                , padding 8 8 8 10
-                , gap 2
-                , margin 0 0 2 0
-                , onTap (Visit lesson.url)
-                ]
-                [ label
-                    ( [ keyed "title"
-                      , ink foreground
-                      , single
-                      ]
-                        <> body 650 15.5
-                        <> [leading 24]
-                    )
-                    lesson.title
-                , label
-                    ([keyed "length", ink muted] <> body 500 13 <> [leading 20.1])
-                    (number lesson.minutes <> " min")
-                ]
+                [keyed lesson.url, padding 8 8 8 10, onTap (Visit lesson.url)]
+                [entryOf [] lesson.title (number lesson.minutes <> " min")]
             | lesson <- take 3 later
             ]
 
