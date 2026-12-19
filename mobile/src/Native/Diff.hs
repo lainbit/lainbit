@@ -106,9 +106,9 @@ update old view
           events = eventsOf view
           was = Map.fromList [(propKey p, p) | p <- old.props]
           now = Map.fromList [(propKey p, p) | p <- props]
+      forM_ (Map.keys (Map.difference was now)) (emit . Unset self)
       forM_ (Map.toList now) $ \(k, p) ->
         unless (Map.lookup k was == Just p) (emit (Set self p))
-      forM_ (Map.keys (Map.difference was now)) (emit . Unset self)
       forM_ events $ \e -> unless (e `elem` old.events) (emit (Listen self e))
       forM_ old.events $ \e -> unless (e `elem` events) (emit (Mute self e))
       children <- reconcile old view.children

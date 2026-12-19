@@ -163,6 +163,10 @@ patched old new =
       (_, second, _) = patch next node new
    in (run (run blank first) second, first, second)
 
+cleared, given :: Op -> [PropKey]
+cleared op = [key | Unset _ key <- [op]]
+given op = [propKey prop | Set _ prop <- [op]]
+
 list :: [Text] -> View ()
 list items = column [gap 8] [label [keyed i] i | i <- items]
 
@@ -1273,6 +1277,10 @@ main = hspec $ do
     it "does nothing when the view is the same" $ do
       let (_, _, ops) = patched (list ["a", "b"]) (list ["a", "b"])
       ops `shouldBe` []
+
+    it "clears what is gone before setting what is new" $ do
+      let (_, _, ops) = patched (column [] [label [keyed "a"] "x"]) (column [] [rich [keyed "a"] [bare "y"]])
+      [key | op <- ops, key <- cleared op <> given op] `shouldBe` [KText, KRuns]
 
     it "sets only the prop that changed" $ do
       let (_, _, ops) = patched (label [size 12] "x") (label [size 14] "x")
