@@ -36,6 +36,10 @@ module Lainbit.Exam
   , nextExam
   , daysUntil
   , waitFor
+  , dueTopics
+  , recall
+  , restore
+  , settleAs
   , weekdayOf
   , isFinished
   , isStarted
@@ -73,7 +77,7 @@ data Weight = Excluded | Normal | Priority
 
 data Kept = Kept
   { state :: CardState
-  , due :: Day
+  , due :: Maybe Day
   , times :: Int
   }
   deriving stock (Show, Eq, Generic)
@@ -377,7 +381,10 @@ agendaAfter work today progress plan
       | topic <-
           take
             mostRecalls
-            (filter ((`notElem` mapMaybe slugOf work.taken) . (.slug)) (dueTopics today progress plan))
+            ( filter
+                ((`notElem` mapMaybe slugOf work.taken) . (.slug))
+                (dueAmong (subjects plan) today progress plan)
+            )
       ]
     afterRecalls = room - total recalls
 
@@ -449,15 +456,19 @@ goalsOf one = case one.task of
   _ -> []
 
 dueTopics :: Day -> Progress -> Plan -> [Topic]
-dueTopics today progress plan = map snd (sortOn fst (mapMaybe waiting (subjects plan)))
+dueTopics = dueAmong curriculum
+
+dueAmong :: [Topic] -> Day -> Progress -> Plan -> [Topic]
+dueAmong topics today progress plan = map snd (sortOn fst (mapMaybe waiting topics))
   where
     waiting topic = case Map.lookup topic.slug plan.kept of
       Just now
-        | now.due <= today
+        | Just due <- now.due
+        , due <= today
         , now.state.seen /= Just today
         , isFinished progress topic
         , isPlanned plan topic.track ->
-            Just (now.due, topic)
+            Just (due, topic)
       _ -> Nothing
 
 chunks :: Int -> [Int]
@@ -548,7 +559,7 @@ tick :: Day -> Progress -> Int -> Plan -> Item -> Plan
 tick today progress index plan one = case one.task of
   Study {} -> plan
   Recall _ slug before
-    | done -> maybe plan (restore slug plan) before
+    | done -> maybe id (restore slug) before plan
     | otherwise -> recall Good today slug plan
   Compose -> plan {written = flipped plan.written}
   Rehearse -> plan {rehearsed = flipped plan.rehearsed}
@@ -569,8 +580,8 @@ recall grade today slug plan = case Map.lookup slug plan.kept of
           { kept = Map.insert slug (keep today slug plan grade (Just start.state) (start.times + 1)) plan.kept
           }
 
-restore :: Slug -> Plan -> Kept -> Plan
-restore slug plan before = (keeping Nothing slug plan) {kept = Map.insert slug before plan.kept}
+restore :: Slug -> Kept -> Plan -> Plan
+restore slug before plan = (keeping Nothing slug plan) {kept = Map.insert slug before plan.kept}
 
 keeping :: Maybe Kept -> Slug -> Plan -> Plan
 keeping before slug = withItems (map change)
@@ -580,17 +591,17 @@ keeping before slug = withItems (map change)
       _ -> one
 
 keep :: Day -> Slug -> Plan -> Grade -> Maybe CardState -> Int -> Kept
-keep today slug plan grade before times = Kept {state, due = fromMaybe wanted (find isQuiet [wanted .. addDays 40 wanted]), times}
+keep today slug plan grade before times = Kept {state, due = Just (fromMaybe wanted (find isQuiet [wanted .. addDays 40 wanted])), times}
   where
     state = Srs.review today grade before
     wanted = addDays (clamp (1, longestWait) (diffDays state.due today)) today
-    isQuiet day = length (filter ((== day) . (.due)) (Map.elems (Map.delete slug plan.kept))) < 2
+    isQuiet day = length (filter ((== Just day) . (.due)) (Map.elems (Map.delete slug plan.kept))) < 2
 
 longestWait :: Integer
 longestWait = 60
 
 waitFor :: Day -> Slug -> Plan -> Maybe Int
-waitFor today slug plan = daysFrom today . (.due) <$> Map.lookup slug plan.kept
+waitFor today slug plan = daysFrom today <$> (Map.lookup slug plan.kept >>= (.due))
 
 wake :: Day -> Progress -> Plan -> Plan
 wake today progress plan
@@ -598,7 +609,7 @@ wake today progress plan
       noticed {current = Just Agenda {day = today, items = agenda today progress noticed}}
   | otherwise = noticed
   where
-    finished = filter (isFinished progress) charged
+    finished = filter (isFinished progress) curriculum
     remaining = Map.restrictKeys plan.kept (Set.fromList (map (.slug) finished))
     noticed = foldl notice plan {kept = remaining} finished
     notice now topic = learn today (if Set.null (Study.goalsDone progress topic) then Easy else Good) topic now
@@ -606,8 +617,13 @@ wake today progress plan
 learn :: Day -> Grade -> Topic -> Plan -> Plan
 learn today grade topic plan
   | topic.slug `Map.member` plan.kept = plan
-  | otherwise =
-      plan {kept = Map.insert topic.slug (keep today topic.slug plan grade Nothing 0) plan.kept}
+  | otherwise = settleAs (Just grade) today topic.slug plan
+
+settleAs :: Maybe Grade -> Day -> Slug -> Plan -> Plan
+settleAs grade today slug plan = plan {kept = Map.insert slug (maybe resting first grade) plan.kept}
+  where
+    first chosen = keep today slug plan chosen Nothing 0
+    resting = (first Good) {due = Nothing}
 
 reshape :: Day -> Progress -> Plan -> Plan
 reshape today progress plan = withItems renewed plan

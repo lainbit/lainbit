@@ -164,7 +164,7 @@ dueAndNew today progress pages =
       , maybe True (Srs.isDue today) state
       ]
 
-requeue :: Grade -> [Card] -> [Card]
+requeue :: Grade -> [a] -> [a]
 requeue grade = \case
   card : rest
     | grade == Again -> rest <> [card]

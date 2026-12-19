@@ -6,8 +6,8 @@ import Data.Set qualified as Set
 import Data.Time.Calendar (Day, addDays, fromGregorian)
 import Lainbit.Exam
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..), emptyProgress)
-import Lainbit.Roadmap (Track (..))
-import Lainbit.Srs (CardState (..))
+import Lainbit.Roadmap (Topic (..), Track (..))
+import Lainbit.Srs (CardState (..), Grade (..))
 import Lainbit.Study qualified as Study
 import Test.Hspec hiding (pending)
 
@@ -68,6 +68,29 @@ spec = describe "Exam" $ do
     waitFor later "redacao-dissertacao" remembered `shouldSatisfy` maybe False (> 0)
     stability forgotten `shouldSatisfy` (< stability remembered)
     revised later learned (Tick index) remembered `shouldBe` opened
+
+  it "brings computing topics back too, outside the exam agenda" $ do
+    let slug = "primeiro-programa"
+        progress = emptyProgress {topics = Map.fromList [(slug, TopicProgress (Just Done) Set.empty)]}
+        kept = wake monday progress begun
+        later = addDays 20 monday
+        dueOn day = map (.slug) (dueTopics day progress kept)
+        recalled = [found | Item {task = Recall _ found _} <- itemsOf (wake later progress kept)]
+    dueOn monday `shouldBe` []
+    dueOn later `shouldBe` [slug]
+    recalled `shouldBe` []
+    map (.slug) (dueTopics later progress (recall Good later slug kept)) `shouldBe` []
+
+  it "settles when a finished topic returns, or that it does not" $ do
+    let slug = "redacao-dissertacao"
+        settledAs grade = settleAs grade monday slug (wake monday learned blank)
+        waits = [waitFor monday slug (settledAs (Just grade)) | grade <- [Hard, Good, Easy]]
+        never = settledAs Nothing
+    waits `shouldBe` [Just 1, Just 3, Just 16]
+    waitFor monday slug never `shouldBe` Nothing
+    dueTopics (addDays 400 monday) learned never `shouldBe` []
+    wake (addDays 1 monday) learned never `shouldSatisfy` ((== never.kept) . (.kept))
+    Aeson.decode (Aeson.encode never) `shouldBe` Just never
 
   it "replans today when its time or a subject changes" $ do
     let rested = revised monday emptyProgress (Spend 0 0) begun
