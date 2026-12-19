@@ -50,6 +50,7 @@ tracks = [
     "Revenue",
     "Banking",
     "SocialSecurity",
+    "Education",
 ]
 
 symbols = {symbol.get("id"): symbol for symbol in props.root.iter(props.NS + "symbol")}

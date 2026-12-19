@@ -333,6 +333,15 @@
 <path d="M172 34v-10" stroke-width="7"/>
 </g>
 </symbol>
+<symbol id="Education" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M118 140l-12 50M204 140l12 50" stroke-width="7"/>
+<path d="M92 34h138v106h-138z" fill="var(--tone)"/>
+<path d="M116 112l18-50 18 50M123 94h22" stroke="#fff6e0" stroke-width="7"/>
+<path d="M172 64h36M172 86h36M172 108h22" stroke="#fff6e0" stroke-width="6"/>
+<use href="#bear" transform="translate(58 188) rotate(0)"/>
+</g>
+</symbol>
 <symbol id="journal" viewBox="0 0 240 200">
 <g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
 <use href="#bear" transform="translate(82 188) rotate(0)"/>
