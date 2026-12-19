@@ -40,6 +40,7 @@ import Lainbit.Format qualified as Format
 import Lainbit.History (History (..))
 import Lainbit.History qualified as History
 import Lainbit.Markup (Token, tokenize)
+import Lainbit.Moment (Moment)
 import Lainbit.Numbered qualified as Numbered
 import Lainbit.Outline (Block (..))
 import Lainbit.Properties (Properties)
@@ -93,6 +94,7 @@ data Msg
   | GoUp
   | GoDown
   | WriteAtEnd
+  | Stamp Text Moment
   | Apply Style Range
   | InsertCode Text
   | TurnInto Int Kind
@@ -198,6 +200,7 @@ update msg model = case msg of
   WriteAtEnd -> case lastRow of
     Just r | T.null r.text -> still (moveTo (Caret r.rowId 0) model)
     _ -> apply (Document.append "" doc) model
+  Stamp title moment -> apply (Document.stamp title moment ((.row) <$> model.focus) doc) model
   Apply style range -> styled style range
   InsertCode language -> insertCode (Format.codeBlock language)
   TurnInto key kind -> retext key (Format.turnInto kind)

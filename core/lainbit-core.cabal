@@ -43,6 +43,7 @@ library
                       Lainbit.Lessons
                       Lainbit.Markup
                       Lainbit.Mock
+                      Lainbit.Moment
                       Lainbit.Notes
                       Lainbit.Numbered
                       Lainbit.Outline

@@ -22,6 +22,8 @@ import Lainbit.Format (Kind (..), Style (Blank, Bold), body, kindOf, prefix, sty
 import Lainbit.Formula (blockOf, readable)
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
+import Lainbit.Moment (Moment (..))
+import Lainbit.Moment qualified as Moment
 import Lainbit.Numbered (shownAt)
 import Lainbit.Outline (Block (Block), normalize)
 import Lainbit.Rich qualified as Rich
@@ -188,6 +190,47 @@ spec = do
 
     it "keeps years and prices as plain text" $
       map kindOf ["2026. fim", "1.5", ". a"] `shouldBe` [Paragraph, Paragraph, Paragraph]
+
+    it "reads the minute of a lecture as the start of a block" $ do
+      let marked = "[1:05](https://youtu.be/abc?t=65) "
+      kindOf (marked <> "a ideia") `shouldBe` Timed marked
+      body (marked <> "a ideia") `shouldBe` "a ideia"
+      kindOf "[site](https://youtu.be/abc?t=65) a" `shouldBe` Paragraph
+
+  describe "Moment" $ do
+    let lecture = Moment "abc"
+        stamped at = Stamp "Laços" (lecture at)
+    it "gives the clock and finds its way back from the address" $ do
+      map Moment.clock [5, 65, 3725] `shouldBe` ["0:05", "1:05", "1:02:05"]
+      Moment.fromAddress (Moment.address (lecture 65)) `shouldBe` Just (lecture 65)
+      map Moment.fromAddress ["https://youtu.be/abc", "https://example.com/abc?t=1"]
+        `shouldBe` [Nothing, Nothing]
+
+    it "opens a section with the name of the lecture and writes after the minute" $
+      contents (run [stamped 5, Type "a ideia" 7] [])
+        `shouldBe` [Block 0 "## Laços", Block 0 "[0:05](https://youtu.be/abc?t=5) a ideia"]
+
+    it "adds to the section of the lecture, before the next heading" $
+      contents
+        ( run
+            [stamped 65]
+            [ Block 0 "## Laços"
+            , Block 0 "[0:05](https://youtu.be/abc?t=5) a"
+            , Block 0 "b"
+            , Block 0 "## Outra"
+            , Block 0 "c"
+            ]
+        )
+        `shouldBe` [ Block 0 "## Laços"
+                   , Block 0 "[0:05](https://youtu.be/abc?t=5) a"
+                   , Block 0 "b"
+                   , Block 0 "[1:05](https://youtu.be/abc?t=65) "
+                   , Block 0 "## Outra"
+                   , Block 0 "c"
+                   ]
+
+    it "loses the minute when erasing at the start" $
+      contents (run [stamped 5, Type "a" 1, Unstyle] []) `shouldBe` [Block 0 "## Laços", Block 0 "a"]
 
   describe "Table" $ do
     it "reads the heading, fills short rows and keeps escaped bars" $

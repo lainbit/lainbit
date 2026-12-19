@@ -29,6 +29,7 @@ import Data.List (find)
 import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
+import Lainbit.Moment qualified as Moment
 import Text.Read (readMaybe)
 
 data Kind
@@ -43,6 +44,7 @@ data Kind
   | Callout
   | Task
   | Done
+  | Timed Text
   deriving stock (Show, Eq)
 
 prefix :: Kind -> Text
@@ -58,18 +60,23 @@ prefix = \case
   Callout -> "> [!note] "
   Task -> "TODO "
   Done -> "DONE "
+  Timed marker -> marker
 
 kindOf :: Text -> Kind
 kindOf source =
   fromMaybe
     Paragraph
-    (find matches [Bullet, Toggle, Title, Subtitle, Heading, Callout, Quote, Task, Done] <|> numbered)
+    ( find matches [Bullet, Toggle, Title, Subtitle, Heading, Callout, Quote, Task, Done]
+        <|> numbered
+        <|> timed
+    )
   where
     matches kind = prefix kind `T.isPrefixOf` source
     numbered = do
       let (digits, rest) = T.span isDigit source
       guard (not (T.null digits) && T.length digits < 4 && ". " `T.isPrefixOf` rest)
       pure (Number digits)
+    timed = Timed . fst <$> Moment.leading source
 
 isItem :: Kind -> Bool
 isItem = \case
@@ -82,6 +89,7 @@ isItem = \case
 
 isSameKind :: Kind -> Kind -> Bool
 isSameKind (Number _) (Number _) = True
+isSameKind (Timed _) (Timed _) = True
 isSameKind one other = one == other
 
 body :: Text -> Text

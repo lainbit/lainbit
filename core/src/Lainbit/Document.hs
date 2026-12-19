@@ -17,6 +17,7 @@ module Lainbit.Document
   , append
   , addChild
   , quiz
+  , stamp
   , indentRow
   , outdentRow
   , mergeUp
@@ -39,6 +40,7 @@ module Lainbit.Document
   , toPlain
   ) where
 
+import Control.Applicative ((<|>))
 import Control.Monad (guard)
 import Data.List (find, mapAccumL)
 import Data.Map.Strict qualified as Map
@@ -47,8 +49,10 @@ import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Format (Kind (Task))
+import Lainbit.Format (Kind (Subtitle, Task, Title))
 import Lainbit.Format qualified as Format
+import Lainbit.Moment (Moment (..))
+import Lainbit.Moment qualified as Moment
 import Lainbit.Outline (Block (Block))
 import Lainbit.Properties (Properties)
 import Lainbit.Properties qualified as Properties
@@ -154,6 +158,29 @@ insertAfter key new doc = case locate key doc of
 
 append :: Text -> Doc -> Edit
 append new doc = insertRow doc.rows 0 new [] doc
+
+stamp :: Text -> Moment -> Maybe Int -> Doc -> Edit
+stamp title moment writing doc = Edit stamped at {offset = T.length marker}
+  where
+    Edit stamped at
+      | any belongs doc.rows = written (writing <|> sectionEnd <|> lastKey doc) marker doc
+      | otherwise =
+          let Edit titled heading = written (lastKey doc) (headed title) doc
+           in insertAfter heading.row marker titled
+    marker = Moment.marker moment
+    headed = (Format.prefix Subtitle <>)
+    belongs r = r.text == headed title || Moment.mentions moment.video r.text
+    lastKey = fmap (.rowId) . listToMaybe . reverse . (.rows)
+    sectionEnd = case break belongs (reverse doc.rows) of
+      (after, r : _) ->
+        (.rowId) <$> listToMaybe (reverse (r : takeWhile (not . isHeading) (reverse after)))
+      _ -> Nothing
+    isHeading r = Format.kindOf r.text `elem` [Title, Subtitle]
+    written key text base = case key >>= (`rowAt` base) of
+      Just r
+        | T.null r.text -> Edit (setText r.rowId text base) (Caret r.rowId 0)
+        | otherwise -> insertAfter r.rowId text base
+      Nothing -> append text base
 
 insertRow :: [Row] -> Int -> Text -> [Row] -> Doc -> Edit
 insertRow before level new after doc =
