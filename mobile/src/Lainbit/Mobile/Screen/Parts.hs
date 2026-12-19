@@ -20,7 +20,6 @@ import Lainbit.Mobile.Writing (outline)
 import Lainbit.Notes (Page (..), PageInfo (..), pageInfo, sameName)
 import Lainbit.Roadmap (Lesson (..), Topic (..))
 import Lainbit.Study qualified as Study
-import Native.Runtime (Window (..))
 import Native.View
 
 data Place = OnPage | Unfolded
@@ -175,12 +174,13 @@ jotTool caption writing =
 
 lecture :: Place -> Model -> Topic -> Lesson -> View Msg
 lecture setting model topic lesson =
-  row
+  supple
     [keyed lesson.url, pad 10, corner 24, gap 14, fill ground]
     [ stack
         [ keyed "cover"
-        , width frame
-        , height (frame * 9 / 16)
+        , width 144
+        , height 81
+        , shrink
         , corner radius.card
         , fill (mix hue.tone bg 0.24)
         , onTap (Visit lesson.url)
@@ -206,7 +206,7 @@ lecture setting model topic lesson =
                ]
         )
     , column
-        [keyed "text", grow, padding 2 0 0 0]
+        [keyed "text", width roomForMarks, grow, padding 2 0 0 0]
         [ column
             [keyed "names", gap 4, onTap (Visit lesson.url)]
             [ label
@@ -223,11 +223,10 @@ lecture setting model topic lesson =
   where
     hue = toneOf topic.track
     chosen = Map.lookup lesson.url model.watches
-    (ground, pressed, inset) = case setting of
-      OnPage -> (lifted, liftedButton, 0)
-      Unfolded -> (bg, mix hue.tone bg 0.18, 36)
-    frame = max 84 (min 144 (model.window.across - 2 * gutter - inset - 34 - marksWidth))
-    marksWidth = 166
+    (ground, pressed) = case setting of
+      OnPage -> (lifted, liftedButton)
+      Unfolded -> (bg, mix hue.tone bg 0.18)
+    roomForMarks = 166
     marking watch = onTap (Watch topic lesson.url watch)
     choices =
       [ row

@@ -6,7 +6,7 @@ import Data.Aeson qualified as Aeson
 import Data.Aeson.KeyMap qualified as KeyMap
 import Data.ByteString (ByteString)
 import Data.ByteString qualified as BS
-import Data.List (permutations, subsequences)
+import Data.List (nub, permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isJust, listToMaybe, maybeToList)
@@ -455,6 +455,12 @@ main = hspec $ do
       has untried "tip" `shouldBe` True
       hidden <- app.update (Browsing Syllabus.HideTip) untried
       has hidden "tip" `shouldBe` False
+    it "lets only the thumbnail give way in a lecture card" $ do
+      model <- on algorithms []
+      let nodesOf node = node : concatMap nodesOf node.children
+          cards = [node | node <- nodesOf (app.view model), node.widget == Supple]
+          yielding card = [inner.key | inner <- card.children, KShrink `elem` map propKey inner.props]
+      nub (map yielding cards) `shouldBe` [[Just "cover"]]
     it "lists the books of the discipline" $ do
       model <- on algorithms []
       has model "books" `shouldBe` True
