@@ -30,7 +30,7 @@ import GHC.Generics (Generic)
 type Slug = Text
 
 data Course = Computing | Enem | CivilService
-  deriving stock (Show, Eq, Enum, Bounded, Generic)
+  deriving stock (Show, Read, Eq, Enum, Bounded, Generic)
   deriving anyclass (ToJSON, FromJSON)
 
 courseName :: Course -> Text
