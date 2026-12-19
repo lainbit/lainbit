@@ -31,6 +31,7 @@ import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
 import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
+import Lainbit.Mobile.Lessons (Slice (..), isUnfolded, itemPage, lessonsIn, slices)
 import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Model
   ( Aspect (ByBoard)
@@ -41,6 +42,7 @@ import Lainbit.Mobile.Model
   , Msg (..)
   , Screen (..)
   , Section (..)
+  , Watch (..)
   , open
   , propertiesOf
   )
@@ -82,6 +84,7 @@ import Lainbit.Mobile.Rich (Touch (..), touched)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Settings qualified as Settings
+import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
 import Lainbit.Mock (Mock (..), Part (area), Sitting (..), Taken (..), averageOf, hitsOf)
@@ -90,7 +93,7 @@ import Lainbit.Outline (Block (..))
 import Lainbit.Progress (emptyProgress)
 import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
 import Lainbit.Questions qualified as Questions
-import Lainbit.Roadmap (Topic (..), Track (..))
+import Lainbit.Roadmap (Lesson (..), Topic (..), Track (..))
 import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Srs (Grade (..))
@@ -180,6 +183,9 @@ creates ops = length [() | Create {} <- ops]
 
 keysIn :: View msg -> [Text]
 keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
+
+head' :: [a] -> a
+head' = foldr const (error "nothing here")
 
 main :: IO ()
 main = hspec $ do
@@ -385,6 +391,73 @@ main = hspec $ do
         model <- steps [Open topic.title]
         take 1 model.screens `shouldBe` [Discipline topic.slug]
 
+  describe "discipline" $ do
+    let on topic msgs = steps (Go (Discipline topic.slug) : msgs)
+        topicAt slug = foldr const (error "no topic") (Study.topicAt slug)
+        algorithms = topicAt "algoritmos"
+        has model = (`elem` keysIn (app.view model))
+        addresses model topic = map (.url) (lessonsIn model topic)
+        unfolded model topic = [slice.name | slice <- slices model topic, isUnfolded model topic slice.name]
+    it "opens only the part of the next lecture" $ do
+      model <- on algorithms []
+      unfolded model algorithms `shouldBe` ["Fundamentos"]
+    it "keeps a finished part open and opens the next one" $ do
+      model <- on algorithms []
+      let first = foldr const (error "no part") (slices model algorithms)
+      finished <- on algorithms [Watch algorithms lesson.url Watched | lesson <- first.lessons]
+      unfolded finished algorithms `shouldBe` ["Fundamentos", "Ordenação"]
+    it "folds and unfolds a part by hand" $ do
+      let turning isOpen = Browsing (Syllabus.Unfold "algoritmos" "Fundamentos" isOpen)
+      folded <- on algorithms [turning False]
+      unfolded folded algorithms `shouldBe` []
+      again <- app.update (turning True) folded
+      unfolded again algorithms `shouldBe` ["Fundamentos"]
+    it "has the next three lectures of a long part until asked for all" $ do
+      untried <- steps []
+      let (topic, long) =
+            foldr
+              const
+              (error "no long part")
+              [ (one, slice)
+              | one <- curriculum
+              , slice <- slices untried one
+              , length slice.lessons > 4
+              , isUnfolded untried one slice.name
+              ]
+          urls = map (.url) long.lessons
+          listed model = filter (`elem` urls) (keysIn (app.view model))
+      short <- on topic []
+      listed short `shouldBe` take 3 urls
+      further <- app.update (Watch topic (head' urls) Watched) short
+      listed further `shouldBe` take 3 (drop 1 urls)
+      whole <- app.update (Browsing (Syllabus.Lengthen topic.slug long.name)) short
+      listed whole `shouldBe` urls
+    it "keeps the notes of an item on a page inside the discipline" $ do
+      let item = "Notação assintótica"
+          page = itemPage algorithms item
+          note = Browsing (Syllabus.Annotate page)
+      closed <- on algorithms []
+      has closed "unwritten" `shouldBe` False
+      opened <- app.update note closed
+      has opened "unwritten" `shouldBe` True
+      written <- app.update (Jot algorithms item) opened >>= app.update (Typing page "limite" 6)
+      has written "unwritten" `shouldBe` False
+      map (.name) written.pages `shouldMatchList` [algorithms.title, page]
+      Map.lookup "dentro" (propertiesOf written page) `shouldBe` Just (Tree.inside algorithms.title)
+      has written ("outline-" <> page) `shouldBe` True
+    it "offers to start over only while learning" $ do
+      untried <- on algorithms []
+      has untried "restart" `shouldBe` False
+      learning <- app.update (Watch algorithms (head' (addresses untried algorithms)) Watched) untried
+      has learning "restart" `shouldBe` True
+    it "hides the tip for good" $ do
+      untried <- on algorithms []
+      has untried "tip" `shouldBe` True
+      hidden <- app.update (Browsing Syllabus.HideTip) untried
+      has hidden "tip" `shouldBe` False
+    it "lists the books of the discipline" $ do
+      model <- on algorithms []
+      has model "books" `shouldBe` True
   describe "menu" $ do
     let named name = [NewPage Nothing, Naming "Sem título" name, Rest]
         within = [NewPage (Just "Receitas"), Naming "Sem título" "Doces", Rest]
@@ -785,7 +858,6 @@ main = hspec $ do
     it "skips a subject already known and takes it back" $ do
       let topic = head' (Exam.topicsIn Exam.blank Writing)
           finished model = Exam.isFinished model.progress topic
-          head' = foldr const (error "no topic")
       ready <- planned
       learned <- app.update (Know topic) ready
       finished learned `shouldBe` True

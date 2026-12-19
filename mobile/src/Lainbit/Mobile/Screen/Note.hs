@@ -1,5 +1,6 @@
 module Lainbit.Mobile.Screen.Note
   ( note
+  , beneath
   , customizer
   ) where
 
@@ -23,14 +24,16 @@ note :: Model -> PageName -> View Model.Msg
 note model name =
   column
     [keyed "note", padding 0 0 120 0]
-    ( [banner model name above, outline model name (Just 120), inside]
-        <> [mentions | not (null citing)]
-    )
+    ([banner model name above, outline model name (Just 120)] <> beneath model [] name)
   where
-    infos = map pageInfo model.pages
-    above = filter (not . (.journal)) (Tree.ancestors infos name)
+    above = filter (not . (.journal)) (Tree.ancestors (map pageInfo model.pages) name)
+
+beneath :: Model -> [PageName] -> PageName -> [View Model.Msg]
+beneath model hidden name = inside : [mentions | not (null citing)]
+  where
+    infos = filter ((`notElem` hidden) . (.name)) (map pageInfo model.pages)
     links = (fst (lookOf model name)).tone
-    citing = backlinks name model.pages
+    citing = filter ((`notElem` hidden) . (.page)) (backlinks name model.pages)
     inside =
       column
         [keyed "inside", margin 12 20 12 14, gap 2]

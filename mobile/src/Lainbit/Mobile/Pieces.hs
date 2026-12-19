@@ -4,6 +4,8 @@ module Lainbit.Mobile.Pieces
   , lead
   , actions
   , primary
+  , watching
+  , bannerInk
   , resume
   , plain
   , quiet
@@ -11,8 +13,8 @@ module Lainbit.Mobile.Pieces
   , thumb
   , scenery
   , lectureTime
-  , partList
   , crumbs
+  , trailTo
   , pageMark
   , covering
   , tally
@@ -23,10 +25,8 @@ module Lainbit.Mobile.Pieces
   ) where
 
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust)
-import Data.Set qualified as Set
+import Data.Maybe (maybeToList)
 import Data.Text (Text)
-import Data.Text qualified as T
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
@@ -34,8 +34,7 @@ import Lainbit.Mobile.Rich (shownOf)
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (PageInfo (..), PageName)
 import Lainbit.Rich qualified as Rich
-import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..), Track)
-import Lainbit.Study qualified as Study
+import Lainbit.Roadmap (Status (..), Topic (..), Track)
 import Native.View
 
 cover :: Tone -> Maybe Text -> Double -> Double -> [View Msg] -> [View Msg] -> View Msg
@@ -94,16 +93,26 @@ veil :: Double -> View Msg
 veil depth = column [keyed "veil", wide, tall, fill (faded shade depth), onTap Close] []
 
 crumbs :: Color -> [(Text, Msg)] -> Text -> View Msg
-crumbs color path here =
-  row
-    [keyed "crumbs", place Start Start, margin 12 14 0 14]
-    (concatMap step path <> [label ([keyed "here", padding 4 6 4 6, single] <> lettering) here])
+crumbs color path here = crumbLine (concatMap following path <> [crumb color here Nothing])
   where
-    lettering = [ink color] <> asideText
-    step (name, msg) =
-      [ label ([keyed name, padding 4 6 4 6, onTap msg] <> lettering) name
-      , label ([keyed (name <> "-slash"), margin 0 4.8 0 2] <> lettering) "/"
-      ]
+    following (name, msg) = [crumb color name (Just msg), slash color name]
+
+trailTo :: Color -> [(Text, Msg)] -> View Msg
+trailTo color path = crumbLine (drop 1 (concatMap led path))
+  where
+    led (name, msg) = [slash color name, crumb color name (Just msg)]
+
+crumbLine :: [View Msg] -> View Msg
+crumbLine = row [keyed "crumbs", place Start Start, margin 12 14 0 14]
+
+crumb :: Color -> Text -> Maybe Msg -> View Msg
+crumb color name msg =
+  label
+    ([keyed name, padding 4 6 4 6, single, ink color] <> map onTap (maybeToList msg) <> asideText)
+    name
+
+slash :: Color -> Text -> View Msg
+slash color name = label ([keyed (name <> "-slash"), margin 0 4.8 0 2, ink color] <> asideText) "/"
 
 gridOf :: Int -> Double -> Double -> [View msg] -> View msg
 gridOf across between down cells = column [keyed "grid", gap down] (zipWith gridLine [0 ..] (chunks cells))
@@ -158,27 +167,45 @@ lead hue =
 actions :: [View Msg] -> View Msg
 actions = flow [keyed "actions", margin 18 (-8) (-8) 0, gap 8]
 
-primary :: Tone -> Text -> Bool -> Text -> Maybe Text -> Msg -> View Msg
-primary hue name play content extra msg =
-  row
-    [keyed name, padding 11 20 11 20, corner radius.card, fill ground, gap 8, onTap msg]
-    ( [icon "play" 20 letters [keyed "play"] | play]
-        <> [label ([keyed "text", ink letters] <> actionText) content]
-        <> [label ([keyed "extra", ink letters] <> body 600 13.33 <> [leading 20.67]) e | Just e <- [extra]]
-    )
+primary :: Tone -> Text -> Text -> Msg -> View Msg
+primary hue name content = pressing hue name [label ([keyed "text", ink letters] <> actionText) content]
   where
-    (ground, letters)
-      | hue.dark = (hue.tone, darkInk)
-      | otherwise = (hue.front, paper)
+    (_, letters) = bannerInk hue
+
+watching :: Tone -> Text -> Msg -> View Msg
+watching hue content =
+  pressing
+    hue
+    "watch"
+    [ icon "play" 20 letters [keyed "play"]
+    , label ([keyed "text", ink letters] <> actionText) content
+    ]
+  where
+    (_, letters) = bannerInk hue
+
+pressing :: Tone -> Text -> [View Msg] -> Msg -> View Msg
+pressing hue name content msg =
+  row
+    [ keyed name
+    , padding 11 20 11 20
+    , corner radius.card
+    , fill (fst (bannerInk hue))
+    , gap 8
+    , onTap msg
+    ]
+    content
+
+bannerInk :: Tone -> (Color, Color)
+bannerInk hue
+  | hue.dark = (hue.tone, darkInk)
+  | otherwise = (hue.front, paper)
 
 resume :: Tone -> Model -> Topic -> View Msg
 resume hue model topic =
   primary
     hue
     "start"
-    False
     ((if statusOf model topic == Learning then "Continuar " else "Começar por ") <> topic.title)
-    Nothing
     (Go (Discipline topic.slug))
 
 plain :: Text -> Msg -> View Msg
@@ -222,169 +249,3 @@ lectureTime minutes
   | minutes <= 0 = ""
   | minutes < 60 = ", " <> number minutes <> " min"
   | otherwise = ", " <> number ((minutes + 30) `div` 60) <> " h"
-
-partList :: Double -> Model -> Topic -> View Msg
-partList spacing model topic = column [keyed "parts", gap spacing] (map (part model topic) (slices model topic))
-
-part :: Model -> Topic -> Slice -> View Msg
-part model topic slice =
-  column
-    [keyed slice.name, gap 8]
-    ( [ row
-          [keyed "heading", gap 10]
-          ( label
-              ( [ keyed "name"
-                , balance
-                , ink foreground
-                , leading 23.75
-                , tracking (-0.025)
-                ]
-                  <> display 700 19
-              )
-              slice.name
-              : [ label
-                    ( [ keyed "count"
-                      , ink (if whole then legible hue.tone else muted)
-                      ]
-                        <> display 500 15
-                    )
-                    (number doneHere <> "/" <> number (length slice.goals))
-                | not (null slice.goals)
-                ]
-          )
-      ]
-        <> [ flow
-               [ keyed "goals"
-               , margin 0 (-26) (-2) 0
-               ]
-               (map goal slice.goals)
-           | not (null slice.goals)
-           ]
-        <> [ column
-               [ keyed "lectures"
-               , margin 0 (-12) 0 (-12)
-               , gap 6
-               ]
-               (map lecture slice.lessons)
-           | not (null slice.lessons)
-           ]
-    )
-  where
-    hue = toneOf topic.track
-    done = Study.goalsDone model.progress topic
-    doneHere = length (filter (`Set.member` done) slice.goals)
-    whole = doneHere == length slice.goals
-    goal g =
-      let ticked = g `Set.member` done
-       in row
-            [keyed g, padding 7 0 7 0, gap 12, margin 0 26 2 0, onTap (Toggle topic g)]
-            [ mask
-                (if ticked then "box-done" else "box")
-                26
-                (if ticked then hue.tone else rim)
-                [ keyed "box"
-                , place Start Start
-                , margin (-1) (-2) 0 (-2)
-                ]
-            , label ([keyed "text", ink (if ticked then muted else foreground)] <> copyText) g
-            ]
-    lecture lesson =
-      let chosen = Map.lookup lesson.url model.watches
-       in column
-            [keyed lesson.url, pad 12, corner 24]
-            [ row
-                [keyed "main", gap 14]
-                [ stack
-                    [ keyed "cover"
-                    , width 124
-                    , height 69.75
-                    , corner radius.card
-                    , fill (mix hue.tone bg 0.24)
-                    , onTap (Visit lesson.url)
-                    ]
-                    ( [ image
-                          [ keyed "thumbnail"
-                          , wide
-                          , tall
-                          , alpha (if isJust chosen then 0.45 else 1)
-                          ]
-                          address
-                      | Just address <- [thumbnail lesson]
-                      ]
-                        <> [ stack
-                               ( circle 30
-                                   <> [ keyed "play"
-                                      , fill (rgba 0x100e16 0.78)
-                                      , place Middle Middle
-                                      , margin 0 0 14 0
-                                      ]
-                               )
-                               [icon "play-solid" 13 (rgb 0xffffff) [place Middle Middle]]
-                           , label
-                               ( [ keyed "length"
-                                 , place End End
-                                 , margin 0 5 6 0
-                                 , padding 1 6 1 6
-                                 , corner 8
-                                 , fill (rgba 0x100e16 0.82)
-                                 , ink (rgb 0xffffff)
-                                 ]
-                                   <> body 600 11.5
-                                   <> [leading 16.1]
-                               )
-                               (Study.duration lesson.minutes)
-                           ]
-                    )
-                , column
-                    [keyed "text", grow, place Start Middle, onTap (Visit lesson.url)]
-                    [ label
-                        ( [ keyed "title"
-                          , ink (if isJust chosen then muted else foreground)
-                          ]
-                            <> body 600 17
-                            <> [leading 22.95]
-                        )
-                        lesson.title
-                    , label
-                        ( [ keyed "teacher"
-                          , ink muted
-                          , margin 3 0 0 0
-                          ]
-                            <> asideText
-                        )
-                        lesson.teacher
-                    ]
-                ]
-            , row
-                [keyed "marks", hug, gap 6, margin 6 0 0 (-9)]
-                ( maybe
-                    (map (markButton lesson False) [minBound .. maxBound])
-                    (\w -> [markButton lesson True w])
-                    chosen
-                )
-            ]
-    markButton lesson picked w =
-      let (shape, content, color) = case w of
-            Watched -> ("check", "Assisti", green.tone)
-            Skipped -> ("skip", "Não precisei", blue.tone)
-            Unhelpful -> ("thumb-down", "Não ajudou", orange.tone)
-          shown = if picked then legible color else muted
-       in row
-            ( [ keyed (T.pack (show w))
-              , padding 7 12 7 9
-              , corner radius.control
-              , gap 6
-              , onTap (Watch topic lesson.url w)
-              ]
-                <> (if picked then [fill (mix color bg 0.2), margin 4 0 0 9] else [])
-            )
-            [ icon shape 16 shown [keyed "icon"]
-            , label ([keyed "text", ink shown] <> captionText <> [leading 18.2]) content
-            ]
-
-thumbnail :: Lesson -> Maybe Text
-thumbnail lesson = case T.breakOn "v=" lesson.url of
-  (_, rest)
-    | not (T.null rest) ->
-        Just ("https://i.ytimg.com/vi/" <> T.takeWhile (/= '&') (T.drop 2 rest) <> "/mqdefault.jpg")
-  _ -> Nothing

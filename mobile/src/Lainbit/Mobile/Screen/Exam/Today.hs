@@ -52,7 +52,7 @@ banner model = case Exam.pending model.today model.progress model.exam of
           (Just (still <> ", " <> time))
           shown.title
           (T.concat (take 1 shown.notes))
-          [primary shown.hue "begin" False shown.act Nothing shown.target]
+          [primary shown.hue "begin" shown.act shown.target]
   []
     | daysLeft == Just 0 ->
         opening
@@ -77,7 +77,7 @@ banner model = case Exam.pending model.today model.progress model.exam of
     daysLeft = Exam.daysUntil model.today model.exam
     asleep = opening purple (drawing "sleep") . Just
     more content =
-      [ primary purple "more" False content Nothing (Replan StudyMore)
+      [ primary purple "more" content (Replan StudyMore)
       | Just _ <- [Exam.extra model.today model.progress model.exam]
       ]
 

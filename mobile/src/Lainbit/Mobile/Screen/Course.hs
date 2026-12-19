@@ -72,12 +72,9 @@ course model =
       Nothing -> []
       Just topic -> case nextLesson model topic of
         Just (n, lesson) ->
-          [ primary
+          [ watching
               green
-              "watch"
-              True
               ("Assistir a aula " <> number n <> " de " <> topic.title)
-              Nothing
               (Visit lesson.url)
           , plain "Ver a disciplina" (Go (Discipline topic.slug))
           ]

@@ -39,6 +39,8 @@ import Lainbit.Mobile.Practice (Practice, Training, idle)
 import Lainbit.Mobile.Rehearsal (Rehearsal, Step, unrehearsed)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), standard)
+import Lainbit.Mobile.Syllabus (Syllabus, untouched)
+import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
 import Lainbit.Progress (Mark (..), Progress (..))
 import Lainbit.Properties qualified as Properties
@@ -145,6 +147,7 @@ data Model = Model
   , admission :: Admission
   , milestones :: Milestones
   , planning :: Planning
+  , syllabus :: Syllabus
   , clock :: Maybe (Clock Corner)
   }
 
@@ -172,6 +175,8 @@ data Msg
   | Applying Admission.Step
   | Dating Milestones.Step
   | Arranging Planning.Step
+  | Browsing Syllabus.Step
+  | Jot Topic Text
   | StartClock Text Corner Int
   | ToggleClock
   | StopClock
@@ -246,6 +251,7 @@ open window store today progress =
     , admission = unlisted
     , milestones = unopened today
     , planning = unplanned today
+    , syllabus = untouched
     , clock = Nothing
     }
 

@@ -3,9 +3,10 @@ module Lainbit.Mobile.Screen.Discipline
   ) where
 
 import Data.Map.Strict qualified as Map
-import Data.Set qualified as Set
+import Data.Maybe (maybeToList)
+import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Curriculum (stageOf)
+import Lainbit.Books (booksOf)
 import Lainbit.Editor (Msg (WriteAtEnd))
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
@@ -13,19 +14,23 @@ import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
 import Lainbit.Mobile.Practice (Practice (..))
+import Lainbit.Mobile.Screen.Note (beneath)
+import Lainbit.Mobile.Screen.Parts (Place (..), jotTool, partList)
+import Lainbit.Mobile.Syllabus (Step (HideTip), Syllabus (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (outline)
 import Lainbit.Progress (Mark (..))
 import Lainbit.Questions (topicsOn)
 import Lainbit.Roadmap
-  ( Course (Enem)
-  , Lesson (..)
+  ( Book (..)
+  , Course (Enem)
   , Resource (..)
   , Status (..)
   , Topic (..)
   , trackCourse
   , trackName
   )
+import Lainbit.Roadmap qualified as Roadmap
 import Lainbit.Study qualified as Study
 import Lainbit.Training (Focus (OnTopic))
 import Native.View
@@ -34,153 +39,191 @@ discipline :: Model -> Topic -> View Model.Msg
 discipline model topic =
   column
     [keyed "topic", padding 0 0 120 0]
-    [ cover
-        hue
-        (Just (art topic.track))
-        50
-        142
-        [ if forExam
-            then crumbs hue.front [("Matérias", Tab (Vestibular Subjects))] "Assunto"
-            else crumbs hue.front [("Computação", Tab Course)] "Disciplina"
-        ]
-        ( [ kicker
-          , headline hue topic.title
-          , lead hue topic.summary
-          ]
-            <> [courseLink | length lessons >= 5, not forExam]
-            <> [actions buttons]
-        )
+    [ banner model topic
     , column
-        [keyed "topic-body", padding 0 20 0 20, gap 64]
-        ( [partList 36 model topic]
-            <> [notes]
-            <> [ section
-                   "Projeto"
-                   [ label
-                       ( [ keyed "project"
-                         , ink foreground
-                         ]
-                           <> copyText
-                       )
-                       topic.project
-                   ]
-               | not (T.null topic.project)
-               ]
-            <> [ section
-                   "Questões deste tópico"
-                   [ label
-                       ( [ keyed "practice"
-                         , ink (legible hue.tone)
-                         , padding 4 0 4 0
-                         , onTap (Practise (OnTopic topic.slug))
-                         ]
-                           <> actionText
-                       )
-                       ( if count == 1
-                           then "Responder 1 questão de prova anterior"
-                           else "Responder " <> number count <> " questões de provas anteriores"
-                       )
-                   ]
-               | Just count <- [Map.lookup topic.slug (topicsOn model.practice.shelves)]
-               ]
-            <> [section "Para ler" (map reading topic.resources) | not (null topic.resources)]
-            <> [section "Antes deste" (map neighbour (Study.before topic)) | not (null (Study.before topic))]
-            <> [section "Depois deste" (map neighbour (Study.after topic)) | not (null (Study.after topic))]
+        [keyed "topic-body", padding 0 gutter 0 gutter, gap 64]
+        ( [tip | model.syllabus.hasTip]
+            <> [partList OnPage model topic, notes model topic]
+            <> [practice count | Just count <- [Map.lookup topic.slug (topicsOn model.practice.shelves)]]
+            <> [reading topic | not (T.null topic.project && null (booksOf topic.slug) && null topic.resources)]
+            <> [neighbours "Antes deste" earlier | not (null earlier)]
+            <> [neighbours "Depois deste" later | not (null later)]
+            <> [restart | statusOf model topic == Learning]
         )
     ]
   where
-    forExam = trackCourse topic.track == Enem
     hue = toneOf topic.track
-    status = statusOf model topic
+    (earlier, later) = (Study.before topic, Study.after topic)
+    practice count =
+      section
+        "Questões deste tópico"
+        22
+        [ label
+            ([keyed "practice", ink (legible hue.tone), onTap (Practise (OnTopic topic.slug))] <> copyText)
+            ( if count == 1
+                then "Responder 1 questão de prova anterior"
+                else "Responder " <> number count <> " questões de provas anteriores"
+            )
+        ]
+    restart =
+      label
+        ([keyed "restart", hug, ink muted, padding 8 0 8 0, onTap (Restart topic)] <> captionText)
+        "Recomeçar"
+
+banner :: Model -> Topic -> View Model.Msg
+banner model topic =
+  cover
+    hue
+    (Just (art topic.track))
+    84
+    150
+    [trailTo hue.front path]
+    [ label
+        ( [keyed "headline", balance, ink hue.front, leading 41.44, tracking (-0.015)]
+            <> display 800 37
+        )
+        topic.title
+    , label
+        ([keyed "lead", ink hue.front, margin 14 0 0 0] <> body 500 16 <> [leading 25.6])
+        topic.summary
+    , flow [keyed "actions", margin 24 (-24) (-4) 0] buttons
+    ]
+  where
+    hue = toneOf topic.track
+    path
+      | trackCourse topic.track == Enem = [("Matérias", Tab (Vestibular Subjects))]
+      | otherwise =
+          [ ("Computação", Tab Course)
+          , (trackName topic.track, Go (Areas (Just topic.track)))
+          ]
     lessons = lessonsIn model topic
     seen = length (filter (watched model) lessons)
-    link name content msg =
-      column
-        [keyed name, hug, onTap msg]
-        [ label ([keyed "text", ink hue.front] <> actionText) content
-        , column [keyed "line", wide, height 2, fill hue.front, margin (-2) 0 0 0] []
-        ]
-    kicker =
-      row
-        [keyed "kicker", margin 14 0 0 0, gap 14]
-        [ if forExam
-            then link "course" "ENEM" (Tab (Vestibular Subjects))
-            else case stageOf topic.slug of
-              Just n -> link "semester" (number n <> "º semestre") (Tab Course)
-              Nothing -> label ([keyed "semester", ink hue.front] <> actionText) "Optativa"
-        , link
-            "track"
-            (trackName topic.track)
-            (Go (if forExam then Vestibular Subjects else Areas (Just topic.track)))
-        ]
-    teachers = Set.toList (Set.fromList (map (\l -> l.teacher) lessons))
-    courseLink =
-      label
-        ( [ keyed "course"
-          , hug
-          , ink hue.front
-          , limit 244
-          , margin 10 0 0 0
-          , alpha 0.85
-          ]
-            <> actionText
-            <> [leading 23.2]
-        )
-        ( number (length lessons)
-            <> " aulas"
-            <> lectureTime (sum (map (\l -> l.minutes) lessons))
-            <> (case teachers of [t] -> " com " <> t; _ -> "")
-        )
-    watch = case nextLesson model topic of
+    status = statusOf model topic
+    buttons = case nextLesson model topic of
       Just (_, lesson) ->
-        [ primary
-            hue
+        [ pressed
             "watch"
-            True
-            "Assistir"
-            (Just (number seen <> "/" <> number (length lessons)))
             (Visit lesson.url)
-        ]
-      Nothing -> []
-    main' content msg
-      | null watch = primary hue content False content Nothing msg
-      | otherwise = plain content msg
-    buttons =
-      watch
-        <> case status of
-          Learned -> [main' "Voltar a estudar" (MarkAs Studying topic)]
-          Learning ->
-            [ main' "Marcar como aprendido" (MarkAs Done topic)
-            , quiet hue "Recomeçar" (Restart topic)
+            [ icon "play" 20 letters [keyed "play"]
+            , label ([keyed "text", ink letters] <> strong) "Assistir"
+            , label
+                ([keyed "count", ink letters] <> body 600 14.17)
+                (number seen <> "/" <> number (length lessons))
             ]
-          _ ->
-            [ main' "Começar a estudar" (MarkAs Studying topic)
-            , quiet hue "Já sei isso" (MarkAs Done topic)
-            ]
-        <> [quiet hue "Anotar" (Write topic.title [WriteAtEnd])]
-    notes =
-      column
-        [keyed "notes", margin 0 (-20) 0 (-20)]
-        [ label ([keyed "heading", ink foreground, margin 0 20 12 20] <> headingText) "Suas notas"
-        , outline model topic.title (Just 56)
+        , whisper settling (MarkAs settled topic)
         ]
-    section title content =
-      column
-        [keyed title, gap 12]
-        (label ([keyed "heading", balance, ink foreground] <> headingText) title : content)
-    reading resource =
-      label
-        ( [ keyed resource.url
-          , ink (legible hue.tone)
-          , padding 4 0 4 0
-          , onTap (Visit resource.url)
+      Nothing
+        | status `elem` [Learning, Learned] -> [worded settling (MarkAs settled topic)]
+        | otherwise ->
+            [ worded "Começar a estudar" (MarkAs Studying topic)
+            , whisper settling (MarkAs settled topic)
+            ]
+    (settling, settled) = case status of
+      Learned -> ("Voltar a estudar", Studying)
+      Learning -> ("Marcar como aprendido", Done)
+      _ -> ("Já sei isso", Done)
+    (ground, letters) = bannerInk hue
+    strong = body 600 17
+    apart = margin 0 24 4 0
+    pressed name msg =
+      row [keyed name, hug, apart, padding 14 26 14 26, corner radius.card, fill ground, gap 8, onTap msg]
+    worded content msg = pressed content msg [label ([keyed "text", ink letters] <> strong) content]
+    whisper content msg =
+      button
+        ([keyed content, apart, padding 14.75 0 14.75 0, ink hue.front, onTap msg] <> actionText)
+        content
+
+tip :: View Model.Msg
+tip =
+  row
+    [keyed "tip", margin 0 0 (-28) 0, gap 10]
+    [ image [keyed "friend", width 38, height 38, contain] (drawing "bit")
+    , label
+        ([keyed "text", grow, ink muted] <> body 400 15 <> [leading 20.25])
+        "Toque em um item para anotar nele."
+    , stack
+        [keyed "hide", width 38, height 38, margin 0 (-12) 0 0, onTap (Browsing HideTip)]
+        [icon "close" 15 muted [keyed "close", place Middle Middle]]
+    ]
+
+notes :: Model -> Topic -> View Model.Msg
+notes model topic =
+  column
+    [keyed "notes", margin 0 (-gutter) 0 (-gutter)]
+    ( [ row
+          [keyed "header", margin 0 gutter 16 gutter, gap 12]
+          [ label ([keyed "heading", ink foreground] <> headingText) "Suas notas"
+          , jotTool [] (Write topic.title [WriteAtEnd])
           ]
+      , outline model topic.title (Just 56)
+      ]
+        <> beneath model (map (itemPage topic) topic.goals) topic.title
+    )
+
+reading :: Topic -> View Model.Msg
+reading topic =
+  column
+    [keyed "reading", gap 28]
+    ( [ section "Projeto" 12 [label ([keyed "project", ink foreground] <> copyText) topic.project]
+      | not (T.null topic.project)
+      ]
+        <> [ section "Livros" 12 [column [keyed "books", gap 10, margin 0 0 8 0] (map volume books)]
+           | not (null books)
+           ]
+        <> [ section "Para ler" 12 [column [keyed "links"] (map link topic.resources)]
+           | not (null topic.resources)
+           ]
+    )
+  where
+    hue = toneOf topic.track
+    books = booksOf topic.slug
+    link resource =
+      label
+        ( [keyed resource.url, ink (legible hue.tone), padding 4 0 4 0, onTap (Visit resource.url)]
             <> actionText
         )
         resource.title
+
+volume :: Book -> View Model.Msg
+volume book =
+  row
+    [keyed book.title, padding 12 14 12 14, corner radius.card, fill panel, gap 14]
+    ( [ column
+          [keyed "spine", width 10, height 44, corner 3, fade accent (mix accent (rgb 0x000000) 0.55)]
+          []
+      , column
+          [keyed "text", grow, gap 3, onTap (Visit book.url)]
+          [ label ([keyed "title", ink foreground] <> body 700 16 <> [leading 20.8]) book.title
+          , label ([keyed "author", ink muted] <> body 400 13) book.author
+          ]
+      ]
+        <> [ button
+               ( [ keyed "free"
+                 , padding 4 10 4 10
+                 , corner 14
+                 , fill raised
+                 , ink foreground
+                 , onTap (Visit address)
+                 ]
+                   <> body 700 13
+               )
+               "Ler grátis"
+           | address <- maybeToList book.free
+           ]
+    )
+
+neighbours :: Text -> [Topic] -> View Model.Msg
+neighbours title topics = section title 22 [column [keyed "neighbours", gap 8] (map neighbour topics)]
+  where
     neighbour other =
       row
-        [keyed other.slug, gap 14, onTap (Go (Discipline other.slug))]
+        [keyed other.slug, gap 16, onTap (Go (Discipline other.slug))]
         [ thumb [corner radius.bar] (toneOf other.track) other.track 84 68
-        , label ([keyed "title", grow, ink foreground] <> body 650 17 <> [leading 22]) other.title
+        , label ([keyed "title", grow, ink foreground] <> body 700 17) other.title
         ]
+
+section :: Text -> Double -> [View Model.Msg] -> View Model.Msg
+section title between content =
+  column
+    [keyed title, gap between]
+    (label ([keyed "heading", balance, ink foreground] <> headingText) title : content)

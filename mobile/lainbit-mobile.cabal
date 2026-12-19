@@ -67,6 +67,7 @@ library
                       Lainbit.Mobile.Screen.Journal
                       Lainbit.Mobile.Screen.Library
                       Lainbit.Mobile.Screen.Note
+                      Lainbit.Mobile.Screen.Parts
                       Lainbit.Mobile.Screen.Projects
                       Lainbit.Mobile.Screen.Review
                       Lainbit.Mobile.Screen.Review.Answer
@@ -77,6 +78,7 @@ library
                       Lainbit.Mobile.Screen.Review.Options
                       Lainbit.Mobile.Session
                       Lainbit.Mobile.Settings
+                      Lainbit.Mobile.Syllabus
                       Lainbit.Mobile.Tokens
                       Lainbit.Mobile.Trail
                       Lainbit.Mobile.Update

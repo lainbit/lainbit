@@ -23,7 +23,7 @@ import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
 import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
-import Lainbit.Mobile.Lessons (trackKey)
+import Lainbit.Mobile.Lessons (currentSlice, itemPage, trackKey)
 import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
@@ -38,6 +38,8 @@ import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Rehearsal (rested)
 import Lainbit.Mobile.Session
+import Lainbit.Mobile.Syllabus (Syllabus (..), turned)
+import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Notes
   ( Card (..)
   , Page (..)
@@ -215,7 +217,7 @@ update device msg model = case msg of
   Toggle topic goal ->
     let changed = Study.toggled goal topic model.progress
         finished = Set.fromList topic.goals `Set.isSubsetOf` changed.doneGoals
-     in reviseWith model topic (if finished then changed {mark = Just Done} else changed)
+     in reviseWith (anchored topic) topic (if finished then changed {mark = Just Done} else changed)
   MarkAs mark topic -> reviseWith model topic (Study.marked mark topic model.progress)
   Restart topic -> reviseWith model topic Study.restarted
   Visit address -> model <$ device.browse address
@@ -241,10 +243,20 @@ update device msg model = case msg of
     let watches
           | Map.lookup address model.watches == Just watch = Map.delete address model.watches
           | otherwise = Map.insert address watch model.watches
-    kept <- keepStudy model {watches}
+    kept <- keepStudy (anchored topic) {watches}
     if Study.statusIn kept.progress topic `elem` [Learning, Learned]
       then pure kept
       else reviseWith kept topic (Study.marked Studying topic kept.progress)
+  Browsing step -> keepTip model {syllabus = turned step model.syllabus}
+  Jot topic item -> do
+    named <- settled model
+    let page = itemPage topic item
+        owned name blocks now
+          | any (sameName name . (.name)) now.pages = pure now
+          | otherwise = record now name blocks
+    owned topic.title [] named
+      >>= owned page [nestedIn topic.title]
+      >>= write page [Editor.WriteAtEnd]
   Write name msgs
     | isJust model.naming -> do
         named <- settled model
@@ -270,11 +282,7 @@ update device msg model = case msg of
   NewPage parent -> do
     left <- leave model
     let name = Tree.untitled (map pageInfo left.pages)
-        properties =
-          [ Block 0 (Properties.toText (Map.singleton "dentro" (Tree.inside holder)))
-          | holder <- maybeToList parent
-          ]
-    created <- record left name properties
+    created <- record left name (map nestedIn (maybeToList parent))
     unfolding <-
       remember (visiting (Note name) created) {opened = maybe id Set.insert parent created.opened}
     pure unfolding {naming = Just (name, "")}
@@ -349,6 +357,11 @@ update device msg model = case msg of
         }
   where
     again = update device
+    anchored topic = case currentSlice model topic of
+      Just part
+        | Map.notMember (topic.slug, part) model.syllabus.parts ->
+            model {syllabus = turned (Syllabus.Unfold topic.slug part True) model.syllabus}
+      _ -> model
     training step now =
       keepPractice now {practice = trained now.exam step now.practice, choosing = Nothing}
         >>= practising device
@@ -395,6 +408,9 @@ update device msg model = case msg of
       Just store -> do
         progress <- exclusively store (reviseProgress store change)
         pure now {progress}
+
+nestedIn :: PageName -> Block
+nestedIn holder = Block 0 (Properties.toText (Map.singleton "dentro" (Tree.inside holder)))
 
 current :: Model -> Maybe PageName
 current model = case model.screens of

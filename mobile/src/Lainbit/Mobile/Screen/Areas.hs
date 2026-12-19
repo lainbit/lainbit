@@ -12,6 +12,7 @@ import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Screen.Parts (Place (..), partList)
 import Lainbit.Mobile.Tokens
 import Lainbit.Roadmap (Status (..), Topic (..), Track (..), trackName)
 import Lainbit.Study qualified as Study
@@ -396,7 +397,7 @@ unfolding model topic =
           ]
             <> [prose [keyed "before", wide, apart] 4.2 (easier missing) | not (null missing)]
         )
-    , partList 24 model topic
+    , partList Unfolded model topic
     ]
   where
     hue = toneOf topic.track

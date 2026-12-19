@@ -61,9 +61,7 @@ heading essay =
                [ primary
                    coral
                    "hour"
-                   False
                    "Marcar 1 hora"
-                   Nothing
                    (StartClock "Redação" (Composing essay.number) 60)
                ]
            | not isDone

@@ -7,6 +7,9 @@ module Lainbit.Mobile.Tokens
   , foreground
   , muted
   , accent
+  , lifted
+  , liftedButton
+  , liftedDetail
   , paper
   , darkInk
   , shade
@@ -46,6 +49,11 @@ line = Named "line" 0xff3a3448
 foreground = Named "text" 0xfffbf7ef
 muted = Named "muted" 0xffb7b0c4
 accent = Named "accent" 0xffffd04f
+
+lifted, liftedButton, liftedDetail :: Color
+lifted = Named "lifted" 0xff221d33
+liftedButton = Named "lifted-button" 0xff3a3159
+liftedDetail = Named "lifted-detail" 0xffc4bcdc
 
 paper, darkInk, shade, rim, danger, bulletColor :: Color
 paper = rgb 0xfff8ea

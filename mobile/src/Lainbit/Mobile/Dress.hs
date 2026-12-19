@@ -81,6 +81,7 @@ colorsOf settings =
   Map.fromList
     ( highlight
         <> wash
+        <> cards
         <> zip
           [ "bg"
           , "deep"
@@ -96,6 +97,14 @@ colorsOf settings =
     opaque = argb . rgb
     shades = map opaque (shadesOf settings.theme)
     highlight = [("accent", argb hue.tone) | Just hue <- [lookup settings.accent palette]]
+    cards = case shades of
+      [bg, _, panel, _, _, letters, _]
+        | settings.theme /= Night ->
+            [ ("lifted", panel)
+            , ("lifted-button", argb (Over (Faded 0.09 (Solid letters)) (Solid panel)))
+            , ("lifted-detail", argb (Over (Faded 0.72 (Solid letters)) (Solid bg)))
+            ]
+      _ -> []
     wash =
       [ ("wash", argb (Faded 0.55 (Solid letters)))
       | isLight settings.theme

@@ -10,17 +10,22 @@ module Lainbit.Mobile.Lessons
   , watched
   , minutesOf
   , slices
+  , currentSlice
+  , isUnfolded
+  , itemPage
   ) where
 
 import Data.List (find)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (listToMaybe, mapMaybe)
+import Data.Maybe (fromMaybe, listToMaybe, mapMaybe)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Curriculum (essentials)
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Syllabus (Syllabus (..))
+import Lainbit.Notes (PageName)
 import Lainbit.Parts (Part (..), partsOf)
 import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..), Track (..))
 import Lainbit.Study qualified as Study
@@ -80,3 +85,20 @@ slices model topic = own <> practice <> extra
     spare = [l | l <- lessons, not (Set.member l.url covered)]
     extra = [Slice extraName [] (arrange spare) | not (null spare)]
     extraName = if length spare == length lessons then "Aulas" else "Mais aulas"
+
+currentSlice :: Model -> Topic -> Maybe Text
+currentSlice model topic = (.name) <$> find isCurrent (slices model topic)
+  where
+    done = Study.goalsDone model.progress topic
+    isCurrent slice = case nextLesson model topic of
+      Just (_, next) -> next.url `elem` map (.url) slice.lessons
+      Nothing -> any (`Set.notMember` done) slice.goals
+
+isUnfolded :: Model -> Topic -> Text -> Bool
+isUnfolded model topic name =
+  fromMaybe
+    (currentSlice model topic == Just name)
+    (Map.lookup (topic.slug, name) model.syllabus.parts)
+
+itemPage :: Topic -> Text -> PageName
+itemPage topic item = topic.title <> ", " <> item

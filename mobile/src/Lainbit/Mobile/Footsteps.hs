@@ -11,6 +11,7 @@ module Lainbit.Mobile.Footsteps
   , keepAnswers
   , keepPractice
   , keepClock
+  , keepTip
   ) where
 
 import Control.Exception (IOException, try)
@@ -33,6 +34,7 @@ import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
+import Lainbit.Mobile.Syllabus (Syllabus (hasTip), untouched)
 import Lainbit.Notes (PageName)
 import Lainbit.Questions (Answers, Shelf (file))
 import Lainbit.Store
@@ -68,6 +70,7 @@ load device = do
   Saved pace teachers watches <- recalled fresh (saved folder)
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
   settings <- recalled standard (preferences folder)
+  hasTip <- recalled True (hint folder)
   (today, _) <- moment
   freshen
     (open device.window (Just store) today progress)
@@ -78,6 +81,7 @@ load device = do
       , opened = Set.fromList opened
       , folded
       , settings
+      , syllabus = untouched {hasTip}
       , screens = [beginning settings.start]
       , folder
       , pace
@@ -169,13 +173,14 @@ freshen model = do
 fresh :: Saved
 fresh = Saved 5 [] []
 
-saved, footsteps, preferences, tongue, desk, ticking :: FilePath -> FilePath
+saved, footsteps, preferences, tongue, desk, ticking, hint :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
 preferences folder = folder <> "/settings.txt"
 tongue folder = folder <> "/language.txt"
 desk folder = folder <> "/practice.txt"
 ticking folder = folder <> "/clock.txt"
+hint folder = folder <> "/tip.txt"
 
 remember :: Model -> IO Model
 remember model = do
@@ -185,9 +190,10 @@ remember model = do
 
 keepStudy :: Model -> IO Model
 keepStudy model = do
-  stored
-    (saved model.folder)
-    (Saved model.pace (Map.toList model.teachers) (Map.toList model.watches))
+  when (isJust model.store) $
+    stored
+      (saved model.folder)
+      (Saved model.pace (Map.toList model.teachers) (Map.toList model.watches))
   pure model
 
 replanning :: (Exam.Plan -> Exam.Plan) -> Model -> IO Model
@@ -199,4 +205,9 @@ replanning change model = do
 keepSettings :: Model -> IO Model
 keepSettings model = do
   when (isJust model.store) (stored (preferences model.folder) model.settings)
+  pure model
+
+keepTip :: Model -> IO Model
+keepTip model = do
+  when (isJust model.store) (stored (hint model.folder) model.syllabus.hasTip)
   pure model
