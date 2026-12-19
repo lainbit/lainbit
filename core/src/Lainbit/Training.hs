@@ -34,7 +34,7 @@ data Subject = Subject
   deriving stock (Show, Read, Eq)
 
 data Focus = OnSubject Subject | OnTopic Slug | OnMissed
-  deriving stock (Show, Eq)
+  deriving stock (Show, Read, Eq)
 
 subjects :: Board -> [Subject]
 subjects board =
