@@ -6536,9 +6536,16 @@
   "year": 2019,
   "area": "careers",
   "file": "concurso/angradocente/2019/careers.json",
-  "count": 7,
+  "count": 25,
   "topics": {
-   "portugues-concursos": 7
+   "portugues-concursos": 7,
+   "alfabetizacao-letramento": 4,
+   "didatica": 1,
+   "curriculo-escolar": 5,
+   "psicologia-educacao": 1,
+   "legislacao-educacional": 5,
+   "gestao-escolar": 1,
+   "educacao-inclusiva": 1
   }
  },
  {
@@ -6546,10 +6553,15 @@
   "year": 2019,
   "area": "careers",
   "file": "concurso/angradocentearte/2019/careers.json",
-  "count": 14,
+  "count": 28,
   "topics": {
    "portugues-concursos": 10,
-   "raciocinio-logico": 4
+   "raciocinio-logico": 4,
+   "legislacao-educacional": 7,
+   "curriculo-escolar": 2,
+   "educacao-inclusiva": 1,
+   "didatica": 3,
+   "gestao-escolar": 1
   }
  },
  {
@@ -6568,10 +6580,13 @@
   "year": 2019,
   "area": "careers",
   "file": "concurso/angramonitor/2019/careers.json",
-  "count": 24,
+  "count": 34,
   "topics": {
    "portugues-concursos": 11,
-   "matematica-concursos": 13
+   "matematica-concursos": 13,
+   "educacao-inclusiva": 3,
+   "legislacao-educacional": 5,
+   "didatica": 2
   }
  },
  {
@@ -10117,10 +10132,15 @@
   "year": 2025,
   "area": "careers",
   "file": "concurso/canaapedagogo/2025/careers.json",
-  "count": 17,
+  "count": 45,
   "topics": {
    "portugues-concursos": 7,
-   "raciocinio-logico": 10
+   "raciocinio-logico": 10,
+   "psicologia-educacao": 5,
+   "curriculo-escolar": 14,
+   "didatica": 7,
+   "educacao-inclusiva": 1,
+   "gestao-escolar": 1
   }
  },
  {
@@ -10149,9 +10169,13 @@
   "year": 2025,
   "area": "careers",
   "file": "concurso/canaaprofessor/2025/careers.json",
-  "count": 6,
+  "count": 19,
   "topics": {
-   "raciocinio-logico": 6
+   "raciocinio-logico": 6,
+   "didatica": 5,
+   "legislacao-educacional": 6,
+   "curriculo-escolar": 1,
+   "educacao-inclusiva": 1
   }
  },
  {
@@ -26601,10 +26625,16 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/jaboataoprofessori/2023/careers.json",
-  "count": 4,
+  "count": 32,
   "topics": {
    "portugues-concursos": 3,
-   "matematica-concursos": 1
+   "matematica-concursos": 1,
+   "psicologia-educacao": 2,
+   "didatica": 9,
+   "educacao-inclusiva": 3,
+   "legislacao-educacional": 7,
+   "curriculo-escolar": 5,
+   "gestao-escolar": 2
   }
  },
  {
@@ -26612,9 +26642,15 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/jaboataoprofessorii/2023/careers.json",
-  "count": 20,
+  "count": 42,
   "topics": {
-   "portugues-concursos": 20
+   "portugues-concursos": 20,
+   "legislacao-educacional": 8,
+   "educacao-inclusiva": 3,
+   "gestao-escolar": 1,
+   "psicologia-educacao": 1,
+   "didatica": 6,
+   "curriculo-escolar": 3
   }
  },
  {
@@ -27551,11 +27587,14 @@
   "year": 2024,
   "area": "careers",
   "file": "concurso/macaeauxiliar/2024/careers.json",
-  "count": 26,
+  "count": 33,
   "topics": {
    "portugues-concursos": 10,
    "matematica-concursos": 7,
-   "informatica-concursos": 9
+   "informatica-concursos": 9,
+   "legislacao-educacional": 5,
+   "educacao-inclusiva": 1,
+   "gestao-escolar": 1
   }
  },
  {
@@ -27750,10 +27789,16 @@
   "year": 2024,
   "area": "careers",
   "file": "concurso/macaeprofessor/2024/careers.json",
-  "count": 10,
+  "count": 31,
   "topics": {
    "portugues-concursos": 5,
-   "raciocinio-logico": 5
+   "raciocinio-logico": 5,
+   "didatica": 11,
+   "curriculo-escolar": 3,
+   "alfabetizacao-letramento": 3,
+   "psicologia-educacao": 1,
+   "gestao-escolar": 1,
+   "legislacao-educacional": 2
   }
  },
  {
@@ -27761,10 +27806,14 @@
   "year": 2024,
   "area": "careers",
   "file": "concurso/macaeprofessorc/2024/careers.json",
-  "count": 18,
+  "count": 26,
   "topics": {
    "portugues-concursos": 9,
-   "raciocinio-logico": 9
+   "raciocinio-logico": 9,
+   "curriculo-escolar": 2,
+   "gestao-escolar": 2,
+   "educacao-inclusiva": 1,
+   "legislacao-educacional": 3
   }
  },
  {
@@ -30873,9 +30922,14 @@
   "year": 2014,
   "area": "careers",
   "file": "concurso/osascoprofessorauditiva/2014/careers.json",
-  "count": 12,
+  "count": 45,
   "topics": {
-   "portugues-concursos": 12
+   "portugues-concursos": 12,
+   "curriculo-escolar": 5,
+   "didatica": 7,
+   "psicologia-educacao": 2,
+   "legislacao-educacional": 3,
+   "educacao-inclusiva": 16
   }
  },
  {
@@ -30883,9 +30937,16 @@
   "year": 2014,
   "area": "careers",
   "file": "concurso/osascoprofessorpdi/2014/careers.json",
-  "count": 20,
+  "count": 48,
   "topics": {
-   "portugues-concursos": 20
+   "portugues-concursos": 20,
+   "curriculo-escolar": 4,
+   "legislacao-educacional": 4,
+   "didatica": 8,
+   "gestao-escolar": 1,
+   "educacao-inclusiva": 1,
+   "alfabetizacao-letramento": 9,
+   "psicologia-educacao": 1
   }
  },
  {
@@ -30893,9 +30954,13 @@
   "year": 2014,
   "area": "careers",
   "file": "concurso/osascoprofessorpebi/2014/careers.json",
-  "count": 13,
+  "count": 26,
   "topics": {
-   "portugues-concursos": 13
+   "portugues-concursos": 13,
+   "legislacao-educacional": 2,
+   "curriculo-escolar": 3,
+   "didatica": 6,
+   "psicologia-educacao": 2
   }
  },
  {
@@ -31518,9 +31583,13 @@
   "year": 2016,
   "area": "careers",
   "file": "concurso/pauliniadiretor/2016/careers.json",
-  "count": 8,
+  "count": 33,
   "topics": {
-   "raciocinio-logico": 8
+   "raciocinio-logico": 8,
+   "gestao-escolar": 15,
+   "legislacao-educacional": 4,
+   "didatica": 3,
+   "curriculo-escolar": 3
   }
  },
  {
@@ -37023,11 +37092,13 @@
   "year": 2015,
   "area": "careers",
   "file": "concurso/recifeagente/2015/careers.json",
-  "count": 18,
+  "count": 32,
   "topics": {
    "portugues-concursos": 9,
    "matematica-concursos": 7,
-   "raciocinio-logico": 2
+   "raciocinio-logico": 2,
+   "legislacao-educacional": 5,
+   "educacao-inclusiva": 9
   }
  },
  {
@@ -37668,10 +37739,16 @@
   "year": 2026,
   "area": "careers",
   "file": "concurso/salvadorcoordenador/2026/careers.json",
-  "count": 13,
+  "count": 48,
   "topics": {
    "portugues-concursos": 8,
-   "raciocinio-logico": 5
+   "raciocinio-logico": 5,
+   "curriculo-escolar": 5,
+   "gestao-escolar": 11,
+   "didatica": 5,
+   "educacao-inclusiva": 3,
+   "legislacao-educacional": 9,
+   "alfabetizacao-letramento": 2
   }
  },
  {
@@ -37725,10 +37802,14 @@
   "year": 2019,
   "area": "careers",
   "file": "concurso/salvadorprofessor/2019/careers.json",
-  "count": 10,
+  "count": 26,
   "topics": {
    "portugues-concursos": 6,
-   "raciocinio-logico": 4
+   "raciocinio-logico": 4,
+   "didatica": 5,
+   "gestao-escolar": 1,
+   "curriculo-escolar": 4,
+   "legislacao-educacional": 6
   }
  },
  {
@@ -37736,10 +37817,15 @@
   "year": 2026,
   "area": "careers",
   "file": "concurso/salvadorprofessor/2026/careers.json",
-  "count": 13,
+  "count": 30,
   "topics": {
    "portugues-concursos": 8,
-   "raciocinio-logico": 5
+   "raciocinio-logico": 5,
+   "educacao-inclusiva": 2,
+   "didatica": 9,
+   "curriculo-escolar": 2,
+   "legislacao-educacional": 3,
+   "alfabetizacao-letramento": 1
   }
  },
  {
@@ -38327,9 +38413,14 @@
   "year": 2024,
   "area": "careers",
   "file": "concurso/saolourencoprofessor/2024/careers.json",
-  "count": 4,
+  "count": 15,
   "topics": {
-   "portugues-concursos": 4
+   "portugues-concursos": 4,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 1,
+   "educacao-inclusiva": 2,
+   "gestao-escolar": 2,
+   "didatica": 3
   }
  },
  {
@@ -38337,9 +38428,15 @@
   "year": 2024,
   "area": "careers",
   "file": "concurso/saolourencoprofessormulti/2024/careers.json",
-  "count": 3,
+  "count": 25,
   "topics": {
-   "portugues-concursos": 3
+   "portugues-concursos": 3,
+   "legislacao-educacional": 2,
+   "didatica": 7,
+   "curriculo-escolar": 7,
+   "gestao-escolar": 1,
+   "educacao-inclusiva": 2,
+   "alfabetizacao-letramento": 3
   }
  },
  {
@@ -38960,9 +39057,15 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/seadappedagogo/2023/careers.json",
-  "count": 9,
+  "count": 34,
   "topics": {
-   "portugues-concursos": 9
+   "portugues-concursos": 9,
+   "legislacao-educacional": 5,
+   "educacao-inclusiva": 2,
+   "gestao-escolar": 4,
+   "curriculo-escolar": 9,
+   "didatica": 4,
+   "psicologia-educacao": 1
   }
  },
  {
@@ -38984,9 +39087,15 @@
   "year": 2022,
   "area": "careers",
   "file": "concurso/seadapprofessor/2022/careers.json",
-  "count": 7,
+  "count": 19,
   "topics": {
-   "portugues-concursos": 7
+   "portugues-concursos": 7,
+   "legislacao-educacional": 5,
+   "didatica": 2,
+   "psicologia-educacao": 2,
+   "curriculo-escolar": 1,
+   "gestao-escolar": 1,
+   "educacao-inclusiva": 1
   }
  },
  {
@@ -39230,10 +39339,13 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/secadtoprofessor/2023/careers.json",
-  "count": 5,
+  "count": 11,
   "topics": {
    "portugues-concursos": 4,
-   "matematica-concursos": 1
+   "matematica-concursos": 1,
+   "curriculo-escolar": 3,
+   "didatica": 2,
+   "educacao-inclusiva": 1
   }
  },
  {
@@ -39405,9 +39517,14 @@
   "year": 2014,
   "area": "careers",
   "file": "concurso/seducamprofessor/2014/careers.json",
-  "count": 7,
+  "count": 21,
   "topics": {
-   "portugues-concursos": 7
+   "portugues-concursos": 7,
+   "curriculo-escolar": 6,
+   "legislacao-educacional": 4,
+   "didatica": 1,
+   "gestao-escolar": 2,
+   "psicologia-educacao": 1
   }
  },
  {
@@ -39507,11 +39624,17 @@
   "year": 2025,
   "area": "careers",
   "file": "concurso/seecrnprofessor/2025/careers.json",
-  "count": 13,
+  "count": 32,
   "topics": {
    "portugues-concursos": 11,
    "direitos-humanos": 1,
-   "direito-constitucional": 1
+   "direito-constitucional": 1,
+   "curriculo-escolar": 3,
+   "legislacao-educacional": 8,
+   "didatica": 4,
+   "gestao-escolar": 1,
+   "educacao-inclusiva": 2,
+   "psicologia-educacao": 1
   }
  },
  {
@@ -39612,13 +39735,17 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/seemganalista/2023/careers.json",
-  "count": 22,
+  "count": 30,
   "topics": {
    "portugues-concursos": 7,
    "raciocinio-logico": 3,
    "direitos-humanos": 5,
    "direito-administrativo": 6,
-   "administracao-publica": 1
+   "administracao-publica": 1,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 3,
+   "educacao-inclusiva": 1,
+   "didatica": 1
   }
  },
  {
@@ -39626,11 +39753,16 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/seemginspetor/2023/careers.json",
-  "count": 16,
+  "count": 30,
   "topics": {
    "portugues-concursos": 7,
    "raciocinio-logico": 4,
-   "direitos-humanos": 5
+   "direitos-humanos": 5,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 8,
+   "gestao-escolar": 1,
+   "educacao-inclusiva": 1,
+   "didatica": 1
   }
  },
  {
@@ -39638,11 +39770,13 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/seemgprofessor/2023/careers.json",
-  "count": 17,
+  "count": 21,
   "topics": {
    "portugues-concursos": 7,
    "raciocinio-logico": 5,
-   "direitos-humanos": 5
+   "direitos-humanos": 5,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 1
   }
  },
  {
@@ -39650,11 +39784,13 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/seemgtecnico/2023/careers.json",
-  "count": 17,
+  "count": 21,
   "topics": {
    "portugues-concursos": 8,
    "raciocinio-logico": 4,
-   "direitos-humanos": 5
+   "direitos-humanos": 5,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 1
   }
  },
  {
@@ -39717,9 +39853,15 @@
   "year": 2016,
   "area": "careers",
   "file": "concurso/seepeespecial/2016/careers.json",
-  "count": 7,
+  "count": 23,
   "topics": {
-   "portugues-concursos": 7
+   "portugues-concursos": 7,
+   "psicologia-educacao": 1,
+   "educacao-inclusiva": 10,
+   "legislacao-educacional": 2,
+   "gestao-escolar": 1,
+   "didatica": 1,
+   "curriculo-escolar": 1
   }
  },
  {
@@ -39727,9 +39869,13 @@
   "year": 2016,
   "area": "careers",
   "file": "concurso/seepeespecialsuperior/2016/careers.json",
-  "count": 9,
+  "count": 23,
   "topics": {
-   "portugues-concursos": 9
+   "portugues-concursos": 9,
+   "didatica": 2,
+   "gestao-escolar": 2,
+   "psicologia-educacao": 1,
+   "educacao-inclusiva": 9
   }
  },
  {
@@ -39762,9 +39908,12 @@
   "year": 2016,
   "area": "careers",
   "file": "concurso/seepeprofissional/2016/careers.json",
-  "count": 9,
+  "count": 15,
   "topics": {
-   "portugues-concursos": 9
+   "portugues-concursos": 9,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 2,
+   "didatica": 1
   }
  },
  {
@@ -42327,9 +42476,15 @@
   "year": 2026,
   "area": "careers",
   "file": "concurso/sjcprofessor/2026/careers.json",
-  "count": 5,
+  "count": 27,
   "topics": {
-   "portugues-concursos": 5
+   "portugues-concursos": 5,
+   "legislacao-educacional": 9,
+   "curriculo-escolar": 6,
+   "educacao-inclusiva": 1,
+   "psicologia-educacao": 2,
+   "didatica": 3,
+   "gestao-escolar": 1
   }
  },
  {
@@ -42337,10 +42492,15 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/sjcprofessori/2023/careers.json",
-  "count": 5,
+  "count": 19,
   "topics": {
    "portugues-concursos": 2,
-   "matematica-concursos": 3
+   "matematica-concursos": 3,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 3,
+   "educacao-inclusiva": 2,
+   "didatica": 5,
+   "gestao-escolar": 1
   }
  },
  {
@@ -42348,9 +42508,14 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/sjcprofessorii/2023/careers.json",
-  "count": 12,
+  "count": 34,
   "topics": {
-   "portugues-concursos": 12
+   "portugues-concursos": 12,
+   "legislacao-educacional": 7,
+   "curriculo-escolar": 6,
+   "educacao-inclusiva": 2,
+   "didatica": 5,
+   "gestao-escolar": 2
   }
  },
  {
@@ -42502,9 +42667,13 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/smespprofessor/2023/careers.json",
-  "count": 9,
+  "count": 21,
   "topics": {
-   "portugues-concursos": 9
+   "portugues-concursos": 9,
+   "legislacao-educacional": 3,
+   "curriculo-escolar": 6,
+   "educacao-inclusiva": 1,
+   "didatica": 2
   }
  },
  {
@@ -42512,10 +42681,14 @@
   "year": 2023,
   "area": "careers",
   "file": "concurso/smespprofessorinfantil/2023/careers.json",
-  "count": 15,
+  "count": 20,
   "topics": {
    "portugues-concursos": 14,
-   "matematica-concursos": 1
+   "matematica-concursos": 1,
+   "curriculo-escolar": 2,
+   "legislacao-educacional": 1,
+   "didatica": 1,
+   "alfabetizacao-letramento": 1
   }
  },
  {
@@ -53191,9 +53364,13 @@
   "year": 2024,
   "area": "careers",
   "file": "concurso/vitoriaprofessor/2024/careers.json",
-  "count": 8,
+  "count": 33,
   "topics": {
-   "portugues-concursos": 8
+   "portugues-concursos": 8,
+   "curriculo-escolar": 4,
+   "legislacao-educacional": 3,
+   "didatica": 16,
+   "alfabetizacao-letramento": 2
   }
  },
  {
