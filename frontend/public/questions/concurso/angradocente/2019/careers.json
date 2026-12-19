@@ -159,5 +159,571 @@
   "answer": "C",
   "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
   "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-11",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "“Para aprender a ler e a escrever é preciso apropriar-se desse conhecimento, através da reconstrução do modo como ele é produzido. Isto é, é preciso reinventar a escrita. Os caminhos dessa reconstrução são os mesmos para todas as crianças, de qualquer classe social.”"
+   },
+   {
+    "text": "FERREIRO, Emília & TEBEROSKY, Ana. Psicogênese da língua escrita. Porte Alegre: Artes Médicas, 1985."
+   }
+  ],
+  "statement": "As autoras propõem uma nova metodologia para o ensino nos Anos Iniciais, baseada",
+  "options": [
+   "em atividades lúdicas de memorização da forma das letras e de seus sons.",
+   "no deslocamento da investigação do como se ensina para o que se aprende.",
+   "em uma metodologia para o ensino da escrita próprio para cada meio social.",
+   "na aquisição da escrita com ênfase na capacidade de imitação das crianças.",
+   "em aprimorar a qualidade do traço e a distribuição espacial das formas."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-12",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Leia o fragmento a seguir."
+   },
+   {
+    "text": "“_____________ é o processo de aprendizagem no qual se desenvolve a habilidade de ler e escrever. ___________ é o processo que desenvolve o uso competente da leitura e da escrita nas práticas sociais.”"
+   }
+  ],
+  "statement": "Assinale a opção cujos termos completam corretamente as lacunas do fragmento acima.",
+  "options": [
+   "Alfabetização – Letramento.",
+   "IIetrismo – Letramento.",
+   "Letramento – Alfabetismo.",
+   "Alfabetização – Iletrismo.",
+   "Alfabetismo – Alfabetização."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-13",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "De acordo com os Parâmetros Curriculares Nacionais (PCN’s), o objetivo da prática de produção de textos é o de “formar escritores competentes capazes de produzir textos coerentes, coesos e eficazes.”"
+   },
+   {
+    "text": "(BRASIL, 1998, p.51)."
+   }
+  ],
+  "statement": "Assinale a situação de produção textual nos anos iniciais do Ensino Fundamental que não corresponde aos objetivos descritos nos PCN’s.",
+  "options": [
+   "Utilizar um texto oral ou desenhos como ponto de partida para o texto escrito.",
+   "Propor a produção de textos em situações reais como bilhetes, listas de compras ou recados.",
+   "Incentivar a troca dos textos dos alunos entre si, para que percebam a si mesmos como autores.",
+   "Ler em voz alta contos, fábulas e outros textos presentes no quotidiano dos alunos.",
+   "Usar os textos produzidos pelos alunos como pretexto para correção ortográfica."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-14",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Um docente do 3º ano envolve seus alunos em jogos de tabuleiro para desenvolver o pensamento lógico das crianças."
+   },
+   {
+    "text": "Com relação à inserção de jogos em grupo na rotina escolar, nos anos iniciais do Ensino Fundamental, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Por meio dos jogos as crianças aprendem a lidar com símbolos e a pensar por analogia, desenvolvendo o raciocínio lógico."
+   },
+   {
+    "text": "II. Ao jogar, os alunos utilizam convenções e regras, o que favorece a integração social e proporciona suas primeiras teorizações."
+   },
+   {
+    "text": "III. Durante o jogo, as crianças repetem ações sistematicamente, agregando-lhe uma função e desenvolvem a capacidade de criar estratégias para chegar a um objetivo."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, somente.",
+   "II, somente.",
+   "III, somente.",
+   "I e II, somente.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-15",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "A respeito de uma tendência educacional que marcou a história da alfabetização no Brasil, leia o trecho a seguir. “Um ensino caracterizado pelo excessivo uso do livro didático, pela memorização e repetição dos conteúdos. Ao aluno, cabe a recepção das informações, sem ter espaço para argumentar ou contrapor qualquer conhecimento apresentado pelo professor. O aluno é considerado uma espécie de papel em branco, no qual os docentes imprimem o saber.”"
+   }
+  ],
+  "statement": "Essas características são próprias da tendência educacional conhecida como",
+  "options": [
+   "empírico-ativista.",
+   "formalista moderna.",
+   "emancipadora.",
+   "formalista clássica.",
+   "escola nova."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-17",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Para desenvolver a consciência fonológica de seus alunos e auxiliar o processo de alfabetização, o docente organizou as atividades práticas a seguir."
+   },
+   {
+    "text": "I. Apresenta um teatro de fantoches, em que um dos personagens fala \"palavras bobas\": em vez de /menino/, diz /benino/. As crianças devem, então, assistir ao teatro de fantoches e interagir, identificando e corrigindo as \"palavras bobas\"."
+   },
+   {
+    "text": "II. Conta uma história curta e pede às crianças que falem itens da história que comecem por um determinado som: palavras que começam com /a/; animais cujos nomes começam com /ma/, por exemplo."
+   }
+  ],
+  "statement": "As atividades propostas pelo docente trabalham, respectivamente, com",
+  "options": [
+   "consciência fonêmica e aliteração.",
+   "rima e segmentação de frases.",
+   "Identidade fonêmica e rima.",
+   "consciência de sílabas e segmentação de frases.",
+   "aliteração e identificação de sílabas."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-18",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "psicologia-educacao"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos mecanismos que regulam a aquisição da linguagem, leia o texto a seguir."
+   },
+   {
+    "text": "“A reciprocidade entre indivíduo e sociedade é muito importante. Não é possível entender como o cérebro humano se desenvolve ao aprender diversas formas de comunicação, sem levar em conta o contexto no qual o indivíduo interage. A evolução da linguagem e do pensamento deve ser considerada como o resultado de um processo social que só pode acontecer por meio da troca e da transmissão de conhecimentos culturais. Nesse contexto, a linguagem é, ao mesmo tempo, o resultado e a causa dessa troca contínua: graças à linguagem é mais simples trocar informações; por meio dessa troca, por sua vez, a linguagem se desenvolve.”"
+   }
+  ],
+  "statement": "Assinale a opção que identifica corretamente a teoria apresentada no texto.",
+  "options": [
+   "A da caixa negra de Chomsky.",
+   "A da resolução de problemas de Bruner.",
+   "A genética de Piaget.",
+   "A das influências socioculturais de Vygotsky.",
+   "A do condicionamento de Skinner."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-19",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Sobre a importância das vivências pessoais no processo educativo, leia o trecho a seguir."
+   },
+   {
+    "text": "No Ensino Fundamental – Anos Iniciais, é importante valorizar e problematizar as vivências e experiências individuais e familiares trazidas pelos alunos, por meio do lúdico, de trocas, da escuta e de falas sensíveis, nos diversos ambientes educativos (bibliotecas, pátio, praças, parques, museus, arquivos, entre outros). Essa abordagem privilegia o trabalho de campo, as entrevistas, a observação, o desenvolvimento de análises e de argumentações, de modo a potencializar descobertas e estimular o pensamento criativo e crítico."
+   },
+   {
+    "text": "MEC, Base Nacional Comum Curricular, p. 353."
+   }
+  ],
+  "statement": "De acordo com o trecho acima, nos primeiros anos do Ensino Fundamental deve-se enfatizar",
+  "options": [
+   "a disciplina para o desenvolvimento do pensamento abstrato.",
+   "a memorização para estimular o pensamento crítico.",
+   "o lúdico para o amadurecimento do raciocínio matemático.",
+   "a experiência individual para a construção de habilidades.",
+   "a brincadeira para estabelecer autoridade e hierarquia."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-20",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Leia o trecho a seguir."
+   },
+   {
+    "text": "O conceito de competência marca a discussão pedagógica e social das últimas décadas e pode ser inferido no texto da LDB, especialmente quando se estabelecem as finalidades gerais do Ensino Fundamental e do Ensino Médio (Artigos 32 e 35)."
+   },
+   {
+    "text": "Além disso, desde as décadas finais do século XX e ao longo deste início do século XXI, o foco no desenvolvimento de competências tem orientado a maioria dos Estados e Municípios brasileiros e diferentes países na construção de seus currículos."
+   },
+   {
+    "text": "Adaptado de MEC, Base Nacional Comum Curricular, p. 13."
+   }
+  ],
+  "statement": "O conceito de competência que tem orientado a construção dos currículos nacionais e internacionais privilegia",
+  "options": [
+   "o desenvolvimento de habilidades unidimensionais.",
+   "a formação de profissionais vinculados ao tradicionalismo pedagógico.",
+   "a mediação do professor-tutor na aplicação do conteúdo.",
+   "a capacitação combinada entre conhecimento, habilidades e atitudes.",
+   "o aperfeiçoamento do ensino liberal-tecnicista."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-21",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Constituição Federal de 1988 reconheceu a dignidade da pessoa humana e os direitos ampliados da cidadania (civis, políticos, econômicos, sociais, culturais e ambientais) como fundamentos do Estado Democrático de Direito."
+   },
+   {
+    "text": "Esse reconhecimento se relaciona a um processo mais amplo, que remonta à Declaração Universal dos Direitos Humanos da Organização das Nações Unidas (ONU), de 1948."
+   },
+   {
+    "text": "A esse respeito, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Essas mudanças no comportamento social estão ligadas à compreensão de que os Direitos Humanos são um patrimônio universal."
+   },
+   {
+    "text": "II. Essas mudanças no comportamento social estão ligadas à defesa de um modelo escolar nacionalista pautado pelo ensino moral e cívico."
+   },
+   {
+    "text": "III. Essas mudanças no comportamento social estão ligadas à produção de mecanismos que garantem uma educação inclusiva e tolerante."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "II, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-22",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Sobre o currículo escolar, de acordo com as Diretrizes Curriculares Nacionais para a Educação Básica, assinale a afirmativa correta.",
+  "options": [
+   "Deve ser organizado em função das exigências de profissionalização do mercado de trabalho.",
+   "Deve ser o resultado da orientação dos centros universitários de produção de conhecimento.",
+   "Deve estar fundamentado em normativas internacionais dos órgãos de avaliação.",
+   "Deve estar baseado no conhecimento pessoal dos professores e no interesse das famílias.",
+   "Deve ser construído a partir do diálogo entre as normas prescritas e as práticas da comunidade escolar."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-23",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Leia o trecho a seguir."
+   },
+   {
+    "text": "A educação destina-se a múltiplos sujeitos e tem como objetivo a troca de saberes, a socialização e o confronto do conhecimento, segundo diferentes abordagens, exercidas por pessoas de diferentes condições físicas, sensoriais, intelectuais e emocionais, classes sociais, crenças, etnias, gêneros, origens, contextos socioculturais, e da cidade, do campo e de aldeias."
+   },
+   {
+    "text": "Diretrizes Curriculares Nacionais para a Educação Básica, 2013, p. 25."
+   }
+  ],
+  "statement": "Considerando o trecho acima, a prática pedagógica deve",
+  "options": [
+   "desenvolver métodos didáticos comprometidos com a pluralidade social e cultural.",
+   "difundir os saberes escolares para padronizar as diferenças regionais, étnicas e de gênero.",
+   "adotar metodologias tradicionais para garantir a qualidade no processo de ensino e aprendizagem.",
+   "aplicar o currículo em função dos diversos níveis intelectuais dos alunos.",
+   "acrescentar novas tecnologias com o objetivo de uniformizar os métodos de ensino."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-24",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "statement": "O Projeto Político-Pedagógico é o documento que",
+  "options": [
+   "define uma política para a educação do país.",
+   "regulamenta a carga horária dos professores.",
+   "garante a identidade pedagógica das escolas.",
+   "visa à integralização do currículo da Lei de Diretrizes e Bases.",
+   "estabelece critérios nacionais para a avaliação dos discentes."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-25",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Segundo a Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9394/96), assinale a opção que identifica corretamente características da educação nacional quanto a seus níveis e modalidades.",
+  "options": [
+   "A educação básica é composta de dois níveis, o infantil e o fundamental.",
+   "A educação de jovens e adultos é voltada para os que concluíram o ensino fundamental por meio de educação domiciliar",
+   "A educação profissional deve ser assegurada na modalidade de ensino à distância.",
+   "A educação especial é oferecida em escolas públicas, a partir do ensino fundamental.",
+   "A educação infantil visa ao desenvolvimento integral da criança, em complementação à ação da família e da comunidade."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-26",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Relacione os critérios de aplicação do Estatuto da Pessoa com Deficiência, listadas a seguir, às suas respectivas definições."
+   },
+   {
+    "text": "1. Acessibilidade 2. Desenho universal 3. Tecnologia assistiva"
+   },
+   {
+    "text": "( ) Condição de utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos e transportes, por pessoa com deficiência ou com mobilidade reduzida."
+   },
+   {
+    "text": "( ) Concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas, sem necessidade de adaptação ou de projeto específico."
+   },
+   {
+    "text": "( ) Equipamentos, estratégias e serviços relacionados à atividade e à participação da pessoa com deficiência ou com mobilidade reduzida."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta a relação correta, segundo a ordem apresentada.",
+  "options": [
+   "1, 3 e 2.",
+   "1, 2 e 3.",
+   "2, 3 e 1.",
+   "2, 1 e 3.",
+   "3, 2 e 1."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-27",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Em relação ao currículo oficial da rede de ensino, as opções a seguir apresentam alterações promovidas na Lei de Diretrizes e Bases de 1996 pelas leis 10.639/2003 e 11.645/2008, à exceção de uma. Assinale-a.",
+  "options": [
+   "A análise da formação da população brasileira a partir da luta dos negros e dos povos indígenas.",
+   "A modificação do calendário escolar no sentido de incluir o Dia Nacional da Consciência Negra.",
+   "O estudo da contribuição do povo negro nas áreas social, econômica e política pertinentes à História do Brasil.",
+   "A escolha facultativa do estudo da história e cultura afro-brasileira e indígena nas escolas privadas.",
+   "As áreas de educação artística, literatura e história brasileiras como aptas a ministrar conteúdos de cultura afro-brasileira."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-28",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Sobre o Plano Nacional de Educação em Direitos Humanos (PNEDH), analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. A educação em Direitos Humanos é concebida como um processo multidimensional para formar cidadãos."
+   },
+   {
+    "text": "II. A produção e a divulgação de materiais para uma educação em Direitos Humanos constam entre suas linhas gerais de ação."
+   },
+   {
+    "text": "III. A educação básica e a educação dos profissionais dos sistemas de justiça e segurança pública estão entre seus eixos de atuação."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, somente.",
+   "II, somente.",
+   "III, somente.",
+   "I e II, somente.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocente-2019-29",
+  "exam": "angradocente",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente I",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "statement": "Segundo os Parâmetros Curriculares Nacionais (PCN's), a organização da escolaridade em ciclos contribui para",
+  "options": [
+   "estruturar os conteúdos das áreas de conhecimento, eliminando a ruptura entre o quarto e o quinto ano.",
+   "dividir o conhecimento em módulos de conteúdo adequados à idade cronológica dos alunos.",
+   "definir e fixar os níveis de conhecimento dos alunos, uniformizando o processo de aprendizagem.",
+   "adaptar o professor ao ritmo variável de aprendizagem dos alunos.",
+   "desenvolver atividades construtivas de aquisição do conhecimento, respeitando as capacidades dos alunos."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM04_Docente_I_-_Educacao_Infantil_e_do_1o_ao_5o_ano_(Continente)_(NM04)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
  }
 ]

@@ -451,5 +451,548 @@
   "answer": "B",
   "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-21",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Uma professora de 5º ano do Ensino Fundamental planeja desenvolver uma atividade do caderno pedagógico do Programa Nossa Rede que promove a pesquisa crítica de notícias. Na turma, há um estudante público da educação especial que não consegue ler as notícias. Para garantir a participação plena desse estudante, a professora decide realizar uma adaptação curricular que articule a inclusão escolar e educação midiática."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta uma estratégia adequada para articular esses dois objetivos.",
+  "options": [
+   "Disponibilizar a notícia em formato de áudio e vídeo, permitindo que o estudante registre suas anotações por meio de desenho, e orientar todos os estudantes a verificar a fonte e a data da informação antes de considerá-la verdadeira.",
+   "Disponibilizar a notícia em formato de áudio e vídeo e propor ao estudante uma atividade de identificação das informações principais, substituindo a análise da fonte e da data por questões de compreensão do conteúdo, de acordo com suas possibilidades de participação.",
+   "Disponibilizar a notícia em formato de áudio e vídeo, mantendo para o estudante os mesmos procedimentos de registro utilizados pelos demais, de modo a assegurar que a adaptação não altere as características da atividade proposta para a turma.",
+   "Disponibilizar a notícia em formato de áudio e vídeo e orientar o estudante a registrar, por meio de desenho, as informações que considerar mais importantes, deixando a análise da fonte e da data a cargo dos demais estudantes, que poderão compartilhar posteriormente suas conclusões com a turma.",
+   "Disponibilizar a notícia em formato de áudio e vídeo e manter os objetivos de análise crítica, realizando individualmente com o estudante a leitura e a verificação da fonte e da data em espaço separado da sala, enquanto os demais desenvolvem essas etapas em pequenos grupos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-23",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Inspirada na Copa do Mundo de futebol, uma turma de 3º ano quis organizar um campeonato com todos os alunos. Após decidirem que haverá 4 equipes, a professora perguntou quantos confrontos são necessários para que todas as equipes joguem entre si. Parte dos alunos demonstrou dificuldade para fazer uma análise combinatória simples, afirmando que quatro equipes têm de fazer quatro jogos."
+   },
+   {
+    "text": "Considerando esse contexto e a articulação entre letramento matemático e pensamento computacional nos Anos Iniciais do Ensino Fundamental, analise as propostas de atividades a seguir."
+   },
+   {
+    "text": "I. Listar os possíveis confrontos um por um, favorecendo a combinação de informações e a decomposição do problema."
+   },
+   {
+    "text": "II. Organizar confrontos em uma tabela, favorecendo a representação e a organização das informações."
+   },
+   {
+    "text": "III. Elaborar uma fórmula combinatória para determinar o número de confrontos, mobilizando o princípio multiplicativo e generalizando o padrão encontrado por meio da fórmula."
+   }
+  ],
+  "statement": "Está correto o que é apresentado em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-26",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "O Censo Escolar 2025 registra 82% de crescimento nas matrículas da educação especial desde 2021, mas apenas 49,7% dos estudantes recebem Atendimento Educacional Especializado (AEE). O AEE é organizado por meio do Plano de Atendimento Educacional Especializado (PAEE), que define os recursos, as estratégias e os serviços necessários a cada estudante. Na Bahia, apesar da existência de legislação e orientações específicas, como as Diretrizes SEC/BA 2026, o PDI e as Trilhas Formativas, a cobertura do AEE permanece abaixo da média nacional."
+   }
+  ],
+  "statement": "Considerando esse contexto, assinale a opção que apresenta uma análise correta sobre um dos fatores que podem dificultar a efetivação do AEE.",
+  "options": [
+   "A exigência de laudo médico como requisito para o AEE constitui barreira ao acesso ao atendimento, pois o Decreto nº 12.686/2025 estabelece que o PAEE não se condiciona à apresentação de diagnóstico clínico.",
+   "A baixa cobertura do AEE decorre do fato de que a maioria dos estudantes da educação especial permanece em escolas especializadas e classes especiais exclusivas, inviabilizando a oferta integrada do atendimento.",
+   "A resistência das famílias em enviar seus filhos no contraturno, por falta de transporte e merenda, constitui o principal fator responsável pela baixa cobertura do AEE.",
+   "O estudo de caso, que fundamenta o PAEE, dispensa a atuação do professor do AEE na Educação Infantil, pois nessa etapa o atendimento é responsabilidade exclusiva do professor da classe comum.",
+   "A qualificação dos professores do AEE decorre da exigência de apenas 80 horas de formação continuada, carga que se mantém inalterada desde a Resolução CNE/CEB nº 4/2009."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-27",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Brincar é repetir e recriar ações prazerosas, expressar situações imaginárias, criativas, compartilhar brincadeiras com outras pessoas, expressar sua individualidade e sua identidade, explorar a natureza, os objetos, comunicar-se e participar da cultura lúdica para compreender seu universo. Ainda que o brincar possa ser considerado um ato inerente à criança, exige um conhecimento, um repertório que ela precisa aprender."
+   },
+   {
+    "text": "Brinquedos e Brincadeiras de creches - compromisso nacional pela qualidade e equidade na educação infantil, Brasília, 2026."
+   }
+  ],
+  "statement": "Nesse processo, considerando a atuação do professor, assinale a afirmativa que apresenta uma ação corretamente articulada com as Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI).",
+  "options": [
+   "Centrar-se na aquisição de brinquedos sintéticos, que não causem acidentes, com a finalidade de favorecer um ambiente que possibilite a expressão e a autonomia das crianças.",
+   "Preservar a interação entre as crianças e entre crianças e adultos de maneira fluida e não direcionada pelo professor, para dar leveza ao brincar livre na infância.",
+   "Ampliar o repertório lúdico do universo das crianças, apresentando modelos de brincadeiras e formas de expressão que possam ser incorporados às experiências infantis, de acordo com os objetivos pedagógicos definidos pelo professor.",
+   "Articular condições de organização para as experiências com brincadeiras e de interação com as crianças, compartilhando a construção de significados.",
+   "Realizar mediação com a intenção das crianças experimentarem gestos, movimentos e brincadeiras da cultura, preparando-as para a próxima etapa escolar."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-29",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "MOSTRA DE CIENTISTAS NEGROS E NEGRAS É REALIZADA NA ESCOLA MUNICIPAL DEPUTADO GERSINO COELHO Na manhã desta quarta-feira (11), a Escola Municipal Deputado Gersino Coelho, situada no Doron, (GRE- Cabula) realizou a Primeira Mostra de cientistas negros e negras. “Essa Mostra encerra todo o trabalho construído durante o ano letivo, com a descoberta desses cientistas que contribuíram para o enriquecimento da nossa história e, através da leitura e das pesquisas, descobrimos a importância do povo negro na construção da nossa ciência”, disse a professora do Ensino Fundamental 2 e idealizadora do projeto, Lorena Bárbara Santos Costa."
+   },
+   {
+    "text": "Secretaria de Educação da Prefeitura de Salvador, 11/12/2019: https://educacao3.salvador.ba.gov.br/ Tendo em vista a iniciativa apresentada, analise as contribuições da Mostra listadas a seguir para o trabalho pedagógico e para a formação dos estudantes."
+   },
+   {
+    "text": "I. A valorização dos estudantes diante das contribuições da população negra para a produção de conhecimentos e a ampliação do acesso a diferentes referências de cientistas e pesquisadores."
+   },
+   {
+    "text": "II. A aproximação acadêmica e afetiva dos diversos estudantes às personalidades estudadas e a reverberação na construção da autoestima e da identidade positiva racial de cada um."
+   },
+   {
+    "text": "III. A reflexão dos estudantes sobre quem foi historicamente legitimado como produtor de conhecimento e o alinhamento à educação problematizadora defendida por Paulo Freire."
+   }
+  ],
+  "statement": "Está correto o que se apresenta em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-30",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Uma professora do 1º ano do Ensino Fundamental planejou uma pesquisa na internet sobre reciclagem. Além de ampliar os conhecimentos científicos dos estudantes, ela pretende desenvolver práticas de linguagem relacionadas à leitura, à produção e ao tratamento das diferentes linguagens."
+   }
+  ],
+  "statement": "Considerando os princípios da BNCC para o trabalho com textos em ambientes digitais, o planejamento da atividade deve necessariamente contemplar a",
+  "options": [
+   "interação com textos predominantemente verbais, utilizando imagens como elementos ilustrativos, de modo que a leitura do texto escrito seja suficiente para a compreensão do conteúdo.",
+   "combinação de textos com diversas linguagens e códigos, incluindo não somente texto escrito, mas também imagens estáticas e em movimento, como vídeos e animações.",
+   "priorização do estudo das convenções gramaticais e ortográficas presentes nos textos digitais, utilizando os demais recursos semióticos como elementos acessórios.",
+   "reflexão crítica e autônoma sobre a fidedignidade das informações, com base no algoritmo da plataforma selecionada.",
+   "promoção de uma situação de leitura de acordo com as orientações da BNCC, garantindo a distribuição adequada dos gêneros textuais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-31",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Durante uma reunião com a equipe pedagógica do 4º ano, os docentes decidiram ler aos alunos a reportagem: “Escola pública da Bahia é a primeira do norte e nordeste do Brasil a receber certificação ‘Lixo Zero’ por ONG internacional” (reportagem divulgada no G1 BA e TV São Francisco, 17/12/2023)."
+   },
+   {
+    "text": "Na mesma reunião, a equipe acordou a utilização da leitura da reportagem mencionada para incentivar os alunos a se envolverem em práticas socioambientais. Para isso, cada professor sugeriu um plano de aula distinto."
+   }
+  ],
+  "statement": "Considerando a intencionalidade pedagógica docente, assinale a opção que descreve o planejamento mais coerente com a BNCC e as Diretrizes Curriculares Nacionais.",
+  "options": [
+   "A criação de um evento de um dia inteiro destinado a ações para o meio ambiente, de modo a desenvolver o engajamento dos estudantes e da comunidade.",
+   "A pesquisa dos estudantes sobre problemas da escola e do entorno, com mediação do professor, articulando qualidade de vida à responsabilidade socioambiental.",
+   "A reflexão dos estudantes sobre os problemas da comunidade da qual fazem parte, para criarem sozinhos soluções permanentes que promovem a cidadania.",
+   "Aulas focadas na interdisciplinaridade das áreas, articulando os conhecimentos dos professores aos conteúdos relacionados às questões socioambientais, de modo a orientar os estudantes na compreensão dos problemas identificados.",
+   "A execução de um projeto transdisciplinar, contemplando momentos de pesquisa de campo dos estudantes com todas as etapas previstas e os resultados esperados."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-32",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "statement": "Considerando as concepções pedagógicas contemporâneas que pautam as Diretrizes Curriculares Nacionais e a BNCC, assinale a opção que apresenta práticas pedagógicas voltadas à convivência e ao respeito às diferenças, adequadas à atuação de um professor de Educação Infantil diante de conflitos recorrentes entre as crianças.",
+  "options": [
+   "Organização da rotina, com atuação sistemática do docente, que garante a internalização de regras e normas de convivência indispensáveis à adaptação das crianças à cultura escolar.",
+   "Estratégias e atividades previamente definidas pelo professor, com o objetivo de orientar e acompanhar mudanças observáveis nos comportamentos de cada criança diante das situações de conflito.",
+   "Rodas de conversa com a mediação do professor, priorizando o desenvolvimento socioafetivo das crianças como eixo central da educação integral e favorecendo a expressão de sentimentos e pontos de vista.",
+   "Formação de variados agrupamentos das crianças, a fim de interagirem com seus pares, utilizando diferentes linguagens e ampliando o conhecimento de si e do outro.",
+   "Valorização da autonomia e da livre expressão das crianças nas brincadeiras, para que construam estratégias próprias para lidar com os conflitos nas interações entre os pares."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-33",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "O financiamento da Educação Básica no Brasil é regido por uma série de regras. Entre elas, está o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB), que foi regulamentado pela Lei Federal nº 14.113/2020. Ele regulamenta o modelo de financiamento da Educação Básica pública, estabelecendo regras para a distribuição de recursos e para a aplicação de investimentos na educação."
+   }
+  ],
+  "statement": "A partir do exposto, assinale a opção correta quanto à atuação do FUNDEB.",
+  "options": [
+   "Trata-se de mecanismo de financiamento da educação básica pública, sendo vedada a destinação de seus recursos a instituições comunitárias, confessionais ou filantrópicas.",
+   "Trata-se de um fundo nacional de valorização dos profissionais da educação, incluindo os professores das instituições de ensino superior públicas.",
+   "É responsável pelo repasse de recursos financeiros para a Educação Infantil, viabilizando a manutenção estrutural das unidades escolares.",
+   "Trata-se de um fundo permanente destinado ao financiamento da Educação Básica pública, valorizando a remuneração dos profissionais da educação.",
+   "É responsável pela remuneração do magistério mediante o repasse de, no mínimo, 25% (vinte e cinco por cento) dos recursos do fundo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-34",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Busca Ativa Escolar é uma estratégia composta por uma metodologia social e uma ferramenta tecnológica, disponibilizadas gratuitamente para estados e municípios, cuja intenção é apoiar os governos na identificação, registro, controle e acompanhamento de crianças e adolescentes que estão fora da escola ou em risco de evasão."
+   },
+   {
+    "text": "Adaptado de https://buscaativaescolar.org.br/ Em Salvador, a equipe de Busca Ativa da Secretaria Municipal da Educação (SME) identificou, no bairro de Pernambués, duas crianças não matriculadas na rede regular de ensino: uma de 2 anos, cuja família optou por não a matricular na creche, uma vez que considerava a criança “muito pequena”, e outra de 4 anos, cuja família alegou que estava aguardando \"vaga na escola perto de casa\"."
+   },
+   {
+    "text": "Considerando os dois casos descritos, analise os encaminhamentos apresentados a seguir, julgando cada afirmativa como verdadeira (V) ou falsa (F)."
+   },
+   {
+    "text": "( ) Para a criança de 2 anos, a equipe deve observar a legislação e orientar a família sobre o direito à Educação Infantil, pois a matrícula não é obrigatória nessa faixa etária, conforme a legislação educacional."
+   },
+   {
+    "text": "( ) Para a criança de 4 anos, a equipe deve adotar as providências necessárias para assegurar sua matrícula, porque a Emenda Constitucional nº 59/2009 tornou obrigatória a pré-escola, e a omissão da família caracteriza, por si só, infração administrativa passível de notificação ao Conselho Tutelar."
+   },
+   {
+    "text": "( ) Em ambos os casos, a atuação da Busca Ativa se limita à identificação e à orientação das famílias, mas, no caso da criança de 4 anos, pode haver responsabilização da família pelo descumprimento do dever de matrícula."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – F.",
+   "V – F – F.",
+   "F – F – V.",
+   "F – V – V.",
+   "V – F – V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-37",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "A Lei nº 14.533/2023, que instituiu a Política Nacional de Educação Digital (PNED), reforçou a importância da educação digital no contexto escolar, contemplando dimensões relacionadas ao desenvolvimento de competências para o uso crítico, responsável e consciente das tecnologias digitais. Nesse contexto, a ampliação da infraestrutura tecnológica das escolas deve ser acompanhada da integração desses recursos às práticas pedagógicas, de modo a favorecer o desenvolvimento efetivo dessas competências. Em uma escola de Ensino Fundamental, entretanto, a gestão escolar observou que, embora a educação digital seja pauta de reuniões pedagógicas, os recursos tecnológicos permanecem subutilizados, limitando-se, por vezes, à exibição de vídeos, sem avançar para práticas que promovam o desenvolvimento de competências digitais e informacionais."
+   }
+  ],
+  "statement": "A partir do conceito da cidadania digital, assinale a opção que apresenta uma prática educacional coerente com esse conceito.",
+  "options": [
+   "Desenvolver projetos pedagógicos em que os estudantes pesquisem, avaliem a confiabilidade das fontes, produzam e compartilhem conteúdos digitais de forma crítica, ética e responsável, com mediação do professor e articulação com os componentes curriculares.",
+   "Buscar avançar na confecção de vídeos educativos pelos professores em substituição das aulas expositivas, pois numa sociedade digital a exibição de conteúdo audiovisual pode ser um recurso válido para o letramento digital dos estudantes.",
+   "Realizar pesquisas orientadas na internet, com roteiro previamente elaborado pelo professor, priorizando a eficiência na localização das informações e o domínio técnico das ferramentas de busca.",
+   "Proporcionar o uso dos recursos digitais no momento de avaliação com a aplicação de provas, testes, questionários, com vistas a desenvolver o domínio técnico das ferramentas tecnológicas.",
+   "Disponibilizar os equipamentos tecnológicos aos estudantes com familiaridade em ferramentas digitais, priorizando o seu avanço por considerar esse conhecimento especializado."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-39",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "No dia 8 de março de 2026, a Lei nº 13.257/2016, que instituiu o Marco Legal da Primeira Infância, completou uma década de vigência no Brasil."
+   }
+  ],
+  "statement": "Considerando as diretrizes e os avanços promovidos pelo Marco Legal na formulação e implementação de políticas públicas para a primeira infância, assinale a afirmativa correta.",
+  "options": [
+   "A organização de debates sobre a primeira infância na agenda pública, com a definição de conceitos relativos ao desenvolvimento humano nessa fase, de 0 a 5 anos.",
+   "A indicação da avaliação, em teste, de uma abordagem intersetorial entre áreas como saúde, educação e assistência social, voltada ao desenvolvimento integral da criança.",
+   "O reforço do princípio da igualdade, para que sejam valorizadas as singularidades das infâncias quilombola, indígena, urbana e de outros contextos sociais e culturais.",
+   "A implicação de que o Estado estabeleça planos de acesso à educação e aos cuidados desde a primeira infância, prevenindo problemas de saúde e atrasos no desenvolvimento.",
+   "A prioridade, nos programas de apoio, para bebês, crianças e famílias em situação de vulnerabilidade e risco, bem como para crianças com deficiência, a partir dos 3 anos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-47",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "A escrita inventada acompanhada de mediações pedagógicas, na fase inicial de aprendizagem da língua escrita, colabora significativamente para a compreensão da escrita alfabética pela criança, em seu uso tanto na escrita quanto na leitura. No entanto, após compreendido o princípio alfabético, é necessário, para o pleno domínio da leitura e da escrita, que a criança desenvolva habilidades de ler e escrever palavras com rapidez, fluência e de forma preferencialmente automática. SOARES, M. Alfabetização - a questão dos métodos. São Paulo: Contexto, 2018, p. 251."
+   }
+  ],
+  "statement": "Considerando a concepção apresentada por Magda Soares neste trecho, uma prática pedagógica coerente com o desenvolvimento da alfabetização consiste em",
+  "options": [
+   "favorecer a escrita inventada como estratégia permanente de aprendizagem, priorizando a construção de hipóteses sobre a escrita em todas as etapas da alfabetização.",
+   "articular atividades de reflexão sobre o sistema de escrita alfabética com práticas que promovam, progressivamente, fluência e automatização na leitura e na escrita.",
+   "ampliar gradativamente o trabalho com a leitura e a escrita de palavras, após a compreensão do princípio alfabético, priorizando o contato frequente com diferentes textos.",
+   "desenvolver atividades de compreensão do sistema de escrita alfabética, associando-as ao uso de textos que ampliem as práticas sociais de leitura e escrita.",
+   "promover situações de leitura e escrita desde o início da alfabetização, articulando a compreensão do sistema de escrita com práticas significativas de uso da língua."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-52",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Para trabalhar noções de Educação Financeira, um professor apresentou a seguinte política de descontos de uma loja de materiais escolares:"
+   },
+   {
+    "text": "• compras de até R$ 100,00: sem desconto;"
+   },
+   {
+    "text": "• compras de R$ 100,01 a R$ 200,00: 10% de desconto;"
+   },
+   {
+    "text": "• compras acima de R$ 200,00: 20% de desconto."
+   },
+   {
+    "text": "Os descontos são aplicados sobre o valor total de cada pagamento realizado. Assim, compras pagas separadamente recebem descontos de forma independente, enquanto compras pagas em um único caixa recebem desconto sobre o valor total da compra. Em seguida, propôs o seguinte desafio aos estudantes: \"Um cliente comprou R$ 80,00 em cadernos, R$ 90,00 em canetas e R$ 110,00 em mochilas. Se ele pagar todas as compras juntas em um único caixa, quantos reais economizará, em relação a pagar cada item separadamente?\""
+   },
+   {
+    "text": "Ao acompanhar a resolução, o professor observou a resposta de um estudante: \"Se pagar separado: 80 não tem desconto, 90 não tem desconto e 110 tem 10% de desconto (11 reais). O desconto separado é de 11 reais. Se pagar tudo junto: a soma dá 280 reais, que ganha 20% de desconto (56 reais). Portanto, a economia do cliente ao pagar tudo junto será de 56 reais.\""
+   }
+  ],
+  "statement": "Considerando o raciocínio apresentado pelo estudante e a mediação pedagógica necessária, assinale a opção que indica corretamente o erro do estudante e a intervenção mais adequada a ser realizada pelo professor.",
+  "options": [
+   "O estudante errou ao calcular 20% de 280 reais; a intervenção adequada é mostrar a ele que 20% de 280 equivale a dividir 280 por 20, resultando em 14 reais de desconto.",
+   "O estudante acertou parcialmente o valor final da economia; a intervenção adequada do professor deve ser apenas validar a resposta e pedir que ele explique a estratégia para os colegas.",
+   "O estudante calculou corretamente o desconto da compra conjunta, mas o confundiu com a economia obtida pela mudança na forma de pagamento; a intervenção adequada é pedir que ele compare a diferença entre o total que seria gasto no pagamento separado e o total gasto no pagamento conjunto.",
+   "O estudante errou, pois poderia ter considerado a hipótese de pagar as compras de R$ 80,00 e de R$ 90,00 juntas, fazendo jus a um desconto de 10% sobre esses valores; a intervenção deve orientar a inclusão dessa possibilidade por ser a mais vantajosa.",
+   "O estudante confundiu desconto com valor pago, pois o cliente pagará R$ 224,00 na compra conjunta; a intervenção adequada é solicitar que ele recalcule apenas o valor efetivamente pago após o desconto."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-54",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Em uma atividade sobre noções de probabilidade, a professora colocou em uma caixa três fichas numeradas com os algarismos 1, 2 e 3. O experimento consiste em retirar uma ficha, anotar o número, devolvê-la à urna e retirar uma segunda ficha. Ao listar os possíveis resultados na lousa, um estudante afirmou: “Professora, tirar 1 e depois 2 é a mesma coisa que tirar 2 e depois 1. Por isso, a chance de sair a dupla 1 e 2, em qualquer ordem, é a mesma chance de sair a dupla 1 e 1”."
+   }
+  ],
+  "statement": "Considerando a análise do erro do estudante e as orientações metodológicas para o ensino de Matemática nos Anos Iniciais, assinale a opção que apresenta a intervenção pedagógica mais adequada para superar esse equívoco.",
+  "options": [
+   "Explicar teoricamente ao estudante o conceito de par ordenado, demonstrando pela fórmula de arranjo com repetição que o espaço amostral é igual a 9.",
+   "Usar fichas de cores diferentes para a primeira e a segunda retirada, de modo a evidenciar que o evento sair 1 e 2 em qualquer ordem possui o dobro de chances de ocorrer em relação a sair 1 e 1.",
+   "Corrigir a afirmação do estudante solicitando que ele registre apenas as duplas distintas, sem considerar a ordem das retiradas, a fim de simplificar o espaço amostral.",
+   "Propor que os alunos realizem o experimento sem reposição da ficha, pois assim a ordem das retiradas deixará de ser importante para a contagem do espaço amostral.",
+   "Apresentar o conceito de combinação simples para a turma e mostrar que, como a ordem não importa, o evento 1 e 2 corresponde a um único elemento do espaço amostral."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-56",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Uma professora do 3º ano do Ensino Fundamental planejou uma aula sobre a compreensão do Sistema de Numeração Decimal (SND) e das operações de adição e subtração com reagrupamento (trocas)."
+   },
+   {
+    "text": "Para isso, ela organizou a turma em duplas e disponibilizou os seguintes recursos didáticos:"
+   },
+   {
+    "text": "1. Material Dourado: cubinhos (unidades), barras (dezenas) e placas (centenas)."
+   },
+   {
+    "text": "2. Jogo \"Nunca Dez\": os alunos lançam um dado, retiram a quantidade de cubinhos indicada e, a cada 10 cubinhos acumulados, devem trocá-los obrigatoriamente por 1 barra."
+   },
+   {
+    "text": "3. Software/Aplicativo de Manipulável Virtual: recurso em tablet no qual o aluno arrasta 10 cubinhos digitais para agrupá-los, observando a sua transformação em 1 barra, enquanto a escrita do número no quadro de ordens do software é atualizada automaticamente."
+   }
+  ],
+  "statement": "Considerando as orientações metodológicas para o uso de materiais manipuláveis, jogos e tecnologias digitais no ensino de Matemática nos Anos Iniciais, assinale a opção correta.",
+  "options": [
+   "O Material Dourado é um recurso de abstração completa, de modo que sua simples manipulação física garante, de forma automática, a apreensão do conceito de valor posicional, dispensando a mediação docente.",
+   "O jogo \"Nunca Dez\" promove a compreensão do princípio da composição e decomposição em base dez, demonstrando que o uso de jogos nos Anos Iniciais deve servir primariamente como treino de memorização tanto de algoritmos quanto de fatos básicos das operações.",
+   "O manipulável virtual pode substituir integralmente os materiais concretos, pois permite a mesma experiência sensorial da manipulação física ao reproduzir as ações de agrupamento e troca, oferecendo condições equivalentes para a compreensão do valor posicional.",
+   "A integração entre manipulação concreta, a ludicidade regrada e a representação digital dinâmica favorecem a construção de relações entre as ações realizadas, suas representações e a linguagem matemática, desde que mediada pelo docente.",
+   "A utilização conjunta dos três recursos deve ser evitada numa mesma sequência didática, pois a pluralidade de suportes físico, lúdico e digital compromete a sistematização dos procedimentos de cálculo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
+ },
+ {
+  "id": "salvadorprofessor-2026-66",
+  "exam": "salvadorprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor Municipal",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Na aula de História do Brasil, para reconstituir episódios de resistência negra, o docente recorre a personagens femininas negras, como Luiza Mahin, apontada como mãe de Luiz Gama e possível participante da Revolta dos Malês (1835). Ainda que a existência histórica de Luiza Mahin seja objeto de controvérsia, dada a escassez de fontes primárias que a documentem, o docente a mantém como fio condutor de sua narrativa didática, articulando sua trajetória a debates contemporâneos sobre protagonismo negro e memória social."
+   }
+  ],
+  "statement": "Com base no relato, assinale a opção que apresenta corretamente o objetivo pedagógico da inclusão de mulheres negras na narrativa histórica escolar.",
+  "options": [
+   "Apresentar o conteúdo sob a perspectiva da experiência da população negra, mesmo com fontes fragmentárias, de modo a inscrever seu protagonismo na formação social brasileira.",
+   "Atribuir aos relatos de tradição oral primazia sobre os registros documentais na abordagem de eventos históricos, para romper o discurso hegemônico no conteúdo escolar.",
+   "Subordinar a dimensão coletiva do processo histórico à narrativa individual de uma personagem heroica para criar identificação com os alunos.",
+   "Promover a ficcionalização do conteúdo histórico, em que o apelo narrativo prevalece sobre a crítica às fontes, de modo a tornar a aula mais atrativa.",
+   "Substituir o método crítico de análise documental por critérios de representatividade identitária, para ampliar a presença de personagens marginalizados no currículo."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf"
  }
 ]

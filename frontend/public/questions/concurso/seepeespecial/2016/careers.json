@@ -299,5 +299,495 @@
   "answer": "C",
   "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-11",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "psicologia-educacao"
+  ],
+  "support": [
+   {
+    "text": "Pedro é professor do 4º ano em uma escola da rede estadual. Ao ensinar frações a seus alunos, ele apresentou uma situação- -problema que envolvia um chocolate e três alunos, pedindo que eles apresentassem suas soluções. Depois que eles explicaram como resolveram o problema, Pedro apresentou a notação correta para representar a parte que cada aluno recebeu do chocolate."
+   }
+  ],
+  "statement": "Assinale a opção que mais se aproxima da concepção pedagógica ilustrada pela cena descrita.",
+  "options": [
+   "O professor valorizou o comportamento adequado dos alunos, a partir de uma concepção behaviorista do processo de aprendizagem.",
+   "O professor considerou que o conhecimento está nos objetos, valorizando a exposição dos sujeitos a eles, a partir de uma concepção empirista.",
+   "O professor utilizou a concepção inatista que parte da afirmativa de que o conhecimento está no sujeito.",
+   "O professor usou a concepção interacionista, que pressupõe que o conhecimento resulta da interação entre sujeito e objeto.",
+   "O professor utilizou uma metodologia baseada na concepção comportamental de estímulo e resposta."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-12",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Mariana solicitou a matrícula de seu filho de 6 anos, que é deficiente auditivo, em uma escola regular da rede estadual de sua cidade."
+   }
+  ],
+  "statement": "Sobre a solicitação de Mariana, segundo o Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+  "options": [
+   "As crianças com deficiência devem ter assegurado atendimento nas unidades escolares especializadas, a fim de contornar suas deficiências de aprendizado.",
+   "As crianças com deficiência devem ter assegurado atendimento especializado, preferencialmente na rede regular de ensino.",
+   "As crianças com deficiência devem ter direito à matrícula na rede pública de ensino, recebendo atendimento pedagógico igual ao dos outros alunos.",
+   "As crianças com deficiência devem receber atendimento educacional específico nas unidades escolares especializadas da rede local de ensino.",
+   "As crianças com deficiência devem ter, segundo a capacidade de cada uma, acesso aos programas de criação artística em unidades escolares específicas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-13",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Lucas tem 4 anos e está iniciando sua escolarização. Seu avô quer acompanhar o processo, mas não entende muito bem qual etapa escolar seu neto está iniciando."
+   }
+  ],
+  "statement": "A professora o orienta, informando que seu neto está matriculado",
+  "options": [
+   "no curso primário.",
+   "em um jardim da infância.",
+   "na pré-escola.",
+   "no ensino fundamental.",
+   "em uma creche."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-14",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Leia o trecho a seguir."
+   },
+   {
+    "text": "“Os alunos com altas habilidades/superdotação devem ser matriculados nas classes _____ do ensino regular e no Atendimento Educacional Especializado (AEE), ofertado em salas de recursos _____ ou em centros de Atendimento Educacional Especializado da rede _____ ou de instituições comunitárias, confessionais ou filantrópicas sem fins lucrativos.”"
+   }
+  ],
+  "statement": "(Resolução nº 4/09 da Câmara de Educação Básica. Diretrizes Curriculares Nacionais para a Educação Básica) Assinale a opção que completa corretamente as lacunas do trecho acima.",
+  "options": [
+   "comuns – motores – pública",
+   "especiais – multifuncionais – privada",
+   "especiais – multifuncionais – pública",
+   "comuns – visuais – privada",
+   "comuns – multifuncionais – pública"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-17",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "support": [
+   {
+    "text": "“As escolas Alfa e Beta pertencem à rede estadual de Pernambuco e estão localizadas em bairros populares de Recife. O nível socioeconômico de seus alunos, assim como a escolaridade média dos pais, é semelhante. O resultado que a escola Alfa obteve nas avaliações da última edição da Prova Brasil, contudo, foi bastante superior ao resultado da escola Beta.”"
+   },
+   {
+    "text": "Com base na situação hipotética narrada acima, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. As características de origem social dos alunos são as que mais influenciam os resultados acadêmicos."
+   },
+   {
+    "text": "II. Os resultados das escolas não estão relacionados à origem social de seus alunos, dependendo, apenas, do trabalho desenvolvido em cada unidade."
+   },
+   {
+    "text": "III. O trabalho realizado no interior da escola pode minimizar o efeito de origem social dos alunos, fazendo com que os resultados escolares sejam superiores ao esperado."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-18",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Hugo, professor do 3º ano do Ensino Fundamental, sugeriu que seus alunos apresentassem ideias sobre um novo tema de estudo. Ele está preocupado em garantir que todos tenham a vez de falar e que os alunos escutem as opiniões dos colegas."
+   },
+   {
+    "text": "A partir da hipótese apresentada e tendo como referência os princípios da Educação em Direitos Humanos, assinale V para a afirmativa verdadeira e F para a falsa."
+   },
+   {
+    "text": "( ) A Educação em Direitos Humanos deve valorizar a diversidade cultural e estabelecer, como princípio, o direito de se expressar e de ser ouvido."
+   },
+   {
+    "text": "( ) A Educação em Direitos Humanos deve garantir a igualdade de oportunidades e incentivar a participação e o exercício da autonomia."
+   },
+   {
+    "text": "( ) A Educação em Direitos Humanos deve estimular, no processo formativo, o reconhecimento da pluralidade e a valorização da diversidade."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e F.",
+   "V, V e V.",
+   "F, V e V.",
+   "V, F e V.",
+   "F, F e V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-19",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Ana, professora do 2º ano do Ensino Fundamental, desenvolve um projeto de trabalho sobre a produção de textos. Ela planejou, para essa atividade, diferentes momentos avaliativos."
+   },
+   {
+    "text": "Relacione as etapas listadas a seguir às respectivas funções avaliativas."
+   },
+   {
+    "text": "I. Avaliação Conceitual"
+   },
+   {
+    "text": "II. Avaliação Procedimental"
+   },
+   {
+    "text": "III. Avaliação Atitudinal"
+   },
+   {
+    "text": "( ) Avaliar a evolução dos alunos no que se refere à capacidade de ouvir o colega, de apresentar (e não impor) ideias e de respeitar o trabalho e o pensamento do outro."
+   },
+   {
+    "text": "( ) Avaliar o desenvolvimento das crianças em sua capacidade de ler de produzir pequenos textos com características próprias e de revisar os textos produzidos."
+   },
+   {
+    "text": "( ) Avaliar a compreensão das crianças sobre os conceitos trabalhados, diferenciando os tipos de textos e os elementos necessários para sua produção."
+   }
+  ],
+  "statement": "Assinale a opção que indica a relação correta, de cima para baixo.",
+  "options": [
+   "III – II – I.",
+   "I – II – III.",
+   "I – III – II.",
+   "II – I – III.",
+   "III – I – II."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-20",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O Manifesto dos Pioneiros da Educação Nova, de 1932, propunha a reconstrução educacional no Brasil, enfatizando sua importância e as dificuldades que deveriam ser enfrentadas na elaboração do Sistema Nacional de Ensino."
+   }
+  ],
+  "statement": "As afirmativas a seguir estão relacionadas ao documento citado, à exceção de uma. Assinale-a.",
+  "options": [
+   "O documento foi escrito em um contexto socioeconômico agitado devido à crise da bolsa de Nova Iorque (1929), que abalou a economia mundial.",
+   "O documento propunha a reorganização da educação em nível nacional, regulamentando-a do jardim de infância ao Ensino Superior.",
+   "O documento apresentava um programa educacional resumido em dez itens.",
+   "O documento foi assinado por educadores que se tornaram referência na história da educação brasileira.",
+   "O documento promoveu significativas mudanças na organização escolar e na metodologia das escolas brasileiras."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-21",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "A elaboração e a execução do plano do Atendimento Educacional Especializado (AEE) são de competência",
+  "options": [
+   "dos professores da sala de recursos multifuncionais ou centros de AEE.",
+   "dos professores do ensino regular, com a participação das famílias e em interface com os demais serviços de saúde.",
+   "dos professores da sala de recursos multifuncionais ou centros de AEE, em articulação com os demais professores do ensino regular, com a participação das famílias e em interface com os demais serviços de saúde.",
+   "dos professores da sala de recursos multifuncionais ou centros de AEE, em articulação com os demais professores do ensino regular e em interface com os demais serviços de saúde.",
+   "dos professores do ensino regular e em interface com os demais serviços de saúde."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-22",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "As opções a seguir apresentam atribuições do professor do Atendimento Educacional Especializado (AEE), à exceção de uma."
+   }
+  ],
+  "statement": "Assinale-a.",
+  "options": [
+   "Elaborar o plano de atendimento especializado quando solicitado pela rede particular de ensino, para que a inclusão ocorra em todos os âmbitos da educação básica.",
+   "Orientar os professores e as famílias sobre os recursos pedagógicos e de acessibilidade utilizados pelos alunos.",
+   "Acompanhar a funcionalidade e a aplicabilidade dos recursos pedagógicos e de acessibilidade na sala de aula comum do ensino regular, bem como em outros ambientes da escola.",
+   "Estabelecer parcerias com as áreas intersetoriais na elaboração de estratégias e na disponibilização de recursos de acessibilidade.",
+   "Ensinar e usar a tecnologia assistiva de forma a ampliar as habilidades funcionais dos alunos, promovendo sua autonomia e participação."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-23",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Com relação à avaliação das necessidades educacionais especiais dos alunos e à tomada de decisão quanto ao atendimento necessário, assinale V para afirmativa verdadeira e F para falsa."
+   },
+   {
+    "text": "( ) A escola deve realizar a avaliação durante o processo de ensino e aprendizagem, contando apenas com o apoio da família."
+   },
+   {
+    "text": "( ) A escola deve realizar a avaliação durante o processo de ensino e aprendizagem, contando somente com o professor da sala de recursos multifuncionais."
+   },
+   {
+    "text": "( ) A escola deve realizar a avaliação durante o processo de ensino e aprendizagem, contando com o professor da sala de recursos multifuncionais e com o corpo de professores do ensino regular."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e V.",
+   "F, V e F.",
+   "V, V e F.",
+   "F, F e V.",
+   "F, F e F."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-24",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "A Declaração de Salamanca apresenta uma Estrutura de Ação em Educação Especial. O princípio que orienta essa estrutura é o de que “as escolas deveriam acomodar todas as crianças independentemente de suas condições físicas, intelectuais, sociais, emocionais, linguísticas ou outras”."
+   }
+  ],
+  "statement": "Nesse contexto, o termo necessidades educacionais especiais refere-se",
+  "options": [
+   "às variadas situações em sala de aula decorrentes das deficiências apresentadas pelos alunos inseridos nas escolas.",
+   "às crianças ou jovens que necessitam de atendimento educacional especial em função de deficiências ou dificuldades de aprendizagem ou altas habilidades.",
+   "à formação específica do professor da sala de recursos para lidar com a multiplicidade de deficiências ou altas habilidades.",
+   "às estruturas necessárias para atender aos alunos com dificuldades motoras e psicológicas.",
+   "aos recursos colocados à disposição das crianças ou jovens que apresentam dificuldade ou superdotação no processo de aprendizagem."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-26",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Na Conferência Mundial de Educação Especial, reafirmou-se o compromisso com a Educação para Todos, assegurando o acesso e a permanência do aluno com deficiência na escola."
+   }
+  ],
+  "statement": "Dessa conferência, resultou o documento denominado",
+  "options": [
+   "Declaração dos Direitos Humanos.",
+   "Estatuto da Criança e do Adolescente.",
+   "Lei de Diretrizes e Bases da Educação Nacional.",
+   "Declaração de Salamanca.",
+   "Constituição Federal de 1988."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-27",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "O Atendimento Educacional Especializado (AEE) tem por finalidade",
+  "options": [
+   "identificar, elaborar e organizar recursos pedagógicos e de acessibilidade que eliminem as barreiras para a plena participação dos alunos, considerando as suas necessidades específicas.",
+   "identificar e organizar recursos pedagógicos e de acessibilidade que eliminem as barreiras para a plena participação dos alunos, considerando as suas necessidades específicas.",
+   "elaborar e organizar recursos pedagógicos e de acessibilidade que eliminem as barreiras para a plena participação dos alunos, considerando as suas necessidades específicas.",
+   "identificar, elaborar e organizar recursos pedagógicos que eliminem as barreiras para a plena participação dos alunos, considerando as suas necessidades específicas.",
+   "organizar recursos pedagógicos e de acessibilidade que eliminem as barreiras para a plena participação dos alunos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-28",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "As afirmativas a seguir tratam das Linhas de Ação propostas na Declaração de Salamanca, no que se refere ao âmbito pedagógico, à exceção de uma. Assinale-a.",
+  "options": [
+   "O currículo deve ser adaptado às necessidades das crianças, ou seja, a escola deve prover oportunidades curriculares que sejam adequadas para a criança com habilidades e interesses diferentes.",
+   "A escola deve oferecer apoio instrucional adicional no contexto do currículo regular, e não em um currículo diferente.",
+   "O acompanhamento da criança deve ser realizado por meio de testes a fim de verificar as mudanças que possam ocorrer em relação às suas necessidades especiais.",
+   "O professor deve usar tecnologia apropriada para melhorar o processo de ensino e aprendizagem, o que irá auxiliar na comunicação, mobilidade e aprendizagem dos alunos.",
+   "A avaliação formativa deve ser incorporada ao processo educacional regular a fim de acompanhar a aprendizagem dos alunos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "seepeespecial-2016-32",
+  "exam": "seepeespecial",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Professor Braillista (Nível Médio)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Assinale a opção que completa corretamente o fragmento a seguir."
+   }
+  ],
+  "statement": "Na América Latina, o Sistema Braille foi adotado em",
+  "options": [
+   "1825, no Instituto Benjamin Constant.",
+   "1827, na Fundação Dorina Nowill.",
+   "1832, no Imperial Instituto dos Cegos.",
+   "1837, no Imperial Colégio Pedro II.",
+   "1854, no Imperial Instituto dos Meninos Cegos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/201602_Professor_Brailista_(NM)_(ED01-NM003)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seepe/seepe_especial_gabarito_definitivo.pdf"
  }
 ]

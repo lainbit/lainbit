@@ -253,6 +253,638 @@
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
  },
  {
+  "id": "seecrnprofessor-2025-16",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Educar exige cuidado; cuidar é educar, envolvendo acolher, ouvir, encorajar, apoiar, no sentido de desenvolver o aprendizado de pensar e agir, cuidar de si, do outro, da escola, da natureza, da água, do Planeta. Educar é, enfim, enfrentar o desafio de lidar com gente, isto é, com criaturas tão imprevisíveis e diferentes quanto semelhantes, ao longo de uma existência inscrita na teia das relações humanas, neste mundo complexo. Educar com cuidado significa aprender a amar sem dependência, desenvolver a sensibilidade humana na relação de cada um consigo, com o outro e com tudo o que existe, com zelo, ante uma situação que requer cautela em busca da formação humana plena."
+   },
+   {
+    "text": "BRASIL. Ministério da Educação. Conselho Nacional de Educação. Câmara de Educação Básica. Diretrizes Curriculares Nacionais da Educação Básica. Brasília: MEC, 2013."
+   }
+  ],
+  "statement": "O trecho acima expõe relações entre educação e cuidado. Assinale a afirmativa correta com base no texto.",
+  "options": [
+   "O ato de educar se dá em uma rede que inclui os meios social, institucional e natural.",
+   "O encorajamento visa a que o aluno priorize seus interesses individuais frente aos coletivos.",
+   "O fato de indivíduos serem imprevisíveis dificulta a exigência pelo cuidado na educação.",
+   "O amor sem uma relação de dependência impede a formação humana plena.",
+   "O cuidado é um tipo de relação que se dá distintivamente entre os seres humanos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-17",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A educação para os direitos humanos pode ser desmembrada em quatro objetivos essenciais."
+   },
+   {
+    "text": "Relacione cada objetivo com seu respectivo exemplo."
+   },
+   {
+    "text": "1. Transferência de conhecimentos 2. Modificação de atitudes 3. Desenvolvimento de aptidões 4. Atuação"
+   },
+   {
+    "text": "( ) Implementar campanhas de combate ao bullying e promoção do respeito à diversidade."
+   },
+   {
+    "text": "( ) Organizar atividades que auxiliem na reavaliação dos próprios comportamentos."
+   },
+   {
+    "text": "( ) Realizar dinâmicas que desenvolvam competências como escuta ativa e comunicação respeitosa."
+   },
+   {
+    "text": "( ) Participar de debates que envolvam análises críticas sobre questões de direitos humanos."
+   }
+  ],
+  "statement": "Assinale a opção que indica a relação correta na ordem apresentada.",
+  "options": [
+   "1 – 3 – 2 – 4.",
+   "1 – 4 – 2 – 3.",
+   "4 – 2 – 3 – 1.",
+   "2 – 4 – 3 – 1.",
+   "4 – 3 – 2 – 1."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-18",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "O uso de ferramentas de inteligência artificial (IA) na educação é um terreno repleto de desafios, tanto de ordem técnica quanto de ordem ética."
+   }
+  ],
+  "statement": "Assinale a opção que identifica corretamente um desafio técnico.",
+  "options": [
+   "A falta de transparência quanto ao uso e à manipulação dos dados coletados dos usuários.",
+   "O risco de desumanização da educação, com a interação com a máquina substituindo interações humanas.",
+   "A desigualdade no acesso às ferramentas, que prejudica alunos e escolas com menos recursos.",
+   "O problema da baixa qualidade dos conteúdos gerados pelos modelos de IA sem supervisão especializada.",
+   "A possibilidade da perda de autonomia dos estudantes por dependência em relação às ferramentas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-19",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "O plano de ensino é fruto de um processo dinâmico de reflexão, previsão e elaboração constante, e não deve ser tomado como mera exigência burocrática."
+   }
+  ],
+  "statement": "Assinale a afirmativa que reflete esta visão.",
+  "options": [
+   "A coerência do plano depende de que meios e fins sejam delimitados desde o início, sem alterações posteriores.",
+   "O plano deve orientar a ação com um sentido de continuidade, integrando seus diversos aspectos.",
+   "Os objetivos estabelecidos valem por si mesmos e perdem força com a consideração das condições de realidade.",
+   "O uso claro da linguagem no plano é fundamental para atingir o que é esperado pelas normas formais.",
+   "A falta de antecipação de todos os fatores que influenciam a ação retira do plano a sua eficácia e razão de ser."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-20",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "A Aprendizagem Baseada em Projetos (ABP) é uma metodologia em que os alunos desenvolvem conhecimentos de maneira distinta do ensino tradicional."
+   }
+  ],
+  "statement": "Assinale a afirmativa que indica uma característica distintiva da ABP.",
+  "options": [
+   "O estímulo ao aprendizado ativo, no qual os alunos são protagonistas do processo educativo.",
+   "A integração entre diferentes áreas do conhecimento, promovendo uma visão interdisciplinar.",
+   "O uso de ferramentas tecnológicas como suporte para o aprendizado e para a execução das atividades.",
+   "A colaboração entre os alunos, promovendo o trabalho em equipe e o compartilhamento de ideias.",
+   "O aprendizado teórico e prático mediado por atividades conectadas à resolução de problemas concretos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-21",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "support": [
+   {
+    "text": "O projeto político-pedagógico pode ser analisado nas partes que o compõem, como é o caso do seu aspecto diagnóstico."
+   }
+  ],
+  "statement": "Assinale a opção que identifica uma ação diagnóstica.",
+  "options": [
+   "A proposição de ações concretas para o atingimento das metas e dos objetivos.",
+   "O estabelecimento de um horizonte ideal de sociedade e de formação humana.",
+   "A definição das características determinantes da instituição e de sua atividade.",
+   "O reconhecimento de possíveis obstáculos à realização dos objetivos da instituição.",
+   "A atuação para mudar características da instituição que perderam a validade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-22",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "O ponto de partida para se ensinar a turma toda, sem diferenciar o ensino para cada aluno ou grupo de alunos, é entender que a diferenciação é feita pelo próprio aluno, ao aprender, e não pelo professor, ao ensinar! (...) Buscar essa igualdade como produto final da aprendizagem é fazer educação compensatória, em que se acredita na superioridade de alguns, inclusive a do professor, e na inferioridade de outros (...)."
+   },
+   {
+    "text": "MANTOAN, M. T. E. Inclusão escolar: o que é? por quê? como fazer? São Paulo: Moderna, 2003."
+   }
+  ],
+  "statement": "O trecho acima apresenta uma crítica a uma certa visão sobre a inclusão na sala de aula. Assinale a opção que indica corretamente a concepção criticada.",
+  "options": [
+   "A ideia de adaptar o ensino para que todos os alunos possam alcançar resultados uniformes.",
+   "O reconhecimento das diferentes características dos alunos no processo educacional.",
+   "A adoção de estratégias pedagógicas que partam do princípio da igualdade entre os alunos.",
+   "A posição de que o professor é responsável por ensinar os alunos indiscriminadamente.",
+   "A prática de dispensar hierarquizações prévias na condução do processo de ensino-aprendizagem."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-23",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "O teórico da educação Cipriano Luckesi distingue entre o ato de examinar e o ato de avaliar. O primeiro seria pontual, classificatório e excludente, enquanto o segundo seria nãopontual, diagnóstico e inclusivo."
+   }
+  ],
+  "statement": "Assinale a opção que exemplifica o ato de examinar.",
+  "options": [
+   "A análise contínua das dificuldades de cada aluno para planejar intervenções pedagógicas adequadas.",
+   "A aplicação de métodos para a organização dos alunos segundo seu nível de aproveitamento.",
+   "A organização de uma discussão coletiva para os alunos refletirem sobre os seus desafios de aprendizado.",
+   "A criação de um portfólio individual que registre os estágios do progresso do aluno ao longo do ano letivo.",
+   "A realização de uma dinâmica em grupo para explorar o entendimento prático de um conteúdo trabalhado."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-24",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao pensamento de Paulo Freire, avalie as afirmativas a seguir."
+   },
+   {
+    "text": "I. O modo como se organizam as relações no ambiente escolar reflete uma posição política em relação às estruturas sociais."
+   },
+   {
+    "text": "II. A transferência de conhecimentos do professor para o aluno é a ferramenta mais adequada para a sua conscientização."
+   },
+   {
+    "text": "III. A educação é uma forma de exercício de liberdade e de humanidade para os que estão em posição social de subalternidade."
+   }
+  ],
+  "statement": "Está de acordo com o pensamento do autor o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "III, apenas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-25",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "psicologia-educacao"
+  ],
+  "support": [
+   {
+    "text": "Lev Vygotsky é um dos autores mais influentes na área da educação, tendo teorizado sobre o aprendizado e o desenvolvimento humanos."
+   }
+  ],
+  "statement": "Suas concepções são caracterizadas pela",
+  "options": [
+   "visão de que a aprendizagem é resultado da experiência sensorial direta no ambiente.",
+   "compreensão de que o desenvolvimento da personalidade está centrado em conflitos inconscientes.",
+   "defesa de que o aprendizado ocorre a partir de experiências individuais e da descoberta espontânea.",
+   "noção de que as interações sociais e culturais são centrais para o desenvolvimento cognitivo.",
+   "ideia de que o comportamento humano é condicionado por reforços externos e estímulos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-26",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei nº 9.394/96, Lei de Diretrizes e Bases da Educação Nacional, estabelece, em seu Art. 3º, que o ensino será ministrado, entre outros, com base nos seguintes princípios, à exceção de um."
+   }
+  ],
+  "statement": "Assinale-o.",
+  "options": [
+   "Igualdade de condições para o acesso e permanência na escola.",
+   "Pluralismo de ideias e de concepções pedagógicas.",
+   "Valorização da experiência extraescolar.",
+   "Desconsideração com a diversidade étnico-racial.",
+   "Vinculação entre a educação escolar, o trabalho e as práticas sociais."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-27",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a Lei nº 9.394/96, Lei de Diretrizes e Bases da Educação Nacional, em seu Art. 5º, o acesso à educação básica obrigatória é direito público subjetivo, podendo qualquer cidadão, grupo de cidadãos, associação comunitária, organização sindical, entidade de classe ou outra legalmente constituída e, ainda, o Ministério Público, acionar o poder público para exigi-lo."
+   },
+   {
+    "text": "Avalie se, com esse objetivo, o poder público deve, em sua esfera de sua competência federativa,"
+   },
+   {
+    "text": "I. Recensear anualmente as crianças e adolescentes em idade escolar, bem como os jovens e adultos que não concluíram a educação básica."
+   },
+   {
+    "text": "II. Zelar, junto aos pais ou responsáveis, pela frequência à escola."
+   },
+   {
+    "text": "III. Divulgar a lista de espera por vagas nos estabelecimentos de educação básica de sua rede, inclusive creches, por ordem de colocação e, sempre que possível, por unidade escolar, bem como divulgar os critérios para a elaboração da lista."
+   },
+   {
+    "text": "IV. Garantir aos pais, aos responsáveis e aos estudantes acesso aos resultados das avaliações de qualidade e de rendimento escolar nas instituições de ensino, diretamente realizadas por ele ou em parceria com organizações internacionais."
+   }
+  ],
+  "statement": "Estão corretos os itens",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-28",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Avalie, com base na Lei nº 8.069/90 – Estatuto da Criança e do Adolescente, as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) O acesso ao ensino obrigatório e gratuito não é direito público subjetivo."
+   },
+   {
+    "text": "( ) O não oferecimento do ensino obrigatório pelo poder público ou sua oferta irregular importa responsabilidade da autoridade competente."
+   },
+   {
+    "text": "( ) Compete ao poder público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsável, pela frequência à escola."
+   },
+   {
+    "text": "( ) Os pais ou responsável têm a obrigação de matricular seus filhos ou pupilos na rede regular de ensino."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V – V.",
+   "F – V – V – V.",
+   "V – F – F – F.",
+   "F – F – F – V.",
+   "F – F – F – F."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-29",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "De acordo com a Lei nº 13.146/2015 - Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), a possibilidade e condição de alcance para utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos, edificações, transportes, informação e comunicação, inclusive seus sistemas e tecnologias, bem como de outros serviços e instalações abertos ao público, de uso público ou privados de uso coletivo, tanto na zona urbana como na rural, por pessoa com deficiência ou com mobilidade reduzida define",
+  "options": [
+   "acessibilidade.",
+   "desenho universal.",
+   "ajuda técnica.",
+   "barreira atitudinal.",
+   "adaptação razoável."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-30",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Com base no Plano Nacional de Educação em Direitos Humanos, avalie se a educação em direitos humanos é compreendida como um processo sistemático e multidimensional que orienta a formação do sujeito de direitos, articulando as seguintes dimensões:"
+   },
+   {
+    "text": "I. apreensão de conhecimentos historicamente construídos sobre direitos humanos e a sua relação com os contextos internacional, nacional e local;"
+   },
+   {
+    "text": "II. afirmação de valores, atitudes e práticas sociais que expressem a cultura dos direitos humanos em todos os espaços da sociedade;"
+   },
+   {
+    "text": "III. formação de uma consciência cidadã capaz de se fazer presente em níveis cognitivo, social, ético e político;"
+   },
+   {
+    "text": "IV. desenvolvimento de processos metodológicos participativos e de construção coletiva, utilizando linguagens e materiais didáticos contextualizados; fortalecimento de práticas individuais e sociais que gerem ações e instrumentos em favor da promoção, da proteção e da defesa dos direitos humanos, bem como da reparação das violações."
+   }
+  ],
+  "statement": "Estão corretos os itens",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-31",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Em relação aos fundamentos pedagógicos da BNCC, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F):"
+   },
+   {
+    "text": "( ) A BNCC indica que as decisões pedagógicas devem estar orientadas para o desenvolvimento de competências."
+   },
+   {
+    "text": "( ) Por meio da indicação clara do que os alunos devem “saber” e do que devem “saber fazer”, a explicitação das competências oferece referências para o fortalecimento de ações que assegurem as aprendizagens essenciais definidas na BNCC."
+   },
+   {
+    "text": "( ) A BNCC afirma, de maneira explícita, o seu compromisso com a educação integral."
+   },
+   {
+    "text": "( ) A BNCC propõe a superação da fragmentação radicalmente disciplinar do conhecimento, o estímulo à sua aplicação na vida real, a importância do contexto para dar sentido ao que se aprende e o protagonismo do estudante em sua aprendizagem e na construção de seu projeto de vida."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V – V.",
+   "F – F – V – V.",
+   "V – V – F – V.",
+   "V – V – F – F.",
+   "V – F – V – F."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-33",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A garantia de padrão de qualidade, com pleno acesso, inclusão e permanência dos sujeitos das aprendizagens na escola e seu sucesso, com redução da evasão, da retenção e da distorção de idade/ano/série, resulta na qualidade social da educação, que é uma conquista coletiva de todos os sujeitos do processo educativo."
+   }
+  ],
+  "statement": "(Art. 8º, resolução 04/2010: Diretrizes Curriculares Nacionais Gerais para a Educação Básica) Nesse sentido, a escola de qualidade social adota como centralidade o estudante e a aprendizagem, o que pressupõe atendimento aos seguintes requisitos, entre outros, à exceção de um, que está errado. Assinale-o.",
+  "options": [
+   "Revisão das referências conceituais quanto aos diferentes espaços e tempos educativos, abrangendo espaços sociais na escola e fora dela.",
+   "Foco no projeto político-pedagógico, no gosto pela aprendizagem e na avaliação das aprendizagens como instrumento de contínua progressão dos estudantes.",
+   "Preparação dos profissionais da educação, gestores, professores, especialistas, técnicos, monitores e outros.",
+   "Desconexão entre organização do currículo, do trabalho pedagógico e da jornada de trabalho do professor, tendo como objetivo segmentar a aprendizagem do estudante.",
+   "Integração dos profissionais da educação, dos estudantes, das famílias, dos agentes da comunidade interessados na educação."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-34",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei nº 9.394, de 20 de dezembro de 1996 (LDB) estabelece, em seu Título V, Capítulo II, Art. 22, que a educação básica tem por finalidades desenvolver o educando, assegurar-lhe a formação comum indispensável para o exercício da cidadania e fornecer-lhe meios para progredir no trabalho e em estudos posteriores. Em relação ao tema, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V)."
+   },
+   {
+    "text": "( ) A educação básica poderá organizar-se em séries anuais, períodos semestrais, ciclos, alternância regular de períodos de estudos, grupos não-seriados, com base na idade, na competência e em outros critérios, ou por forma diversa de organização, sempre que o interesse do processo de aprendizagem assim o recomendar."
+   },
+   {
+    "text": "( ) O calendário escolar não deverá adequar-se às peculiaridades locais, inclusive climáticas e econômicas, a critério do respectivo sistema de ensino."
+   },
+   {
+    "text": "( ) A carga horária mínima anual da educação básica, nos níveis fundamental e médio será de 1.000 horas para o ensino fundamental e de 1.400 horas para o ensino médio, distribuídas por, no mínimo, 180 dias de efetivo trabalho escolar, excluído o tempo reservado aos exames finais, quando houver."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V.",
+   "V – V – F.",
+   "F – F – V.",
+   "F – V – F.",
+   "V – F – F."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
+  "id": "seecrnprofessor-2025-35",
+  "exam": "seecrnprofessor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Professor",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Em relação aos Princípios e Fins da Educação Nacional conforme estabelecido pela LDB, avalie as afirmativas a seguir:"
+   },
+   {
+    "text": "I. A educação, dever da família e do Estado, inspirada nos princípios de liberdade e nos ideais de solidariedade humana, tem por finalidade o pleno desenvolvimento do educando, seu preparo para o exercício da cidadania e sua qualificação para o trabalho."
+   },
+   {
+    "text": "II. O ensino será ministrado com base, entre outros, nos seguintes princípios: (i) igualdade de condições para o acesso e permanência na escola; (ii) liberdade de aprender, ensinar, pesquisar e divulgar a cultura, o pensamento, a arte e o saber;"
+   },
+   {
+    "text": "(iii) pluralismo de ideias e de concepções pedagógicas."
+   },
+   {
+    "text": "III. O dever do Estado com educação escolar pública será efetivado mediante a garantia de educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, organizada da seguinte forma: pré-escola; ensino fundamental; ensino médio."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_seadrn_v3.pdf"
+ },
+ {
   "id": "seecrnprofessor-2025-38",
   "exam": "seecrnprofessor",
   "year": 2025,

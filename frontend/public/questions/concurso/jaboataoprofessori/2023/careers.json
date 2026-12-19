@@ -1,5 +1,842 @@
 [
  {
+  "id": "jaboataoprofessori-2023-7",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "psicologia-educacao"
+  ],
+  "support": [
+   {
+    "text": "A aprendizagem na Educação Infantil tem como referência a concepção sociointeracionista de Vygotsky."
+   }
+  ],
+  "statement": "Isso significa que a aprendizagem ocorre",
+  "options": [
+   "de maneira singular para cada criança, centrada nos seus processos cognitivos individuais.",
+   "a partir da interação da atividade socializante do professor com a posição passiva do aluno.",
+   "por meio das interações entre alunos de mesma faixa etária, sem interferência de adultos.",
+   "como aquisição dos conhecimentos sociais comuns por meio da mediação de um parceiro experiente.",
+   "no ambiente escolar, onde os alunos começam a ter a possibilidade de interação social."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-9",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Segundo Carla Rinaldi, ao pensarmos a educação, não podemos deixar de considerar aquele elemento considerado o “terceiro educador”."
+   }
+  ],
+  "statement": "Isso quer dizer que devemos refletir sobre o papel",
+  "options": [
+   "da família.",
+   "do espaço escolar.",
+   "da cultura.",
+   "do material didático.",
+   "do currículo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-10",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "A Educação Especial do município é tratada por intermédio da perspectiva da Educação Inclusiva. Entre as abordagens disponíveis, essa perspectiva é aquela que mais contribui para o desenvolvimento da diferença e da diversidade."
+   }
+  ],
+  "statement": "Segundo essa perspectiva, a escola deve",
+  "options": [
+   "adequar seus métodos e estratégias às singularidades dos estudantes, sejam eles pessoas com ou sem deficiência.",
+   "se empenhar para que os estudantes com deficiência alcancem o nível dos estudantes sem deficiência.",
+   "acolher os estudantes com deficiência preferencialmente em espaços fora das escolas regulares.",
+   "oferecer aos estudantes com deficiência uma opção ao ensino regular adequada às suas necessidades.",
+   "incluir a todos nos espaços regulares para que haja acolhimento afetivo, mesmo que sem aprendizado."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-11",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao que dispõe o Art. 214 da Constituição Federal, e de acordo com a redação dada pela PEC nº 59/2009, avalie se, entre outros, os itens I a IV completam corretamente o fragmento a seguir."
+   },
+   {
+    "text": "A lei estabelecerá o plano nacional de educação, de duração decenal, com o objetivo de articular o sistema nacional de educação em regime de colaboração e definir diretrizes, objetivos, metas e estratégias de implementação para assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades por meio de ações integradas dos poderes públicos das diferentes esferas federativas que conduzam a"
+   },
+   {
+    "text": "I. erradicação do analfabetismo;"
+   },
+   {
+    "text": "II. melhoria da qualidade do ensino;"
+   },
+   {
+    "text": "III. promoção humanística, científica e tecnológica do País;"
+   },
+   {
+    "text": "IV. estabelecimento de meta de aplicação de recursos públicos em educação como valor fixo e independente do produto interno bruto."
+   }
+  ],
+  "statement": "Estão corretos os itens",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-12",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996) vem sofrendo alterações desde então. No que se refere ao seu Art. 3º, que fixa os princípios que deverão servir de base para o ensino, analise os itens a seguir."
+   },
+   {
+    "text": "I. Considera a diversidade étnico-racial (incluído pela Lei nº 12.796/2013)."
+   },
+   {
+    "text": "II. Garante o direito à educação e à aprendizagem ao longo da vida (incluído pela Lei nº 13.632/2018)."
+   },
+   {
+    "text": "III. Respeita à diversidade humana, linguística, cultural e identitária das pessoas surdas, surdo-cegas e com deficiência auditiva (incluído pela Lei nº 14.191/2021)."
+   }
+  ],
+  "statement": "De acordo com a atual redação da Lei nº 9.394/1996, é correto afirmar que",
+  "options": [
+   "somente os princípios I e II foram incluídos.",
+   "somente os princípios I e III foram incluídos.",
+   "somente os princípios II e III foram incluídos.",
+   "nenhum desses princípios foi incluído.",
+   "esses princípios foram todos incluídos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-13",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "De acordo com o que dispõe a Lei de Diretrizes e Bases da Educação Nacional – Lei nº 9.394/96, acerca dos níveis e das modalidades de educação e ensino, assinale a afirmativa correta.",
+  "options": [
+   "A educação básica é composta por ensino fundamental e ensino médio.",
+   "A educação escolar compõe-se de: I - educação básica, formada pela educação infantil, ensino fundamental e ensino médio; e II - educação superior.",
+   "A educação básica poderá organizar-se em séries anuais, mas não em períodos semestrais ou ciclos.",
+   "A carga horária mínima anual será de mil e duzentas horas para o ensino fundamental e para o ensino médio.",
+   "O calendário escolar não deverá adequar-se às peculiaridades locais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-14",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "De acordo com o Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015), considera-se pessoa com deficiência aquela que tem impedimento",
+  "options": [
+   "de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+   "de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+   "de longo prazo de natureza apenas física, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+   "de curto, médio ou longo prazo de natureza física, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+   "de médio ou longo prazo de natureza física, mental, intelectual ou sensorial, o qual pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-15",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "O Art. 6º da Resolução CNE/CEB nº 5, de 17 de dezembro de 2009, que fixa as Diretrizes Curriculares Nacionais para Educação Infantil, apresenta três categorias de princípios que devem ser respeitados nas propostas pedagógicas de Educação Infantil."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta corretamente tais categorias.",
+  "options": [
+   "Éticas, Pedagógicas e Políticas.",
+   "Estéticas, Pedagógicas e Morais.",
+   "Morais, Éticas e Pedagógicas.",
+   "Estéticas, Éticas e Morais.",
+   "Éticas, Estéticas e Políticas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-18",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "A respeito do Art. 22 da Resolução nº 04/2010 CNE/CEB, que define Diretrizes Curriculares Nacionais Gerais para a Educação Básica, acerca da Educação Infantil, assinale a afirmativa incorreta.",
+  "options": [
+   "A Educação Infantil tem por objetivo o desenvolvimento integral da criança, em seus aspectos físico, afetivo, psicológico, intelectual, social, complementando a ação da família e da comunidade.",
+   "Os vínculos de família, dos laços de solidariedade humana e do respeito mútuo em que se assenta a vida social devem iniciar-se na Educação Infantil e sua intensificação deve ocorrer ao longo da Educação Básica.",
+   "Os sistemas educativos devem envidar esforços promovendo ações a partir das quais as unidades de Educação Infantil sejam dotadas de condições para acolher as crianças, em estreita relação com a família, com agentes sociais e com a sociedade, prevendo programas e projetos em parceria, formalmente estabelecidos.",
+   "A gestão da convivência e as situações em que se torna necessária a solução de problemas individuais e coletivos pelas crianças devem ser realizadas em razão da demanda da realidade, sob a coordenação de especialistas da equipe pedagógica.",
+   "As crianças provêm de diferentes e singulares contextos socioculturais, socioeconômicos e étnicos, por isso devem ter a oportunidade de ser acolhidas e respeitadas pela escola e pelos profissionais da educação, com base nos princípios da individualidade, igualdade, liberdade, diversidade e pluralidade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-26",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "O uso da Etnomatemática é uma tendência contemporânea para o ensino de Matemática."
+   },
+   {
+    "text": "Em relação ao tema, avalie as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) Enquanto perspectiva de ensino, a Etnomatemática não visa à valorização e ao aproveitamento da cultura do povo local, pois afirma que o aprendizado ocorre apenas no contexto de sala de aula, ou seja, ela só considera legítimo o saber que corresponde à Matemática escolar."
+   },
+   {
+    "text": "( ) A Etnomatemática propõe que o ensino de Matemática considere as experiências vividas pelos alunos fora dos muros da escola. Ressalta, ainda, que tais experiências podem ser ricas em conhecimentos matemáticos informais e que estes, por sua vez, servirão como ponto de partida para o processo de ensino-aprendizagem."
+   },
+   {
+    "text": "( ) Desvalorizar ou desqualificar a matemática acadêmica não faz parte dos objetivos da Etnomatemática. O que ela propõe é criar interlocução entre os diferentes saberes matemáticos, visando uma aprendizagem crítica e significativa."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "F – V – V.",
+   "V – F – V.",
+   "V – V – F.",
+   "F – V – F.",
+   "V – F – F."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-27",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "As aulas de Matemática podem ser enriquecidas com recursos didáticos que têm, entre seus objetivos, favorecer o direcionamento da atenção dos alunos, auxiliar na compreensão de determinados conceitos, possibilitar o estabelecimento de diferentes relações e dinamizar a aprendizagem. Ao longo da história, vários educadores se destacaram no processo de criação de materiais estruturados especificamente para este fim."
+   }
+  ],
+  "statement": "Assinale a opção que indica, respectivamente, o material didático criado por Maria Montessori e o material criado por Zoltán Dienes.",
+  "options": [
+   "Blocos Lógicos e Calculadora.",
+   "Réguas de Cuisenaire e Ábaco.",
+   "Blocos Lógicos e Material Dourado.",
+   "Material Dourado e Blocos Lógicos.",
+   "Material Dourado e Ábaco."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-28",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“A Base Nacional Comum Curricular (BNCC) é um documento de caráter normativo que define o conjunto orgânico e progressivo de aprendizagens essenciais que todos os alunos devem desenvolver ao longo das etapas e modalidades da Educação Básica, de modo a que tenham assegurados seus direitos de aprendizagem e desenvolvimento, em conformidade com o que preceitua o Plano Nacional de Educação – PNE”."
+   },
+   {
+    "text": "(BNCC, 2017)"
+   }
+  ],
+  "statement": "Assinale a opção que indica as cinco unidades temáticas propostas pela BNCC para a área de Matemática nos Anos Iniciais do Ensino Fundamental.",
+  "options": [
+   "Números; Geometria; Espaço e Tempo; Álgebra; Tratamento da Informação.",
+   "Operações; Geometria; Grandezas e Medidas; Espaço e Tempo; Tratamento da Informação.",
+   "Números; Álgebra; Geometria; Grandezas e Medidas; Probabilidade e Estatística.",
+   "Números; Espaço e Forma; Grandezas e Medidas; Álgebra; Probabilidade e Estatística.",
+   "Operações; Espaço e Tempo; Grandezas e Medidas; Tratamento da Informação; Probabilidade e Estatística."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-29",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“Os processos matemáticos de resolução de problemas, de investigação, de desenvolvimento de projetos e da modelagem podem ser citados como formas privilegiadas da atividade matemática, motivo pelo qual são, ao mesmo tempo, objeto e estratégia para a aprendizagem ao longo de todo o Ensino Fundamental.”"
+   },
+   {
+    "text": "(BNCC, 2017, p.268)"
+   },
+   {
+    "text": "Visando ao trabalho com a resolução de problemas, em consonância com a BNCC, George Polya (1995) propõe um método composto por diferentes fases."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta, na sequência correta, as etapas propostas pelo autor para a resolução de problemas.",
+  "options": [
+   "Compreensão da situação-problema; elaboração de um plano para resolução; execução do plano elaborado; retrospecto ou verificação do resultado encontrado.",
+   "Execução de um plano para a resolução do problema, destacando pontos importantes; retrospecto ou verificação do resultado encontrado; estabelecimento de nova estratégia, se necessário.",
+   "Compreensão da situação-problema; elaboração de um plano para resolução; realização de cálculos com aplicação de fórmulas e de métodos previamente estabelecidos.",
+   "Elaboração de um plano para resolução do problema; execução do plano elaborado, identificando números e palavras-chave; realização de cálculos com aplicação de fórmulas, se necessário.",
+   "Compreensão da situação-problema; execução de procedimentos para a resolução, identificando números e palavras-chave; análise do que deve ser descoberto."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-30",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "statement": "A Educação Matemática Crítica deve se basear em diálogos e discussões, de modo que a aprendizagem seja conduzida pelo interesse dos alunos. Além desse princípio, a preocupação com os papéis sociais da matemática de acordo com o contexto cultural, a noção de matemática em ação e o conceito de cenários de investigação fazem parte das ideias voltadas para a Educação Matemática Crítica apresentadas pelo seguinte professor e pesquisador:",
+  "options": [
+   "Jean Piaget.",
+   "Gerard Vergnaud.",
+   "Ubiratan D’Ambrosio.",
+   "Guy Brousseau.",
+   "Ole Skovsmose."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-31",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "A transdisciplinaridade surge para encarar um desafio da contemporaneidade, quando, por um lado, há cada vez mais especialização dos conhecimentos e, por outro, os problemas da humanidade exigem um olhar global."
+   }
+  ],
+  "statement": "Quando falamos em abordagem transdisciplinar, tratamos",
+  "options": [
+   "da redução das disciplinas a um mesmo nível regido por uma lógica única.",
+   "do estudo de um mesmo objeto do ponto de vista de múltiplas disciplinas.",
+   "da unificação das disciplinas do campo das ciências humanas e das artes.",
+   "do estudo de fenômenos que se situam fora das fronteiras disciplinares.",
+   "da abertura para a transferência de metodologias entre as diversas disciplinas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-32",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“A concepção dialógica de educação não começa quando o educador-educando se encontra com os educando-educadores em uma situação pedagógica, mas antes, quando aquele se pergunta em torno do que vai dialogar com estes. Esta inquietação em torno do conteúdo do diálogo é a inquietação em torno do conteúdo programático da educação.”"
+   }
+  ],
+  "statement": "Adaptado de FREIRE, Paulo. Pedagogia do oprimido. Rio de Janeiro: Paz e Terra, 2013. Segundo esta concepção, o conteúdo programático deve ser",
+  "options": [
+   "destinado a que o professor transmita aos alunos uma mensagem de liberdade.",
+   "voltado para a construção de um modelo ideal de homem a despeito das condições particulares.",
+   "definido pelo professor em relação aos conteúdos sobre os quais dissertará para os alunos.",
+   "direcionado a adaptar os alunos às condições objetivas de realidade na qual se encontram.",
+   "dirigido a organizar e devolver aos alunos os conhecimentos desestruturados que oferecem."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-33",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Segundo Antoni Zabala, a Avaliação Formativa é uma abordagem que leva em conta a diversidade dos processos de aprendizagem. Ela contrapõe-se, assim, ao modelo avaliativo que está a serviço da uniformização dos alunos."
+   }
+  ],
+  "statement": "Assinale a opção que descreve corretamente uma das etapas constituintes da Avaliação Formativa.",
+  "options": [
+   "Na avaliação integradora, tem-se um prognóstico para ações educativas futuras com aquele aluno.",
+   "Na avaliação inicial, busca-se saber o grau de domínio dos alunos sobre os conhecimentos para classificá-los.",
+   "Na avaliação final, são observados os resultados decisivos sobre o fracasso ou sucesso do processo de aprendizagem.",
+   "Na avaliação somativa, computa-se o quantitativo dos resultados obtidos pelo aluno ao longo do percurso.",
+   "Na avaliação reguladora, trata-se de verificar os aspectos comportamentais do aluno para corrigi-los."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-34",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "psicologia-educacao"
+  ],
+  "support": [
+   {
+    "text": "“A experiência pedagógica nos ensina que o ensino direto de conceitos é impossível e, na verdade pedagogicamente infrutífero. O professor que tenta seguir esse caminho geralmente não conseguirá mais que uma assimilação irrefletida de palavras, um simples verbalismo que substitui o domínio dos conhecimentos vivos. Em essência, este procedimento de ensino dos conceitos é o defeito fundamental do método puramente verbal de ensino.” Adaptado de VYGOTSKY, L. Obras Escogidas: tomo II. Madri: Visor, 1993."
+   }
+  ],
+  "statement": "Considerando o que se afirma no trecho acima, pode-se afirmar que os professores devem",
+  "options": [
+   "adaptar seu vocabulário ao tipo de linguagem que o aluno seja capaz de entender.",
+   "evitar o pensamento conceitual devido à complexidade que representa transmiti-lo corretamente.",
+   "desenvolver atividades nas quais os alunos aprendam na prática o uso dos conceitos.",
+   "aprofundar o conhecimento a respeito dos conceitos de modo a serem capazes de melhor defini-los.",
+   "reconhecer a necessidade de enriquecer o método expositivo com recursos visuais."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-35",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“No correr dos últimos trinta anos, os que atuam na área da educação ambiental deram-se conta de que o meio ambiente não é simplesmente um objeto de estudo ou algo a ser gerido. O meio ambiente é o cadinho em que se forjam nossa identidade, nossas relações com os outros, nosso ‘ser-no-mundo’.”"
+   }
+  ],
+  "statement": "Adaptado de SAUVÉ, L. “Educação ambiental: possibilidades e limitações”. Educação e Pesquisa, São Paulo, v. 31, n. 2, p. 317-322, maio/ago. 2005. A ação adequada à concepção de Educação Ambiental explicitada no trecho acima é a",
+  "options": [
+   "transmissão da ideia de preservação ambiental como manutenção de recursos úteis para a vida humana.",
+   "consideração rigorosa dos problemas ambientais de modo a não os misturar com as questões de cunho social.",
+   "promoção da consciência a respeito das vantagens competitivas da preservação ambiental para a economia.",
+   "otimização das formas de convivência das pessoas entre si e delas em relação ao meio ambiente.",
+   "introdução de conteúdos relativos ao meio ambiente nos currículos formais, sobretudo nas aulas de biologia."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-36",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "O Art. XXII da Declaração dos Direitos do Homem de 1793 afirma que:"
+   },
+   {
+    "text": "“A instrução é a necessidade de todos. A sociedade deve favorecer com todo o seu poder o progresso da inteligência pública e colocar a instrução ao alcance de todos os cidadãos.”"
+   },
+   {
+    "text": "Com o amadurecimento da ideia da educação como direito humano universal, muitos avanços foram feitos no sentido de aprofundar o que declara o artigo acima."
+   },
+   {
+    "text": "As opções abaixo listam alguns desses avanços, à exceção de uma."
+   }
+  ],
+  "statement": "Assinale-a.",
+  "options": [
+   "Inclusão de uma educação em direitos humanos nos sistemas nacionais de ensino.",
+   "Determinação de um nível elementar obrigatório de educação para todas as crianças.",
+   "Proclamação do direito à educação nas constituições nacionais de países democráticos.",
+   "Responsabilização do Estado e da família na promoção e incentivo à educação.",
+   "Definição de que o Estado abdicará da transmissão de valores éticos específicos na educação."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-37",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Uma professora de biologia deseja engajar ativamente seus alunos ao abordar o ciclo do mosquito Aedes aegypti. Para isso, ela propõe uma abordagem que integra o tema à realidade local, já que o município apresenta um alto índice de doenças transmitidas por esse inseto. Os alunos serão incentivados a pesquisar sobre a biologia do mosquito, seus hábitos reprodutivos e, por fim, a propor ações para contribuir na prevenção da proliferação da espécie no bairro da escola."
+   }
+  ],
+  "statement": "Na situação acima, a professora faz uso de um recurso das metodologias ativas conhecido como",
+  "options": [
+   "situação-problema.",
+   "instrução entre pares.",
+   "simulação.",
+   "aula invertida.",
+   "mapa conceitual."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-38",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Segundo J. Sacristán, há uma etapa do processo educacional na qual o currículo adquire definitivamente sua significação e seu valor."
+   }
+  ],
+  "statement": "O autor se refere à",
+  "options": [
+   "participação democrática na unidade escolar, em que a comunidade pode colaborar com o projeto pedagógico.",
+   "definição das políticas educacionais em âmbito nacional, momento em que se definem os objetivos e as intenções gerais.",
+   "seleção de conteúdos, quando se determina a quais conhecimentos terão ou não acesso os alunos.",
+   "implementação, quando todas as ideias ganham concretude e podem ser avaliadas pelos seus efeitos.",
+   "organização da estrutura, em que é definida a lógica da progressão dos alunos nos níveis e seus conteúdos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-40",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "support": [
+   {
+    "text": "Na construção de um Projeto Político-Pedagógico, a instituição marca sua posição e expressa a sua identidade ao definir o seu Marco Referencial. Tal marco tem, por sua vez, três componentes em sua constituição. Sobre eles, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. O Marco Operativo confunde-se com a Programação ao definir um conjunto de ações concretas a serem realizadas."
+   },
+   {
+    "text": "II. O Marco Situacional consiste numa análise interna do funcionamento da instituição a ser atualizada periodicamente."
+   },
+   {
+    "text": "III. O Marco Filosófico define os ideais da instituição relativamente ao homem, à sociedade e à educação."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-41",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“A internet é como uma grande vitrine de informações, mas não de conhecimento. Nela se tem contato com uma imensidão de elementos informativos, de tal forma que mal se assimila um conteúdo já se passa para outro.”"
+   },
+   {
+    "text": "Adaptado de CRUZ, J. M. O. “Processo de ensino-aprendizagem na Sociedade da Informação”. Educ. Soc., Campinas, vol. 29, n. 105, p. 1023-1042, set/dez 2008."
+   }
+  ],
+  "statement": "O trecho descreve um fato que exige a remodelação de todos os aspectos dos processos educativos na contemporaneidade. Em relação a essas exigências, é correto dizer que",
+  "options": [
+   "o ensino deve ganhar mais importância que a aprendizagem na sociedade do conhecimento.",
+   "o currículo deve se adaptar à era da internet e tornar-se vitrine de informações disponíveis.",
+   "o papel do professor deve ser o de orientar os alunos para a navegação autônoma e significativa.",
+   "o aluno deve desenvolver uma postura mais passiva e compatível com a função de leitor-navegador.",
+   "o ambiente escolar deve se apartar do mundo virtual para resguardar os valores humanísticos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-42",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“Assim, para o professor empenhado em promover a aprendizagem de seu aluno, há o imperativo de penetrar e interferir em seu pensamento. Essa necessidade antecede a tudo e, por isso mesmo, dirige a escolha dos modos de ensinar, pois sabe o professor que os métodos são eficazes somente quando estão, de alguma forma, coordenados com os modos de pensar do aluno. É nesse sentido, portanto, que podemos afirmar que o aluno dirige o seu próprio processo de aprender.”"
+   },
+   {
+    "text": "Adaptado de TUNES, Elizabeth; TACCA, Maria C. V. R.; JUNIOR, Roberto dos Santos B. “O professor e o ato de ensinar”. Cadernos de pesquisa, v. 35, n. 126, p. 689-698, set./dez. 2005."
+   }
+  ],
+  "statement": "Segundo a concepção da relação professor-aluno explicitada acima, é correto afirmar que",
+  "options": [
+   "o professor é o fator determinante no processo de ensino-aprendizagem na medida em que o planeja.",
+   "o aluno tem um pensamento maleável capaz de se adaptar aos diversos métodos utilizados pelo professor.",
+   "o professor ideal se empenha em não interferir no desenvolvimento espontâneo do aluno.",
+   "o aluno tem a prerrogativa de escolher quais serão os conteúdos e métodos empregados pelo professor.",
+   "o professor tem seu planejamento limitado pelo ritmo e pelas características cognitivas dos alunos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-43",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Analise as afirmativas a seguir à luz da Política Nacional de Educação Especial."
+   },
+   {
+    "text": "I. Garantir acesso à educação para todos, com diferenciação curricular para pessoas com deficiência."
+   },
+   {
+    "text": "II. Promover a qualificação específica para professores e demais profissionais da educação."
+   },
+   {
+    "text": "III. Assegurar tempos e espaços reservados para atividade complementar e suplementar."
+   }
+  ],
+  "statement": "Está de acordo com aquela política o que se afirma em",
+  "options": [
+   "II, apenas.",
+   "III, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-44",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei nº 11.645/2008 torna obrigatório o estudo da história e cultura afro-brasileira e indígena ao longo de toda a Educação Básica."
+   }
+  ],
+  "statement": "Assinale a opção que indica uma medida inadequada ao que determina esta lei.",
+  "options": [
+   "Abordar a história do continente africano e de seus distintos grupos étnicos em aula.",
+   "Realizar uma festa temática em que os alunos se caracterizem como integrantes de grupos indígenas.",
+   "Instituir um clube de leitura dedicado a autores negros e indígenas brasileiros.",
+   "Pesquisar as contribuições das culturas indígenas nos padrões alimentares dos brasileiros em geral.",
+   "Criar uma linha do tempo das revoltas dos negros escravizados ao longo da história do Brasil."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "jaboataoprofessori-2023-45",
+  "exam": "jaboataoprofessori",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "statement": "Segundo Danilo Gandin, o Planejamento Participativo é uma modalidade no campo das ferramentas para a intervenção racional e organizada na realidade por parte de organizações. O traço distintivo dessa abordagem é",
+  "options": [
+   "contribuir para a transformação das estruturas sociais.",
+   "incluir uma missão entre as suas diretrizes.",
+   "acolher as sugestões dos participantes nas decisões.",
+   "conciliar estratégia de mercado e gestão democrática.",
+   "prezar pela neutralidade ideológica em seus processos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf"
+ },
+ {
   "id": "jaboataoprofessori-2023-62",
   "exam": "jaboataoprofessori",
   "year": 2023,

@@ -550,5 +550,303 @@
   "answer": "A",
   "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
   "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-31",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Leia o trecho a seguir."
+   },
+   {
+    "text": "Para construir uma escola de todos e para todos é preciso ajudar na inclusão educativa e social dos alunos que têm particularidades e modos de aprendizagem diferentes das do modelo padrão esperado pela escola. Para isso, ela precisa rever seus objetivos e vencer a distância entre a teoria e a prática escolar."
+   }
+  ],
+  "statement": "Segundo o texto, uma escola de todos e para todos deve",
+  "options": [
+   "adotar modelos de ensino uniformes.",
+   "adequar os alunos diferentes ao modelo padrão.",
+   "combinar as antigas teorias pedagógicas com as novas.",
+   "promover uma educação de qualidade para todos.",
+   "dispensar a teoria sobre educação."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-33",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Em todo o Brasil, a mão de obra de crianças e adolescentes ainda é explorada de forma indiscriminada. Seja nos semáforos, nos lixões, em feiras, ou dentro de casa, os direitos à infância e à educação são negados para quase três milhões de crianças e adolescentes no país, de acordo com pesquisa do Instituto Brasileiro de Geografia e Estatística (IBGE)."
+   }
+  ],
+  "statement": "https://www.cartacapital.com.br/sociedade/o-triste-aumento-dotrabalho-infantil-no-brasil/ O texto denuncia a exploração indiscriminada da mão de obra infantil e adolescente. Segundo o Estatuto da Criança e do Adolescente, o trabalho de menor de 14 anos",
+  "options": [
+   "é proibido, salvo na condição de aprendiz com garantia de frequência na escola.",
+   "é facultado, desde que na área rural.",
+   "é permitido, desde que os pais ou responsáveis notifiquem a escola.",
+   "é proibido, à exceção de atividade com direitos trabalhistas, fora do horário da escola.",
+   "é autorizado, salvo na condição de filho único e com acesso à escola."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-34",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Segundo o Estatuto da Criança e do Adolescente, o Conselho Tutelar é um órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente."
+   }
+  ],
+  "statement": "Nesse sentido, assinale a opção que apresenta uma atribuição do Conselho.",
+  "options": [
+   "Determinar atividades de prestação de serviços para reintegrar os adolescentes infratores à escola.",
+   "Internar o adolescente em estabelecimento educacional para assisti-lo, quando a família não demonstrar condições de fazê-lo.",
+   "Promover ações para reconhecimento de sinais de maus-tratos em crianças e adolescentes na escola.",
+   "Autorizar a crianças ou o adolescente a participar dos passeios da escola na ausência dos responsáveis, designando um acompanhante.",
+   "Afastar a criança ou o adolescente do convívio familiar quando a escola solicitar, no sentido de zelar pelas condições adequadas de ensino e aprendizagem."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-36",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir."
+   },
+   {
+    "text": "Por muito tempo, houve um consenso de que a educação voltada para pessoas com algum tipo de deficiência, também conhecida como educação _______, deveria ser organizada de forma paralela à educação _______."
+   },
+   {
+    "text": "Entretanto, com o desenvolvimento de estudos no campo do ensino e dos direitos humanos, a educação _______ aposta na diversidade como valor positivo para todos, indicando a necessidade de se promover uma reestruturação das escolas."
+   }
+  ],
+  "statement": "Assinale a opção cujos itens completam corretamente as lacunas do texto acima.",
+  "options": [
+   "especial – inclusiva – comum.",
+   "comum – especial – inclusiva.",
+   "regular - inclusiva – especial.",
+   "especial – comum – inclusiva.",
+   "inclusiva – especial – regular."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-37",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "Os monitores de educação especial para os anos iniciais do Ensino Fundamental, devem auxiliar o aluno com necessidades especiais",
+  "options": [
+   "no uso do sanitário, respeitando os horários fixos de ida ao banheiro estabelecidos pela escola.",
+   "na alimentação, orientando os que têm dificuldade na mastigação e na deglutição.",
+   "na locomoção, delimitando os espaços de uso exclusivo das crianças com necessidades especiais.",
+   "na troca de fraldas, realizando os procedimentos adequados na sala de recursos multifuncionais.",
+   "no banho, auxiliando indiretamente o familiar responsável pela tarefa, para não constranger o aluno."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-38",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos processos de ensino e aprendizagem, assinale (V) para a afirmativa verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) O professor deve educar com base nos aspectos intelectuais, morais e afetivos dos alunos."
+   },
+   {
+    "text": "( ) O professor deve oferecer meios para que os alunos desenvolvam suas habilidades com autonomia."
+   },
+   {
+    "text": "( ) O professor deve priorizar a transmissão dos conteúdos, sem considerar a individualidade dos alunos."
+   }
+  ],
+  "statement": "As afirmativas são, na ordem sugerida, respectivamente,",
+  "options": [
+   "F – V – F.",
+   "F – V – V.",
+   "V – F – F.",
+   "V – V – V.",
+   "V – V – F."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-39",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Sobre o currículo da Educação Básica, de acordo com a Lei de Diretrizes e Bases vigente, assinale a afirmativa correta.",
+  "options": [
+   "É orientado por uma base nacional comum, sendo complementado por uma parte diversificada, de competência da escola.",
+   "Compreende, obrigatoriamente, o estudo de Língua Portuguesa e de Matemática, sendo optativos os conhecimentos de Geografia e História.",
+   "Abrange o ensino das Artes Plásticas, bem como as expressões regionais, a partir do Ensino Médio.",
+   "Obriga, no Ensino Médio, a prática de Educação Física, integrando-a à proposta pedagógica da escola, isentando apenas os portadores de doenças incapacitantes.",
+   "Limita o ensino da História do Brasil ao estudo das culturas formadoras da identidade brasileira, ou seja, as etnias indígena e africana."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-40",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "A respeito dos níveis e modalidades da educação no Brasil, segundo a Lei de Diretrizes e Bases, as afirmativas a seguir estão corretas, à exceção de uma. Assinale-a.",
+  "options": [
+   "A Educação Básica é formada pela Educação Infantil, Ensino Fundamental e Ensino Médio.",
+   "O estudo da Língua Brasileira de Sinais (LIBRAS) deve ser incluído na grade curricular de todos os alunos do Ensino Fundamental.",
+   "O Ensino Religioso é facultativo e constitui disciplina dos horários normais das escolas públicas de Ensino Fundamental.",
+   "A Educação de Jovens e Adultos é destinada aos que não tiveram acesso aos ensinos fundamental e médio, na idade apropriada.",
+   "O Ensino Médio pode ser articulado ao Ensino Profissional Técnico, respeitado o projeto pedagógico da escola."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-41",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Relacione as leis e as políticas públicas apresentadas a seguir, às suas respectivas definições."
+   },
+   {
+    "text": "1. Estatuto da Pessoa com Deficiência 2. Estatuto da Criança e do Adolescente 3. Plano Nacional de Educação em Direitos Humanos"
+   },
+   {
+    "text": "( ) regula os direitos de crianças e adolescentes, com vistas à sua proteção integral."
+   },
+   {
+    "text": "( ) é uma política pública baseada nos princípios da democracia e da justiça social."
+   },
+   {
+    "text": "( ) assegura o exercício dos direitos e das liberdades fundamentais da pessoa com deficiência."
+   }
+  ],
+  "statement": "Assinale a opção que mostra a relação correta, na ordem apresentada.",
+  "options": [
+   "1, 3 e 2.",
+   "2, 3 e 1.",
+   "1, 2 e 3.",
+   "3, 1 e 2.",
+   "3, 2 e 1."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angramonitor-2019-44",
+  "exam": "angramonitor",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Monitor de Educação Especial",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Leia o fragmento a seguir:"
+   },
+   {
+    "text": "Entre os componentes do processo de ensino-aprendizagem, envolvendo docente e aluno, temos: o ___________, que deve responder a pergunta: \"Para que ensinar?; o ___________, que deve responder a pergunta: \"O que aprender?\"; e o _________, que deve responder a pergunta: \"Com o quê?\"."
+   }
+  ],
+  "statement": "Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima.",
+  "options": [
+   "recurso – conteúdo – objetivo.",
+   "objetivo – conteúdo – recurso.",
+   "conteúdo – recurso – objetivo.",
+   "recurso – conteúdo – método.",
+   "objetivo – método – conteúdo."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NF01_Monitor_de_Educacao_Especial_(Continente)_(NF01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
  }
 ]

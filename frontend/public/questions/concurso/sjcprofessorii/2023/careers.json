@@ -274,5 +274,672 @@
   "answer": "B",
   "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-16",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Avalie, com base no Art. 206 da Constituição Federal de 1988, se o ensino será ministrado, entre outros, com base nos seguintes princípios:"
+   },
+   {
+    "text": "I. igualdade de condições para o acesso e permanência na escola;"
+   },
+   {
+    "text": "II. liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e o saber;"
+   },
+   {
+    "text": "III. pluralismo de ideias e de concepções pedagógicas, e coexistência de instituições públicas e privadas de ensino;"
+   },
+   {
+    "text": "IV. gratuidade do ensino público em estabelecimentos oficiais."
+   }
+  ],
+  "statement": "Estão corretos:",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-17",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "De acordo com o Art. 5º da Lei nº 9.394 (LDB), de 1996, o acesso à educação básica obrigatória é",
+  "options": [
+   "direito público objetivo.",
+   "direito público subjetivo.",
+   "direito universal pleno.",
+   "direito privado subjacente.",
+   "direito público restrito."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-18",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Avalie, com base no Art. 22 da Lei nº 9.394 (LDB), de 1996, se a educação básica tem por finalidades:"
+   },
+   {
+    "text": "I. Desenvolver o educando."
+   },
+   {
+    "text": "II. Assegurar-lhe a formação comum indispensável para o exercício da cidadania."
+   },
+   {
+    "text": "III. Fornecer-lhe meios para progredir no trabalho e em estudos posteriores."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, apenas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-20",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "statement": "Na BNCC, a “mobilização de conhecimentos (conceitos e procedimentos), habilidades (práticas, cognitivas e socioemocionais), atitudes e valores para resolver demandas complexas da vida cotidiana, do pleno exercício da cidadania e do mundo do trabalho” define",
+  "options": [
+   "Atribuição.",
+   "Diretriz.",
+   "Competência.",
+   "Interdisciplinaridade.",
+   "Contextualização."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-21",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as seguintes afirmativas acerca da BNCC são falsas (F) ou verdadeiras (V)."
+   },
+   {
+    "text": "( ) A BNCC é referência nacional para os sistemas de ensino e para as instituições ou redes escolares públicas e privadas da Educação Básica, dos sistemas federal, estaduais, distrital e municipais, para construírem ou revisarem os seus currículos."
+   },
+   {
+    "text": "( ) A BNCC deve fundamentar a concepção, formulação, implementação, avaliação e revisão dos currículos, e consequentemente das propostas pedagógicas das instituições escolares, contribuindo, desse modo, para a articulação e coordenação de políticas e ações educacionais desenvolvidas em âmbito federal, estadual, distrital e municipal, especialmente em relação à formação de professores, à avaliação da aprendizagem, à definição de recursos didáticos e aos critérios definidores de infraestrutura adequada para o pleno desenvolvimento da oferta de educação de qualidade."
+   },
+   {
+    "text": "( ) A implementação da BNCC deve superar a fragmentação das políticas educacionais, ensejando o fortalecimento do regime de colaboração entre as três esferas de governo e balizando a qualidade da educação ofertada."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "F – V – F.",
+   "V – F – V.",
+   "V – V – V.",
+   "V – V – F.",
+   "F – V – V."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-22",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O Art. 14 da Resolução CNE-CP nº 2, de 2017, que institui a BNCC, estabelece que, no ensino fundamental, a área de Conhecimento de Matemática deve “reconhecer que a Matemática é uma ciência _____, fruto das necessidades e preocupações de diferentes culturas, em diferentes momentos históricos, bem como uma ciência viva, que contribui para solucionar problemas científicos e tecnológicos e para alicerçar descobertas e construções, inclusive com impactos no mundo do trabalho.”"
+   }
+  ],
+  "statement": "A lacuna fica corretamente preenchida por",
+  "options": [
+   "técnica.",
+   "humana.",
+   "artística.",
+   "natural.",
+   "tecnológica."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-23",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O componente Língua Portuguesa da Educação Básica dialoga com documentos e orientações curriculares produzidos nas últimas décadas, buscando atualizá-los em relação às pesquisas recentes da área e às transformações das práticas de linguagem ocorridas neste século, devidas em grande parte ao desenvolvimento das tecnologias digitais da informação e comunicação (TDIC). Assume-se aqui a perspectiva enunciativo-discursiva de linguagem, já assumida em outros documentos, como os Parâmetros Curriculares Nacionais (PCN), para os quais a linguagem é “uma forma de ação interindividual orientada para uma finalidade específica; um processo de interlocução que se realiza nas práticas sociais existentes numa sociedade, nos distintos momentos de sua história”. (BRASIL, 1998, p. 20)."
+   }
+  ],
+  "statement": "Em relação a essa proposta, as seguintes afirmativas estão corretas, à exceção de uma. Assinale-a.",
+  "options": [
+   "Essa proposta assume a centralidade do texto como unidade de trabalho.",
+   "Ao mesmo tempo que se fundamenta em concepções e conceitos já disseminados em outros documentos e orientações curriculares e em contextos variados de formação de professores, considera as práticas contemporâneas de linguagem.",
+   "Os conhecimentos sobre os gêneros, sobre os textos, sobre a língua, sobre a norma-padrão, sobre as diferentes linguagens (semioses) devem ser mobilizados em favor do desenvolvimento das capacidades de leitura, produção e tratamento das linguagens.",
+   "Ao componente Língua Portuguesa não cabe proporcionar aos estudantes experiências que contribuam para a ampliação dos letramentos.",
+   "As capacidades de leitura, produção e tratamento das linguagens devem estar a serviço da ampliação das possibilidades de participação em práticas de diferentes esferas/campos de atividades humanas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-24",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“O Eixo Leitura compreende as práticas de linguagem que decorrem da interação ativa do leitor/ouvinte/espectador com os textos escritos, orais e multissemióticos e de sua interpretação.”"
+   },
+   {
+    "text": "(http://basenacionalcomum.mec.gov.br/abase/#fundamental/lingua-portuguesa) Nesse sentido, avalie se são exemplos as leituras para"
+   },
+   {
+    "text": "I. fruição estética de textos e obras literárias;"
+   },
+   {
+    "text": "II. pesquisa e embasamento de trabalhos escolares e acadêmicos;"
+   },
+   {
+    "text": "III. conhecimento, discussão e debate sobre temas sociais relevantes;"
+   },
+   {
+    "text": "IV. sustentar a reivindicação de algo no contexto de atuação da vida pública."
+   }
+  ],
+  "statement": "Estão corretos os itens:",
+  "options": [
+   "I, II, III e IV.",
+   "I, II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I e III, apenas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-25",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "O Art. 53 do Estatuto da Criança e do Adolescente estabelece que a criança e o adolescente têm direito à educação, visando ao pleno desenvolvimento de sua pessoa, preparo para o exercício da cidadania e qualificação para o trabalho."
+   },
+   {
+    "text": "Avalie se, para alcançar esse objetivo devem ser a eles assegurados os seguintes itens:"
+   },
+   {
+    "text": "I. Igualdade de condições para o acesso e permanência na escola."
+   },
+   {
+    "text": "II. Direito de ser respeitado por seus educadores."
+   },
+   {
+    "text": "III. Impedimento de contestar critérios avaliativos em instâncias escolares superiores."
+   },
+   {
+    "text": "IV. Direito de organização e participação em entidades estudantis."
+   }
+  ],
+  "statement": "Estão corretos:",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-26",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Avalie, com base no Estatuto da Criança e do Adolescente, se as afirmativas a seguir são falsas (F) ou verdadeiras (V)"
+   },
+   {
+    "text": "( ) O não oferecimento do ensino obrigatório pelo poder público ou sua oferta irregular importa responsabilidade da autoridade competente."
+   },
+   {
+    "text": "( ) Compete ao poder público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsável, pela frequência à escola."
+   },
+   {
+    "text": "( ) Os pais ou responsável têm a obrigação de matricular seus filhos ou pupilos na rede regular de ensino."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – F – F.",
+   "F – V – V.",
+   "V – F – V.",
+   "V – V – V.",
+   "F – V – F."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-27",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "De acordo com a Lei nº 13.146/2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), as seguintes afirmativas estão corretas, à exceção de uma. Assinale-a.",
+  "options": [
+   "Toda pessoa com deficiência tem direito à igualdade de oportunidades com as demais pessoas e não sofrerá nenhuma espécie de discriminação.",
+   "A pessoa com deficiência está obrigada à fruição de benefícios decorrentes de ação afirmativa.",
+   "A deficiência não afeta a plena capacidade civil da pessoa para casar-se e constituir união estável.",
+   "A deficiência não afeta a plena capacidade civil da pessoa exercer o direito à família e à convivência familiar e comunitária.",
+   "É dever de todos comunicar à autoridade competente qualquer forma de ameaça ou de violação aos direitos da pessoa com deficiência."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-28",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Em artigo no qual analisa as principais tendências pedagógicas na prática escolar brasileira e seus pressupostos de aprendizagem, Silva (2018) afirma que “Embora se reconheçam as dificuldades do estabelecimento de uma síntese dessas diferentes tendências pedagógicas, cujas influências se refletem no ecletismo do ensino atual, emprega-se, neste estudo, a teoria de José Carlos Libâneo, que as classifica em dois grupos”."
+   }
+  ],
+  "statement": "Assinale a alternativa que nomeia corretamente os dois grupos aos quais Silva se refere.",
+  "options": [
+   "Tradicionais e Transformadoras.",
+   "Conservadoras e Revolucionárias.",
+   "Liberais e Progressistas.",
+   "Ortodoxas e Heterodoxas.",
+   "Controladoras e Libertadoras."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-30",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Zluhan e Raitz (2014, p.32) defendem que para “garantir a igualdade e a equidade entre os indivíduos, o Estado estabeleceu, ao longo da história, várias políticas sociais de proteção a crianças e adolescentes. Faz-se necessário buscar propostas e encaminhamentos que sustentem um fazer pedagógico que contribua para a construção de um presente mais solidário e de um futuro investido de valores de uma sociedade efetivamente mais justa e igualitária, numa ação conjunta de todos os órgãos sociais”. As autoras destacam os ordenamentos legais que constituem as políticas de educação, prevenção, atenção e atendimento em relação às violências, entre os quais está incluído o Plano Nacional de Educação em Direitos Humanos – PNEDH."
+   }
+  ],
+  "statement": "As opções a seguir contêm princípios norteadores do PNEDH para a educação em direitos humanos na Educação Básica, à exceção de uma. Assinale-a.",
+  "options": [
+   "A educação em direitos humanos deve ser promovida em uma dimensão: a de desenvolver valores e fortalecer atitudes e comportamentos que respeitem os direitos humanos.",
+   "A educação deve ter a função de desenvolver uma cultura de direitos humanos em todos os espaços sociais.",
+   "A educação em direitos humanos, por seu caráter coletivo, democrático e participativo, deve ocorrer em espaços marcados pelo entendimento mútuo, respeito e responsabilidade.",
+   "A prática escolar deve ser orientada para a educação em direitos humanos, assegurando o seu caráter transversal e a relação dialógica entre os diversos atores sociais.",
+   "A educação em direitos humanos deve ser um dos eixos fundamentais da educação básica e permear o currículo, a formação inicial e continuada dos profissionais da educação, o projeto político-pedagógico da escola, os materiais didático-pedagógicos, o modelo de gestão e a avaliação."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-31",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "statement": "Com relação à função social da escola em uma perspectiva de educação inclusiva, é incorreto afirmar que",
+  "options": [
+   "a função social da escola não se resume à socialização/convivência.",
+   "a função social da escola se relaciona ao trabalho de ensino.",
+   "a função social da escola se relaciona à apropriação do conhecimento valorizado, condição de desenvolvimento cultural orientador da personalidade.",
+   "em nome de uma educação inclusiva, que visa ao atendimento às diferenças individuais, a escola passa a cumprir função assistencial de convivência entre diferentes.",
+   "seja diante da função socializadora da escola inclusiva, seja diante do ensino homogêneo de conteúdos circunscritos em disciplinas, o aluno com deficiência não depende mais da intervenção de instituições especializadas filantrópicas e assistencialistas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-32",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "O Art. 21 da Resolução CNE nº 4, de 13 de julho de 2013, trata das etapas da Educação Básica. Em seu parágrafo único, a resolução dispõe que “Essas etapas e fases têm previsão de idades próprias, as quais, no entanto, são diversas quando se atenta para sujeitos com características que fogem à norma”."
+   }
+  ],
+  "statement": "Assinale a alternativa que indica um caso que não está elencado no referido parágrafo.",
+  "options": [
+   "Pessoas com atraso na matrícula e/ou no percurso escolar.",
+   "Portadores de deficiência limitadora.",
+   "Habitantes de zonas rurais.",
+   "Imigrantes transferidos de outros países.",
+   "Indígenas e quilombolas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-34",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Libâneo (2017) afirma que “a aula é a forma predominante de organização do processo de ensino”. Segundo o autor, a aula se estrutura por meio de “passos didáticos”."
+   }
+  ],
+  "statement": "Assinale a opção que contém a relação correta dos passos descritos pelo autor em seus estudos.",
+  "options": [
+   "Preparação da matéria; Tratamento didático da matéria nova; Consolidação e aprimoramento dos conhecimentos e habilidades; Aplicação; Controle e avaliação.",
+   "Introdução da matéria nova; Consolidação e aprimoramento dos conhecimentos e habilidades; Aplicação; Controle e avaliação.",
+   "Introdução da matéria; Tratamento didático da matéria nova; Consolidação dos conhecimentos e habilidades; Aplicação; Controle e avaliação.",
+   "Preparação e introdução da matéria; Tratamento pedagógico da matéria nova; aprimoramento dos Conhecimentos e competências; Aplicação; Controle e avaliação.",
+   "Preparação e introdução da matéria; Tratamento didático da matéria nova; Consolidação e aprimoramento dos conhecimentos e habilidades; Aplicação; Controle e avaliação."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-35",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Considere as afirmativas a seguir, relativas à organização do ensino, segundo Libâneo (2017)."
+   },
+   {
+    "text": "I. A aula é um processo que demanda criatividade e flexibilidade do professor para lidar com situações didáticas específicas."
+   },
+   {
+    "text": "II. As etapas ou passos didáticos constituem tarefas do processo de ensino, devendo ser desenvolvidos sempre em uma mesma sequência."
+   },
+   {
+    "text": "III. Antes de entrar na sala, o professor precisa preparar-se, por meio de planejamento sistemático de uma aula ou de um conjunto de aulas."
+   },
+   {
+    "text": "IV. A preparação sistemática das aulas ajuda a assegurar a dosagem adequada da matéria e do tempo."
+   }
+  ],
+  "statement": "Estão corretas as afirmativas",
+  "options": [
+   "I, II, III e IV.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-36",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "statement": "Marque a opção que contém uma afirmação incorreta sobre a avaliação da aprendizagem.",
+  "options": [
+   "A avaliação pode ser considerada como um movimento inerente aos processos cotidianos e de aprendizagem, no qual todos os sujeitos desses processos estão envolvidos.",
+   "A avaliação somativa, tendo como foco o processo de aprendizagem, numa perspectiva de interação e de diálogo, coloca também no estudante, e não apenas no professor, a responsabilidade por seus avanços e suas necessidades.",
+   "Há a avaliação da aprendizagem dos estudantes, em que o professor tem um protagonismo central, mas há também a necessária avaliação da instituição como um todo, na qual o protagonismo é do coletivo dos profissionais que trabalham e conduzem um processo complexo de formação na escola, guiados por um projeto político-pedagógico coletivo.",
+   "Avaliar a aprendizagem do estudante não começa e muito menos termina quando atribuímos uma nota ao seu rendimento escolar.",
+   "A avaliação tem como foco fornecer informações acerca das ações de aprendizagem e, portanto, não pode ser realizada apenas ao final do processo, sob pena de perder seu propósito."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-37",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Luckesi (2017) afirma que “um instrumento de coleta de dados para avaliação da aprendizagem deve ser elaborado de forma sistemática (cobrir todo o conteúdo essencial ensinado), seguindo as regras da metodologia científica”."
+   }
+  ],
+  "statement": "De acordo com o autor, para que isso aconteça, o instrumento deve ter as seguintes características, à exceção de uma. Assinale-a.",
+  "options": [
+   "Relação dos critérios e pesos que serão empregados na avaliação das provas.",
+   "Linguagem compreensível.",
+   "Compatibilidade entre a complexidade do que foi ensinado e a complexidade do que está sendo cobrado.",
+   "Precisão do que se solicita ao estudante.",
+   "Compatibilidade entre a metodologia utilizada na abordagem dos conteúdos do ensino e a metodologia exigida para a solução das questões propostas aos estudantes."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-38",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“Muito se diz sobre uma “nova postura” do professor ante as novas tecnologias educacionais, como seu novo papel de “orientador” dos alunos na sua busca pelo conhecimento. Mas considera-se que essa realidade apresentada à escola com a inserção das novas tecnologias não representa apenas outra postura do profissional da educação perante o conhecimento desenvolvido com seus alunos, representa profunda ruptura com as formas anteriores de ensino/aprendizagem”. (ARRUDA, 2023) As opções abaixo contêm razões apontadas pelo autor para justificar a “ruptura” que ele projeta, à exceção de uma."
+   }
+  ],
+  "statement": "Assinale-a.",
+  "options": [
+   "A utilização de softwares e a configuração da Internet trazem consigo novas formas cognitivas do pensar/aprender e representam uma radicalização das maneiras de lidar com o conhecimento.",
+   "A relação tempo-espaço apresentada pela escola é limitada àquele espaço físico, ao passo que as novas tecnólogas modificam as possibilidades de comunicação, com o apagamento das fronteiras espaço-temporais.",
+   "A interatividade proporcionada pelas novas tecnologias constitui um novo espaço para a construção de identidades e a compreensão do mundo.",
+   "O próprio conhecimento se apresenta de forma diferente, vinculado a tecnologias que exigem novos processos de aprendizagem.",
+   "As questões diretamente ligadas à emergência das novas tecnologias afetam de forma exclusiva o ensino na modalidade à distância."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-39",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "support": [
+   {
+    "text": "Em seu Art. 43, a Resolução CNE nº 4, de 13 de julho de 2013, dispõe que: “O projeto político-pedagógico [...] representa mais do que um documento, sendo um dos meios de viabilizar a escola democrática para todos e de qualidade social”. No artigo seguinte (44), a resolução elenca os aspectos que devem estar contemplados no projeto político-pedagógico."
+   }
+  ],
+  "statement": "As alternativas a seguir destacam aspectos previstos na Resolução, à exceção de uma. Assinale-a.",
+  "options": [
+   "As bases norteadoras da organização do trabalho pedagógico.",
+   "A concepção sobre educação, conhecimento, avaliação da aprendizagem e mobilidade escolar.",
+   "O Plano de Cargos e Salários dos profissionais da educação.",
+   "O diagnóstico da realidade concreta dos sujeitos do processo educativo, contextualizados no espaço e no tempo.",
+   "O programa de formação inicial e continuada dos profissionais da educação, regentes e não regentes."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
+ },
+ {
+  "id": "sjcprofessorii-2023-40",
+  "exam": "sjcprofessorii",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor II",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "statement": "Assinale a opção que contém uma afirmação incorreta sobre o Projeto político-pedagógico (PPP) da escola e o compromisso com a qualidade social do ensino.",
+  "options": [
+   "O PPP abriga o enraizamento da cultura escolar local, fortalecendo-a frente à atuação, às vezes às ingerências, das instâncias administrativas superiores do sistema escolar.",
+   "Ao se constituir em processo democrático de decisões, o PPP instaura uma forma de organização do trabalho pedagógico que contribui para diminuir os efeitos fragmentários da divisão do trabalho.",
+   "O PPP permite reduzir o isolamento dos trabalhos encaminhados isoladamente pelos professores em sala de aula, uma vez que os articula em um projeto coletivo.",
+   "A dimensão política do PPP diz respeito aos fatores ligados a mudanças curriculares, metodológicas e administrativas, ao passo que a dimensão pedagógica se relaciona mais especificamente com os fatores ligados aos propósitos que motivam e mobilizam o grupo no sentido de mudanças.",
+   "Professores que têm a oportunidade de trabalhar em escolas nas quais vigora um PPP coletivamente construído tendem mais a aprender a trabalhar em grupo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-ii-portuguescns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf"
  }
 ]

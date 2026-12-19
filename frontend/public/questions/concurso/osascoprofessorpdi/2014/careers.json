@@ -914,5 +914,915 @@
   "answer": "E",
   "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-21",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“Quando entro em sala de aula devo estar aberto às indagações, à curiosidade, às perguntas dos alunos, às suas inibições; um ser crítico e inquiridor, inquieto em face da tarefa que tenho – a de ensinar e não a de transferir conhecimento.”"
+   },
+   {
+    "text": "(FREIRE, Paulo. Pedagogia da autonomia: saberes necessários à prática educativa. São Paulo: Paz e Terra, 1996)."
+   }
+  ],
+  "statement": "Assinale a opção que se refere à tendência pedagógica presente no fragmento acima.",
+  "options": [
+   "Educação diretiva",
+   "Educação bancária",
+   "Educação problematizadora",
+   "Educação tecnicista",
+   "Educação liberal"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-22",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Educação Infantil é a primeira etapa da Educação Básica e tem como finalidade o desenvolvimento integral da criança em seus aspectos físico, psicológico, intelectual e social, complementando a ação da família e da comunidade."
+   },
+   {
+    "text": "A respeito das regras comuns de organização desta etapa de ensino, assinale V para a afirmativa verdadeira e F para a falsa."
+   },
+   {
+    "text": "( ) Avaliação mediante acompanhamento e registro do desenvolvimento das crianças, com o objetivo de promoção ao ensino fundamental."
+   },
+   {
+    "text": "( ) Atendimento à criança de, no mínimo, 4 (quatro) horas diárias para o turno parcial e de 7 (sete) horas para a jornada integral."
+   },
+   {
+    "text": "( ) Expedição de documentação que permita atestar os processos de desenvolvimento e aprendizagem da criança."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, F e V.",
+   "F, V e V.",
+   "F, V e F.",
+   "V, F e F.",
+   "F, F e V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-23",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O Referencial Curricular Nacional para a Educação Infantil é o conjunto de referências e orientações pedagógicas que visam a contribuir com a implantação ou a implementação de práticas educativas de qualidade que possam promover e ampliar as condições necessárias para o exercício da cidadania das crianças brasileiras."
+   }
+  ],
+  "statement": "Segundo este documento, o trabalho com crianças na Educação Infantil tem como objetivo:",
+  "options": [
+   "auxiliar o desenvolvimento das capacidades de apropriação e o conhecimento das potencialidades corporais.",
+   "atuar de forma compensatória para sanar as supostas faltas e carências das crianças e de suas famílias.",
+   "oferecer, de maneira exclusiva, cuidados físicos, visto que a criança pequena é um ser carente, frágil e dependente.",
+   "favorecer o desenvolvimento de uma pedagogia relacional, baseada exclusivamente no estabelecimento de relações pessoais intensas entre crianças.",
+   "compreender a brincadeira como uma atividade desprovida de caráter didático e sem um sentido específico, um espaço em que as crianças podem se entreter de maneira livre e espontânea."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-24",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "“A expansão da educação infantil, no Brasil, tem ocorrido de forma crescente nas últimas décadas, acompanhando a intensificação da urbanização, a participação da mulher no mercado de trabalho e as mudanças na organização e estrutura das famílias. Por outro lado, a sociedade está mais consciente da importância das experiências na primeira infância, o que motiva demandas por uma educação institucional para crianças de zero a seis anos.” (BRASIL. Ministério da Educação e do Desporto. Secretaria de Educação Fundamental. Referencial curricular nacional para a educação infantil. Brasília: MEC/SEF, 1998, p.11)."
+   }
+  ],
+  "statement": "Sobre esta etapa de ensino e suas especificidades, assinale a afirmativa correta.",
+  "options": [
+   "É dever do Estado a garantia de educação básica obrigatória e gratuita dos 3 aos 17 anos, o correspondente à creche, à pré-escola, ao ensino fundamental e ao ensino médio.",
+   "A educação infantil deverá ser oferecida em creches, ou entidades equivalentes, para crianças de até 3 anos de idade e em pré-escolas para as crianças de 4 a 6 anos de idade.",
+   "Os docentes de educação infantil precisam ter, como formação mínima, o ensino fundamental completo.",
+   "O acesso à educação infantil, em suas modalidades creche e pré-escola, deve ocorrer mediante sorteio, e os diferentes entes federados devem, a cada ano, ampliar o número de vagas disponíveis para atender à demanda local.",
+   "É dever dos pais ou responsáveis efetuar a matrícula das crianças na educação básica a partir dos 4 (quatro) anos de idade."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-25",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“O projeto educacional expresso nos Parâmetros Curriculares Nacionais demanda uma reflexão sobre a seleção de conteúdos, como também exige uma ressignificação, em que a noção de conteúdo escolar se amplia para além de fatos e conceitos, passando a incluir procedimentos, valores, normas e atitudes. Ao tomar como objeto de aprendizagem escolar conteúdos de diferentes naturezas, reafirma-se a responsabilidade da escola com a formação ampla do aluno e a necessidade de intervenções conscientes e planejadas nessa direção.”"
+   },
+   {
+    "text": "(BRASIL. Parâmetros curriculares nacionais: introdução aos parâmetros curriculares nacionais. Brasília: MEC/SEF, 1997, p.51) Nesse documento, os conteúdos são abordados em três grandes categorias: os conceituais, os procedimentais e os atitudinais."
+   },
+   {
+    "text": "Relacione essas três grandes categorias às suas respectivas características."
+   },
+   {
+    "text": "1. Conteúdos conceituais 2. Conteúdos procedimentais 3. Conteúdos atitudinais"
+   },
+   {
+    "text": "( ) Permeiam todo o conhecimento escolar, visto que a escola é um contexto socializador, gerador de posicionamentos relativos ao conhecimento, ao professor, aos colegas, às disciplinas, às tarefas e à sociedade."
+   },
+   {
+    "text": "( ) Referem-se à construção ativa das capacidades intelectuais para operar com símbolos, ideias, imagens e representações que permitem organizar a realidade."
+   },
+   {
+    "text": "( ) Possibilitam que os alunos construam instrumentos para analisar, por si mesmos, os resultados que obtêm e os meios que colocam em ação para atingir as metas a que se propõem."
+   }
+  ],
+  "statement": "Assinale a opção que indica a relação correta, de cima para baixo.",
+  "options": [
+   "1 – 3 – 2",
+   "1 – 2 – 3",
+   "3 – 1 – 2",
+   "2 – 2 – 1",
+   "2 – 3 – 1"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-26",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Em 1932, um grupo de intelectuais redigiu um documento direcionado ao povo e ao governo, como resultado dos anseios por reformas educacionais, acreditando que seria necessário realizar uma mudança no modelo educacional como precursora de mudanças na estrutura do país; fazia-se necessário, portanto, traçar diretrizes de uma nova política nacional de educação e ensino em todos os níveis, aspectos e modalidades."
+   },
+   {
+    "text": "Esse documento representou não apenas uma síntese dos ideais de reconstrução educacional, mas também, um impulso à tentativa de avanço sobre novas propostas de educação."
+   }
+  ],
+  "statement": "Assinale a opção que o identifica.",
+  "options": [
+   "Lei de Diretrizes e Bases da Educação Nacional",
+   "Manifesto dos Pioneiros da Educação Nova",
+   "Parâmetros Curriculares Nacionais",
+   "Referencial Curricular Nacional para a Educação Infantil",
+   "Plano Nacional de Educação"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-28",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "A avaliação é um elemento indispensável para melhorar a qualidade na educação; é essencial no processo de ensino-aprendizagem e deve ser aplicada como um instrumento que oferece indícios tanto no que se refere ao aprendizado dos alunos quanto à própria prática docente. Consiste, portanto, em um processo contínuo que nos permite recolher informações relevantes com o objetivo de ajustar a intervenção educativa, observando a aprendizagem e as conquistas dos alunos."
+   },
+   {
+    "text": "Com relação à avaliação formativa, analise as afirmativas a seguir:"
+   },
+   {
+    "text": "I. Coloca em evidência os aspectos fortes e fracos de cada aluno, o que permite, a partir daí, determinar o modo de ensino mais adequado."
+   },
+   {
+    "text": "II. Contribui para melhorar as aprendizagens em curso, ocorrendo ao longo do processo ensino-aprendizagem."
+   },
+   {
+    "text": "III. Ocorre de maneira pontual ao término de um processo educativo (bimestre, trimestre, semestre, ano, etc.)."
+   }
+  ],
+  "statement": "Assinale:",
+  "options": [
+   "se somente a afirmativa I estiver correta.",
+   "se somente a afirmativa II estiver correta.",
+   "se somente a afirmativa III estiver correta.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-29",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "statement": "Assinale a opção que indica o documento que dá visibilidade ao planejamento participativo, em que, por meio de ações descentralizadas, todos os segmentos da escola – cada um com a sua especificidade – participam, fazendo com que ele seja, de fato, uma expressão da identidade da escola.",
+  "options": [
+   "Plano de Ensino",
+   "Planejamento Curricular",
+   "Projeto de Ação",
+   "Plano de Aula",
+   "Projeto Político-Pedagógico"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-30",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“Educador que se disponha a aprender enquanto ensina, trabalhando seus ranços autoritários e espontaneístas na tentativa, na busca da construção de uma relação democrática. Educador que também se disponha a acompanhar o processo de instrumentalização para a apropriação da reflexão (pensamento: prática e teoria) de seus educandos.”"
+   },
+   {
+    "text": "(FREIRE, Madalena. Educador, educa a dor. São Paulo: Paz e Terra, 2008, p.31) Sobre a concepção de educação democrática, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Sob a autoridade do professor, os educandos vão se transformando em reais sujeitos da construção e da reconstrução do saber ensinado, ao lado do educador, igualmente sujeito do processo."
+   },
+   {
+    "text": "II. O foco do processo está no aluno, que deve ter vez e voz para tomar decisões dentro do espaço de sala de aula."
+   },
+   {
+    "text": "III. As relações são silenciadas, e o professor, indivíduo dotado de conhecimento, tem a função de transmitir o conhecimento aos alunos."
+   }
+  ],
+  "statement": "Assinale:",
+  "options": [
+   "se somente a afirmativa I estiver correta.",
+   "se somente a afirmativa II estiver correta.",
+   "se somente a afirmativa III estiver correta.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-36",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "A Declaração de Salamanca/1994 representa um marco no reconhecimento dos direitos à educação para pessoas com necessidades especiais."
+   },
+   {
+    "text": "Em conformidade com a Declaração de Salamanca, com relação ao atendimento da criança com necessidades especiais nos primeiros anos de vida, assinale V para a afirmativa verdadeira e F para a falsa."
+   },
+   {
+    "text": "( ) Destaca a importância de combinar, para crianças na faixa de 0 a 6 anos de idade, atividades que focalizem a saúde infantil com as atividades pré-escolares."
+   },
+   {
+    "text": "( ) Destaca a importância de identificação precoce, avaliação e estimulação de crianças com necessidades educacionais especiais em áreas pré-escolares."
+   },
+   {
+    "text": "( ) Destaca que os programas para o desenvolvimento da educação inclusiva para crianças de 0 a 6 anos possuem valor econômico na prevenção do agravamento das condições que inabilitam a criança."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e F.",
+   "V, V e V.",
+   "V, F e F.",
+   "F, V e V.",
+   "F, V e F."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-38",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "As afirmativas a seguir se referem ao Estatuto da Criança e do Adolescente, à exceção de uma. Assinale-a.",
+  "options": [
+   "Estabelece que a carência de recursos materiais da família não constitui motivo para a perda do poder familiar.",
+   "Estabelece regras para financiamento de programas educativos para a Educação Básica, voltados para a saúde e o desenvolvimento de crianças e adolescentes.",
+   "Estabelece o atendimento no ensino fundamental por meio de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde.",
+   "Estabelece o direito dos responsáveis de ter ciência dos processos pedagógicos e de participar da definição das propostas educacionais.",
+   "Estabelece para crianças e adolescentes o direito a contestar critérios avaliativos, podendo recorrer às instâncias escolares superiores."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-41",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "“Formar leitores autônomos também significa formar leitores capazes de aprender a partir dos textos. (...) o ensino de estratégias de compreensão contribui para dotar os alunos dos recursos necessários para aprender a aprender.”"
+   },
+   {
+    "text": "(SOLÉ, Isabel, in Estratégias de Leitura, Artes Médicas, p. 72)."
+   },
+   {
+    "text": "A partir do fragmento acima, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. O professor deve disponibilizar, em sala, livros e revistas de diferentes tipos e temas."
+   },
+   {
+    "text": "II. O professor deve, sempre, explicitar para os alunos o motivo da leitura que será realizada para o grupo."
+   },
+   {
+    "text": "III. O professor deve orientar as crianças muito pequenas a só terem acesso a livros de imagens."
+   }
+  ],
+  "statement": "Assinale:",
+  "options": [
+   "se somente a afirmativa II estiver correta.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se somente as afirmativas I e III estiverem corretas.",
+   "se somente as afirmativas II e III estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-42",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "psicologia-educacao"
+  ],
+  "support": [
+   {
+    "text": "“O fator mais importante que influi na aprendizagem é aquilo que o aluno já sabe. Isto deve ser averiguado e o ensino deve depender desses dados.”"
+   }
+  ],
+  "statement": "(Ausubel, Novak e Hanesian, in Estratégias de Leitura, Artes Médicas, p. 66) O trecho acima se refere",
+  "options": [
+   "à avaliação do que foi assimilado após o ensino de determinado tema.",
+   "aos conhecimentos do professor sobre o tema a ser ensinado.",
+   "ao conteúdo programado para a série.",
+   "ao conhecimento prévio das crianças sobre o que será ensinado.",
+   "às características emocionais de cada fase da infância."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-43",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Uma das primeiras ideias que as crianças pequenas elaboram é a de que os textos representam o nome dos objetos."
+   }
+  ],
+  "statement": "Esta afirmativa implica compreender que",
+  "options": [
+   "escrever o nome da criança em seus trabalhos ou pertences não é uma estratégia adequada para as crianças pequenas, pois confunde sua compreensão sobre a escrita.",
+   "as imagens dos livros atrapalham a assimilação do texto pela criança.",
+   "o conteúdo de um texto é, para a criança, inteiramente dependente do contexto.",
+   "as crianças devem conhecer todas as letras do alfabeto para considerar que uma palavra está nomeando um ser ou objeto.",
+   "o conteúdo do texto tem, para a criança, sentido em si próprio e independe do contexto."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-44",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "statement": "As afirmativas a seguir relatam problemas nos processo de alfabetização em nosso país, à exceção de uma. Assinale-a.",
+  "options": [
+   "Os resultados da alfabetização de crianças, no contexto escolar, deixam a desejar.",
+   "Os alfabetizadores demonstram insatisfação e insegurança pelo trabalho realizado.",
+   "Mais de 50% das crianças em idade escolar estão fora da escola.",
+   "O poder público e a população permanecem perplexos diante da persistência do fracasso da escola em alfabetizar.",
+   "Os problemas nos processos da alfabetização de crianças, no contexto escolar, são ainda grandes."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-45",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Os conceitos de “alfabetização” e “letramento” são interdependentes, tendo, porém, características pedagógicas específicas."
+   },
+   {
+    "text": "Identifique as características que se referem à Alfabetização ou ao Letramento e numere-as adequadamente."
+   },
+   {
+    "text": "1. Alfabetização 2. Letramento"
+   },
+   {
+    "text": "( ) Desenvolvimento de comportamentos e habilidades de uso competente da leitura e da escrita em práticas sociais."
+   },
+   {
+    "text": "( ) Aquisição do sistema convencional de escrita."
+   },
+   {
+    "text": "( ) Processo de codificação e decodificação do sistema alfabético."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta a sequência correta, de cima para baixo.",
+  "options": [
+   "1 – 2 – 2",
+   "1 – 1 – 2",
+   "2 – 2 – 1",
+   "2 – 1 – 1",
+   "2 – 2 – 2"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-46",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“Independentemente das novas funções sociais que a escola assume, decorrentes da complexidade da sociedade atual, permanece a sua função precípua: _____.”"
+   }
+  ],
+  "statement": "Assinale a opção que completa corretamente a lacuna do fragmento acima.",
+  "options": [
+   "oferecer formação religiosa aos alunos",
+   "legitimar as normas de convivência social",
+   "suprir as necessidades emocionais das crianças",
+   "prestar assistência social às crianças",
+   "socializar o saber sistematizado"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-47",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Numerosos autores destacam a precoce tendência infantil de marcar suas produções, ainda que em forma de garatuja. Quando chegam à escola, as crianças passam a dividir o espaço com muitos outros pequenos."
+   }
+  ],
+  "statement": "Assinale a opção que indica a unidade de texto mais adequada para que o trabalho em sala de aula atenda às características infantis do início da escolarização.",
+  "options": [
+   "Os nomes próprios",
+   "As listas de palavras",
+   "Os textos literários",
+   "Os textos instrucionais",
+   "As poesias"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-48",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "“Uma análise das mudanças conceituais e metodológicas ocorridas ao longo da história do ensino da língua escrita no início da escolarização revela que, até os anos 80, o objetivo maior era a alfabetização, isto é, enfatizava-se fundamentalmente a aprendizagem do sistema convencional da escrita. Em torno desse objetivo principal, métodos de alfabetização alternaram-se em um movimento pendular: ora a opção pelo princípio da síntese, segundo o qual a alfabetização deve partir das unidades menores da língua – dos fonemas, das sílabas – em direção às unidades maiores – à palavra, à frase, ao texto; ora a opção pelo princípio da análise, segundo o qual a alfabetização deve, ao contrário, partir das unidades maiores e portadoras de sentido – a palavra, a frase, o texto – em direção às unidades menores.”"
+   },
+   {
+    "text": "(Magda Soares, Revista Pátio nº 29, fev/abr 2004) Relacione cada método de alfabetização com o princípio que o orienta:"
+   },
+   {
+    "text": "1. Princípio da Síntese 2. Princípio da Análise"
+   },
+   {
+    "text": "( ) Método Fônico"
+   },
+   {
+    "text": "( ) Método Global"
+   },
+   {
+    "text": "( ) Método Silábico"
+   }
+  ],
+  "statement": "( ) Método da Palavração Assinale a opção que apresenta a sequência correta, de cima para baixo.",
+  "options": [
+   "1 – 1 – 1 – 2",
+   "1 – 2 – 1 – 2",
+   "2 – 2 – 1 – 2",
+   "1 – 2 – 1 – 1",
+   "1 – 2 – 2 – 1"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-49",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Crianças pequenas, entre 3 e 5 anos, estabelecem relação entre o oral e a escrita e, no início, tendem a se apoiar na fala para então escrever os números."
+   },
+   {
+    "text": "De acordo com esta constatação, analise as atividades consideradas adequadas para crianças dessa faixa etária."
+   },
+   {
+    "text": "I. Contagem de crianças e objetos."
+   },
+   {
+    "text": "II. Treino do traçado correto dos algarismos."
+   },
+   {
+    "text": "III. Identificação de numerais escritos no contexto em que a criança está inserida."
+   }
+  ],
+  "statement": "Assinale:",
+  "options": [
+   "se somente a atividade I estiver correta.",
+   "se somente as atividades I e II estiverem corretas.",
+   "se somente as atividades I e III estiverem corretas.",
+   "se somente as atividades II e III estiverem corretas.",
+   "se todas as atividades estiverem corretas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-50",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Tanto as descobertas de Jean Piaget como as de Emilia Ferreiro levam à conclusão de que as crianças têm um papel ativo no aprendizado. Elas constroem o próprio conhecimento - daí a palavra construtivismo."
+   }
+  ],
+  "statement": "A principal implicação dessa conclusão, para a prática escolar, é",
+  "options": [
+   "transferir o foco da escola – e da alfabetização em particular – do conteúdo ensinado para o sujeito que aprende, ou seja, o aluno.",
+   "centrar sua atenção nos conteúdos a serem ensinados.",
+   "transferir o foco da escola – e da alfabetização em particular – do conteúdo ensinado para as técnicas didáticas a serem empregadas.",
+   "centrar sua atenção nos recursos estruturais que a escola disponibiliza.",
+   "transferir o foco da escola – e da alfabetização, em particular – do conteúdo ensinado para as normas disciplinares e de postura a serem seguidas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-51",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“A complexidade da fantasia criada depende das experiências já vividas. Por isso, é fundamental oferecer ambientes ricos em possibilidades.” (Zilma Galvão, USP)."
+   }
+  ],
+  "statement": "A atividade comentada no fragmento acima, fundamental para crianças pequenas, é",
+  "options": [
+   "a psicomotora.",
+   "a do jogo de regra.",
+   "a de brincar de faz-de-conta.",
+   "a de coordenação motora fina.",
+   "a do jogo de encaixe."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-53",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "statement": "“Naquela sala de Educação Infantil, as rodas de conversa sobre o planejamento do dia abrem as atividades, mas outros temas também fazem parte do bate-papo. Na sala ou no pátio, elas recontam histórias e apresentam músicas e dramatizações.” O relato acima se refere a estratégias para o desenvolvimento",
+  "options": [
+   "da escrita alfabética.",
+   "da linguagem oral.",
+   "da motricidade.",
+   "da aprendizagem matemática.",
+   "das habilidades artísticas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-54",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Com relação ao direito de acesso à educação, a legislação estabelece como dever do Estado que a educação escolar pública será efetivada mediante a garantia de educação básica obrigatória e gratuita,",
+  "options": [
+   "dos quatro aos dezoito anos de idade.",
+   "dos seis aos dezessete anos de idade.",
+   "de zero aos dezessete anos de idade.",
+   "dos quatro aos dezessete anos de idade.",
+   "dos três aos seis anos de idade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-55",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "statement": "As opções a seguir apresentam exemplos de atividades que favorecem o desenvolvimento da consciência fonológica na alfabetização, à exceção de uma. Assinale-a.",
+  "options": [
+   "Rimas.",
+   "Identificação de palavras que começam com o mesmo som.",
+   "Identificação de palavras que terminam com o mesmo som.",
+   "Cópias de textos.",
+   "Aliteração."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-56",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Sobre a associação entre os benefícios e os impasses no uso do computador em classes de alfabetização, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Quando se ensina letra por letra, a criança acha que o alfabeto é infinito, porque aprende uma de cada vez. Com o uso do teclado, ela tem noção de que as letras são poucas e finitas."
+   },
+   {
+    "text": "II. Nas teclas, as letras são maiúsculas e, no monitor, minúsculas, o que leva à realização de uma correspondência."
+   },
+   {
+    "text": "III. Os recursos tecnológicos não substituem o texto manuscrito durante o processo de alfabetização, mas com certeza o complementam."
+   }
+  ],
+  "statement": "Assinale:",
+  "options": [
+   "se todas as afirmativas estiverem corretas.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se somente as afirmativas I e III estiverem corretas.",
+   "se somente a afirmativa III estiver correta.",
+   "se somente a afirmativa I estiver correta."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-57",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "O mapeamento dos saberes já construídos pelos alunos dá ao docente “um retrato” da situação de cada criança, permitindo a ele ajustar o ensino e planejar tanto metas coletivas quanto aquelas programadas para indivíduos ou grupos de estudantes que ainda não as alcançaram (ou que estão muito avançados) e merecem, portanto, um atendimento diferenciado em relação ao conjunto da turma."
+   }
+  ],
+  "statement": "O trecho acima se refere à avaliação",
+  "options": [
+   "processual.",
+   "diagnóstica.",
+   "somativa.",
+   "formativa.",
+   "de comportamento."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
+ },
+ {
+  "id": "osascoprofessorpdi-2014-58",
+  "exam": "osascoprofessorpdi",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Professor de Desenvolvimento Infantil I",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "De acordo com Ana Beatriz Cerisara (2004), existe um embate entre dois modelos pedagógicos para o trabalho nos Centros de Educação Infantil: a concepção assistencial e o modelo de escolarização do Ensino Fundamental. Nesta disputa surge outra concepção: a da intencionalidade educativa."
+   },
+   {
+    "text": "Correlacione os modelos pedagógicos, apresentados a seguir, às respectivas características."
+   },
+   {
+    "text": "1. Concepção Assistencial 2. Modelo de Escolarização do Ensino Fundamental 3. Intencionalidade Educativa da Educação Infantil"
+   },
+   {
+    "text": "( ) Entende que a creche e a pré-escola têm como objeto as relações educativas travadas no espaço de convívio coletivo, que tem como sujeito a criança de 0 a 6 anos de idade (ou até o momento em que entra na escola)."
+   },
+   {
+    "text": "( ) Nega qualquer intencionalidade educativa."
+   },
+   {
+    "text": "( ) Concebe o trabalho da Educação Infantil como uma preparação para a etapa escolar seguinte."
+   },
+   {
+    "text": "( ) Valoriza essencialmente todas as iniciativas de cuidado, higiene e suprimento das necessidades básicas das crianças."
+   }
+  ],
+  "statement": "Assinale a opção que indica a sequência correta, de cima para baixo.",
+  "options": [
+   "2 – 1 – 2 – 1",
+   "3 – 1 – 2 – 2",
+   "3 – 1 – 2 – 1",
+   "3 – 2 – 2 – 1",
+   "2 – 1 – 2 – 3"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_educacao_-_nivel_medio_-_professor_de_desenvolvimento_infantil_i_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_educacao.pdf"
  }
 ]

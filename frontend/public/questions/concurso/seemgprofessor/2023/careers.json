@@ -372,5 +372,115 @@
   "answer": "D",
   "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-professor-de-educacao-basica-peb-artecns101-tipo-1.pdf",
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf"
+ },
+ {
+  "id": "seemgprofessor-2023-21",
+  "exam": "seemgprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Básica",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Com base no Art. 210 da Constituição Federal de 1988, a respeito da educação é incorreto afirmar que",
+  "options": [
+   "serão fixados conteúdos mínimos para o ensino fundamental, de maneira a assegurar formação básica comum e respeito aos valores culturais e artísticos, nacionais e regionais.",
+   "o ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental.",
+   "o ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas também a utilização de suas línguas maternas e processos próprios de aprendizagem.",
+   "aplicam-se ao ensino médio as mesmas disposições que regulamentam a oferta do ensino fundamental."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-professor-de-educacao-basica-peb-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf"
+ },
+ {
+  "id": "seemgprofessor-2023-23",
+  "exam": "seemgprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Básica",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "O Artigo 26 da versão atual da Lei nº 9.394/96, que estabelece as diretrizes e bases da educação nacional, dispõe que “Os currículos da educação infantil, do ensino fundamental e do ensino médio devem ter base nacional comum, a ser complementada, em cada sistema de ensino e em cada estabelecimento escolar, por uma parte diversificada, exigida pelas características regionais e locais da sociedade, da cultura, da economia e dos educandos” (Redação dada pela Lei nº 12.796, de 2013). O parágrafo primeiro desse artigo fixa os estudos que os currículos devem obrigatoriamente abranger. São eles:",
+  "options": [
+   "O estudo da língua portuguesa e da matemática e o conhecimento da realidade ambiental, social e política do Brasil.",
+   "O estudo da língua portuguesa e da matemática, o conhecimento do mundo físico e natural e da realidade social e política, especialmente do Brasil.",
+   "O estudo da língua portuguesa e da matemática, o conhecimento do mundo físico e natural, bem como o da realidade socioeconômica do Brasil.",
+   "O estudo da língua portuguesa e da matemática, o conhecimento do mundo biológico e da realidade social e política, especialmente do Brasil."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-professor-de-educacao-basica-peb-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf"
+ },
+ {
+  "id": "seemgprofessor-2023-24",
+  "exam": "seemgprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Básica",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei nº 9.394, de 20 de dezembro de 1996, estabelece que nos estabelecimentos de ensino fundamental e médio, oficiais e particulares, o ensino sobre História e Cultura Afro-Brasileira e Indígena é obrigatório."
+   },
+   {
+    "text": "Avalie se, para resgatar a contribuição do povo negro nas áreas social, econômica e política pertinentes à História do Brasil, o conteúdo programático correspondente deve incluir:"
+   },
+   {
+    "text": "I. o estudo da História da África e dos Africanos;"
+   },
+   {
+    "text": "II. a luta dos negros e dos povos indígenas no Brasil;"
+   },
+   {
+    "text": "III. a cultura negra e indígena brasileira e o negro e o índio na formação da sociedade nacional."
+   }
+  ],
+  "statement": "Estão corretos os itens",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-professor-de-educacao-basica-peb-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf"
+ },
+ {
+  "id": "seemgprofessor-2023-25",
+  "exam": "seemgprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Básica",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "A Base Nacional Comum Curricular – BNCC é apresentada como “um documento de caráter normativo que define o conjunto orgânico e progressivo de aprendizagens essenciais que todos os alunos devem desenvolver ao longo das etapas e modalidades da Educação Básica, de modo a que tenham assegurados seus direitos de aprendizagem e desenvolvimento, em conformidade com o que preceitua o Plano Nacional de Educação (PNE)”."
+   }
+  ],
+  "statement": "Assinale a opção que indica corretamente a aplicação normativa da BNCC.",
+  "options": [
+   "Aplica-se exclusivamente à educação escolar.",
+   "Aplica-se apenas às etapas da Educação Infantil e do Ensino Fundamental.",
+   "Aplica-se somente às escolas públicas municipais.",
+   "Aplica-se somente às escolas públicas estaduais."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101-professor-de-educacao-basica-peb-artecns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf"
  }
 ]

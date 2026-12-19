@@ -205,5 +205,355 @@
   "answer": "A",
   "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-17",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Conforme a Constituição Federal de 1988, relativamente à educação, é dever do Estado garantir",
+  "options": [
+   "progressiva universalização do ensino médio e do ensino superior gratuitos.",
+   "educação infantil às crianças até oito anos de idade, em creche e pré-escola.",
+   "educação básica obrigatória dos quatro aos vinte e um anos de idade.",
+   "condições financeiras para todos os estudantes ingressarem no ensino superior.",
+   "atendimento educacional especializado aos portadores de deficiência."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-18",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "Assinale a opção que identifica corretamente uma finalidade da educação básica a partir do Ensino Médio, segundo a Lei de Diretrizes e Bases da Educação Nacional (nº 9.394/1996).",
+  "options": [
+   "Preparação básica para o trabalho e a cidadania.",
+   "Domínio da leitura, da escrita e do cálculo.",
+   "Desenvolvimento da capacidade de aprendizagem.",
+   "Compreensão do ambiente natural e social.",
+   "Fortalecimento dos vínculos de família."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-21",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“O processo de ‘fabricação’ dos sujeitos é continuado e geralmente muito sutil, quase imperceptível. Antes de tentar percebê-lo pela leitura das leis ou dos decretos que instalam e regulam as instituições ou percebê-lo nos solenes discursos das autoridades (embora todas essas instâncias também façam sentido), nosso olhar deve se voltar especialmente para as práticas cotidianas em que se envolvem todos os sujeitos. São, pois, as práticas rotineiras e comuns, os gestos e as palavras banalizados que precisam se tornar alvos de atenção renovada, de questionamento e, em especial, de desconfiança.”"
+   },
+   {
+    "text": "LOURO, G. L. Gênero, sexualidade e educação. Petrópolis: Vozes, 2014."
+   },
+   {
+    "text": "O trecho acima discorre sobre a influência dos ambientes institucionais na construção das diferenças, o que inclui a escola."
+   }
+  ],
+  "statement": "Assinale a opção correta segundo a perspectiva apresentada.",
+  "options": [
+   "A escola deve incentivar a individualidade e a espontaneidade dos educandos para impedir que sua subjetividade seja artificial.",
+   "O processo de escolarização tem a tarefa de adequar os comportamentos dos alunos às normas sociais de gênero.",
+   "A escola precisa reconhecer e modificar os modos pelos quais o cotidiano escolar produz e reforça estereótipos de classe, gênero, sexualidade e raça.",
+   "A escolarização deve desconsiderar as diferenças entre os alunos, deixando que se manifestem conforme as tendências naturais dos sexos.",
+   "O ambiente escolar é alheio aos padrões de comportamento dos alunos, prerrogativa da família e das igrejas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-22",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“Os saberes da docência e os próprios docentes-trabalhadores têm estado ausentes nos conhecimentos escolares. Os currículos acumulam muitos saberes, mas sabem pouco dos adultos que os ensinam e menos ainda das crianças, adolescentes e jovens que os aprendem. O curioso é que tanto os mestres quanto os educandos têm propiciado um acúmulo riquíssimo de vivências e de estudos, de conhecimentos, teses, narrativas e histórias do magistério, da infância, da adolescência e da juventude. Sujeitos de história, mas sem direito a conhecer sua história.” ARROYO, M. Currículo, território em disputa. Petrópolis: Vozes, 2011."
+   }
+  ],
+  "statement": "Assinale a opção que destaca corretamente o que é afirmado acima.",
+  "options": [
+   "Os currículos ignoram os conhecimentos dos sujeitos do processo educativo sobre sua própria atividade.",
+   "As disciplinas de história e técnica da educação devem ser incluídas entre os conteúdos curriculares formais.",
+   "O compartilhamento de vivências tem pouco valor pedagógico por ser um saber de tipo informal.",
+   "Os currículos escolares devem se atualizar com conteúdos da psicologia infantojuvenil.",
+   "A atuação no magistério tem sido incapaz de gerar experiências que mereçam ser divididas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-23",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "“A ética, em sua dimensão crítica e transformadora, é que referenda nossa luta pela inclusão escolar. A posição é oposta à conservadora, porque entende que as diferenças estão sendo constantemente feitas e refeitas, já que vão diferindo, infinitamente. Elas são produzidas e não podem ser naturalizadas, como pensamos habitualmente. Essa produção merece ser compreendida, e não apenas respeitada e tolerada. Nossas ações educativas têm como eixos o convívio com as diferenças e a aprendizagem como experiência relacional, participativa, que produz sentido para o aluno, pois contempla sua subjetividade, embora construída no coletivo das salas de aula.”"
+   },
+   {
+    "text": "MANTOAN, Maria Teresa Eglér. Inclusão Escolar:"
+   },
+   {
+    "text": "O que é? Por quê? Como Fazer? São Paulo: Moderna, 2006."
+   }
+  ],
+  "statement": "Com base na concepção de inclusão da autora, assinale a afirmativa que caracteriza corretamente sua proposta para uma “ética da inclusão”.",
+  "options": [
+   "Pode ser resumida na busca pela tolerância e pelo respeito.",
+   "Compreende que as diferenças se caracterizam por um movimento contínuo.",
+   "Resulta na produção de espaços isolados para cada tipo de diferença.",
+   "Parte de uma homogeneidade natural entre todos os indivíduos.",
+   "Exige o reconhecimento e tolerância das essências fixas dos alunos."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-24",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "A escola apropria-se do debate sobre o racismo estrutural para refletir acerca de suas práticas de avaliação:"
+   },
+   {
+    "text": "“No Brasil, a negação do racismo e a ideologia da democracia racial sustentam-se pelo discurso da meritocracia.”"
+   }
+  ],
+  "statement": "ALMEIDA, Silvio. Racismo Estrutural. São Paulo: Pólen, 2017. Em relação ao modo como as questões raciais impactam e são impactadas pelos métodos escolares de avaliação, é correto afirmar que",
+  "options": [
+   "a avaliação antirracista reconhece a igualdade entre todos os seres humanos, portanto prescinde de discriminações positivas ou negativas.",
+   "o discurso da meritocracia tende a responsabilizar os indivíduos em desigualdade de condições pelo próprio fracasso escolar.",
+   "a democracia racial da sociedade brasileira é um elemento facilitador do convívio social e da promoção escolar de todas as raças.",
+   "a meritocracia incentiva e apoia a ideia de que os indivíduos discriminados mais esforçados sejam recompensados por sua excelência.",
+   "a meritocracia é um recurso que auxilia a eliminação do racismo na sociedade brasileira pois avalia de forma igualitária os estudantes."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-25",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "“Um dos maiores desafios para a aplicação da Lei n.º 11.645/2008, que determina o tratamento da temática indígena nas escolas, é a superação de imagens exóticas, folclorizadas, para visões críticas sobre os povos indígenas. A escola é uma das responsáveis pela veiculação de muitas ideias, imagens e informações equivocadas a respeito dos índios no Brasil. Ainda é comum na maioria das escolas que, no dia 19 de abril, em todos os anos virem se repetindo as mesmas práticas: enfeitam as crianças, pintam seus rostos, confeccionam penas de cartolina e as colocam em suas cabeças.”"
+   },
+   {
+    "text": "Adaptado de SILVA, Edson. Ensino e sociodiversidades indígenas: possibilidades, desafios e impasses a partir da lei 11.645/2008. Caicó, v. 15, n. 35, p.21-37, jul./dez."
+   },
+   {
+    "text": "2014. Dossiê Histórias Indígenas."
+   }
+  ],
+  "statement": "Para enfrentar este desafio, a lei visa a",
+  "options": [
+   "promover o reconhecimento da diversidade étnica e cultural dos povos indígenas nas escolas.",
+   "levar a Educação Escolar Indígena (EI) para o currículo obrigatório das escolas em ambiente urbano.",
+   "possibilitar a escolarização bilíngue ou multilíngue e intercultural dos povos indígenas.",
+   "celebrar a figura do indígena, a cultura primitiva e as relações das tribos com a floresta.",
+   "produzir um ambiente favorável à integração do indígena à vida civilizada."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-26",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "“A prática escolar usualmente denominada avaliação da aprendizagem pouco tem a ver com avaliação. Ela constitui-se muito mais de provas/exames que têm por finalidade separar os ‘eleitos’ dos ‘não eleitos’. Assim sendo, essa prática exclui uma parte dos alunos e admite uma outra. Essa característica das provas/exames está comprometida com o modelo de sociedade ao qual serve, que é a negação de um modelo amoroso. Por outro lado, a avaliação da aprendizagem pode ser, por si, um ato acolhedor, integrativo e inclusivo. Assim, apresenta-se como um meio constante de fornecer suporte ao educando no seu processo de constituição de si mesmo.”"
+   },
+   {
+    "text": "Adaptado de LUCKESI, Cipriano Carlos. Avaliação da aprendizagem: componente do ato pedagógico. São Paulo: Cortez, 2008."
+   }
+  ],
+  "statement": "A respeito da concepção defendida por este autor, é correto afirmar que a avaliação deve",
+  "options": [
+   "evitar injustiças em seus diagnósticos por meio do apelo à neutralidade nos seus métodos.",
+   "ter como horizonte o fato de que o desenvolvimento individual precisa estar a serviço do desenvolvimento social.",
+   "tornar-se um ato de amor que acolhe e dá suporte ao desenvolvimento pessoal do educando.",
+   "usar a punição como modalidade de estímulo negativo para impulsionar o desenvolvimento.",
+   "ser capaz de verificar e classificar os alunos em função de seus respectivos desempenhos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-27",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Segundo José Carlos Libâneo, a formação de professores inclui duas dimensões: o conhecimento do conteúdo a ser ministrado e o conhecimento pedagógico-didático. Tais dimensões, a depender do perfil e dos interesses das instituições em que os professores são formados, recebem pesos diferentes, o que tem efeitos sobre sua atuação em sala de aula."
+   }
+  ],
+  "statement": "Sobre este tema, assinale a afirmativa correta.",
+  "options": [
+   "O foco nos conteúdos específicos resulta em professores mais aptos para o ensino, dado o maior domínio.",
+   "A capacidade de ensinar bem é um atributo pessoal da ordem do talento e não pode ser ensinada.",
+   "As formas e metodologias de ensino são suficientes para a formação, sendo os conteúdos específicos secundários.",
+   "As disciplinas mais técnicas independem de métodos didáticos devido à natureza de seus conteúdos.",
+   "A dissociação entre as duas dimensões da formação incide sobre aspectos inseparáveis da prática docente."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-28",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Para Antonio Sérgio Gonçalves, pensar uma implantação de escolas de tempo integral implica ter como pano de fundo uma concepção integral de educação."
+   }
+  ],
+  "statement": "Segundo essa perspectiva, é correto afirmar que",
+  "options": [
+   "a jornada expandida permite que os métodos tradicionais de ensino tenham maior penetração na vida dos alunos.",
+   "a proposta de escolas de tempo integral significa escolas convencionais com maior tempo disponível.",
+   "a escola de tempo integral tem a função social de manter crianças e adolescentes engajados em atividades produtivas.",
+   "a educação integral é a que faz uso intensivo do tempo para uma formação focada na profissionalização.",
+   "a ampliação do tempo deve se combinar com a expansão das possibilidades formativas para sujeitos complexos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-29",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "“Como professor não devo poupar oportunidade para testemunhar aos alunos a segurança com que me comporto ao discutir um tema, ao analisar um fato, ao expor minha posição em face de uma decisão governamental. Minha segurança não repousa na falsa suposição de que sei tudo, de que sou o ‘maior’. Minha segurança se funda na convicção de que sei algo e de que ignoro algo a que se junta a certeza de que posso saber melhor o que já sei e conhecer o que ainda não sei. Minha segurança se alicerça no saber confirmado pela própria experiência de que, se minha inconclusão, de que sou consciente, atesta, de um lado, minha ignorância, me abre, de outro, o caminho para conhecer.” FREIRE, Paulo. Pedagogia da autonomia. São Paulo: Paz e Terra, 2011."
+   }
+  ],
+  "statement": "Com base no trecho, assinale a opção que interpreta corretamente a concepção de conduta docente de Paulo Freire.",
+  "options": [
+   "A segurança do professor se estabelece na medida em que domina os seus conteúdos.",
+   "A preservação da ignorância vale mais do que a busca do conhecimento para o professor.",
+   "A autoestima do professor depende da admiração que recebe por parte dos educandos.",
+   "A segurança do professor se baseia na autoconsciência de seu inacabamento.",
+   "A autoconfiança do professor é garantida pela autoridade que lhe é outorgada pelo Estado."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
+ },
+ {
+  "id": "smespprofessor-2023-30",
+  "exam": "smespprofessor",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Ensino Fundamental II e Médio",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O conceito de vulnerabilidade educacional abrange todos os fatores que impactam as vidas dos alunos, de modo a interferirem negativamente em sua aprendizagem, alienando-os de seu pleno direito ao desenvolvimento por meio da educação."
+   }
+  ],
+  "statement": "Com base no trecho, o conceito de vulnerabilidade educacional considera",
+  "options": [
+   "a escola como um lugar de refúgio, em oposição à insegurança social e familiar.",
+   "as dificuldades na aprendizagem como resultado de situações patológicas.",
+   "a natureza subjetiva das fragilidades enquanto determinantes da construção do conhecimento.",
+   "as condições socioeconômicas do aluno indiferentes para avaliar seu processo educacional.",
+   "a alteração das condições de vida dos alunos como requisito para reparar a situação de vulnerabilidade."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_professor_de_ensino_fundamental_ii_e_medio_artescns101_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp-gabarito-definitivo-retificado-edital-01-efii-e-em.pdf"
  }
 ]

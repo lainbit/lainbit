@@ -320,5 +320,480 @@
   "answer": "D",
   "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
   "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-21",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "statement": "De acordo com a LDB vigente, as opções a seguir apresentam princípios que orientam o ensino nacional, à exceção de uma. Assinale-a.",
+  "options": [
+   "Apreço à tolerância.",
+   "Liberdade de aprender e ensinar.",
+   "Unidade das concepções pedagógicas.",
+   "Valorização do profissional de educação.",
+   "Consideração com a diversidade étnico-racial."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-23",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "Em relação aos deveres do Estado brasileiro no que concerne à educação escolar pública, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Garantir a obrigatoriedade e a gratuidade da educação básica, com atendimento especializado para os educandos com altas habilidades ou superdotação, preferencialmente na rede regular de ensino."
+   },
+   {
+    "text": "II. Assegurar a ampliação do atendimento educacional segmentado aos educandos com deficiência e transtornos globais do desenvolvimento, preferencialmente na rede especializada de ensino."
+   },
+   {
+    "text": "III. Disponibilizar vaga na escola pública de Educação Infantil ou de Ensino Fundamental a toda criança a partir dos 4 (quatro) anos de idade, preferencialmente em estabelecimento próximo de sua residência."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-24",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei de Diretrizes e Bases da Educação Nacional (LDB/96) institucionalizou e integrou as ações da educação profissional técnica de nível médio, da Educação de Jovens e Adultos (EJA) e da educação profissional e tecnológica. A esse respeito, assinale (V) para a afirmativa verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) A educação profissional técnica de nível médio pode preparar para o exercício de profissões técnicas, sem prejuízo do ensino médio."
+   },
+   {
+    "text": "( ) A Educação de Jovens e Adultos (EJA) destina-se aos que não tiveram acesso ou continuidade de estudos nos ensinos fundamental e médio, na idade própria."
+   },
+   {
+    "text": "( ) A educação profissional e tecnológica integra-se aos diferentes níveis e modalidades de educação e às dimensões do trabalho, da ciência e da tecnologia."
+   }
+  ],
+  "statement": "Assinale a opção que mostra a relação correta, segundo a ordem apresentada.",
+  "options": [
+   "V – F – V.",
+   "F – F – V.",
+   "V – F – F.",
+   "F – V – V.",
+   "V – V – V."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-25",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A respeito do Conselho Tutelar, assinale (V) para a afirmativa verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) O Conselho Tutelar, para executar suas decisões, pode requisitar serviços públicos nas áreas de saúde, educação, previdência, entre outros."
+   },
+   {
+    "text": "( ) O Conselho Tutelar deve centralizar as ações de treinamento para que as famílias reconheçam indícios de maus-tratos em crianças e adolescentes."
+   },
+   {
+    "text": "( ) O Conselho Tutelar pode internar compulsoriamente crianças ou adolescentes em programa de auxílio, orientação e tratamento a alcoólatras e toxicômanos."
+   }
+  ],
+  "statement": "Assinale a opção que mostra a relação correta, segundo a ordem apresentada.",
+  "options": [
+   "F – V – F.",
+   "F – V – V.",
+   "V – F – F.",
+   "V – V – V.",
+   "F – F – V."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-27",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A professora do 3º ano do Ensino Fundamental observou que uma aluna apresentava sinais de maus tratos e que a criança relatou a ocorrência de agressão verbal e física em ambiente familiar."
+   },
+   {
+    "text": "Diante dessa situação, a escola convocou uma reunião com os pais/responsáveis legais da aluna, para tratar do assunto privadamente."
+   }
+  ],
+  "statement": "Essa conduta foi inadequada porque",
+  "options": [
+   "os valores educacionais e os métodos disciplinares de cada família são assunto de foro privado.",
+   "a suspeita de tratamento cruel ou de maus tratos deve ser encaminhada ao Conselho Tutelar.",
+   "a família da aluna ficou constrangida, o que dificultou o diálogo entre escola e família.",
+   "o aluno deveria resolver seus conflitos sem interferência da professora para definir sua autonomia.",
+   "a criança não deveria recorrer à professora como árbitro para seus conflitos familiares."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-28",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A respeito das Diretrizes Curriculares Nacionais para a Educação Básica, assinale (V) para a afirmativa verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) A Educação Básica é instituída a partir de sistemas educacionais autônomos, organizados em regime de colaboração entre a União, os Estados, o Distrito Federal e os Municípios."
+   },
+   {
+    "text": "( ) O Plano Nacional de Educação é construído a partir das experiências de cada estabelecimento escolar que são reunidas democraticamente em um documento pelo MEC."
+   },
+   {
+    "text": "( ) Os estabelecimentos de ensino, respeitadas as normas comuns e as do seu sistema de ensino, são responsáveis por elaborar e executar sua proposta pedagógica."
+   }
+  ],
+  "statement": "Assinale a opção que mostra a relação correta, segundo a ordem apresentada.",
+  "options": [
+   "F – V – F.",
+   "F – F – F.",
+   "V – F – V.",
+   "V – V – F.",
+   "V – F – F."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-29",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Estatuto da Criança e do Adolescente (Lei nº 8.069/90), relacione as situações listadas a seguir às suas respectivas atribuições legais."
+   },
+   {
+    "text": "1. Guarda 2. Tutela 3. Adoção"
+   },
+   {
+    "text": "( ) É deferida, nos termos da lei civil, a pessoa de até 18 (dezoito) anos incompletos e pressupõe a prévia perda ou suspensão do poder familiar."
+   },
+   {
+    "text": "( ) É uma medida excepcional e irrevogável, à qual se deve recorrer apenas quando esgotados os recursos de manutenção da criança ou adolescente na família natural ou extensa."
+   },
+   {
+    "text": "( ) Obriga a prestação de assistência material, moral e educacional ao menor, que assume a condição de dependente, para todos os fins e efeitos de direito."
+   }
+  ],
+  "statement": "Assinale a opção que mostra a relação correta, segundo a ordem apresentada.",
+  "options": [
+   "1, 2 e 3.",
+   "2, 1 e 3.",
+   "3, 2 e 1.",
+   "1, 3 e 2.",
+   "2, 3 e 1."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-30",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "Em uma reunião escolar, o professor do 7º ano do Ensino Fundamental propôs a inclusão de um bimestre dedicado à história das manifestações artísticas de Angra dos Reis. Parte dos pais questionou a proposta, alegando que o seu conteúdo não estava previsto na Base Nacional Comum Curricular."
+   }
+  ],
+  "statement": "A dúvida foi esclarecida pela diretora, ao informar que a proposta",
+  "options": [
+   "não poderia ser aceita, porque o currículo é definido pela União.",
+   "poderia ser aceita, desde que o novo currículo fosse votado pela comunidade.",
+   "poderia ser aceita, porque as escolas estão aptas a definir parte do currículo.",
+   "poderia ser aceita, desde que fosse previamente encaminhada e aprovada pelo MEC.",
+   "não poderia ser aceita, porque as escolas não têm autonomia para formular currículo no Ensino Fundamental."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-31",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "educacao-inclusiva"
+  ],
+  "support": [
+   {
+    "text": "João é surdo e faz o ensino médio em uma instituição pública de ensino, mas gostaria de transferir sua matrícula para uma instituição privada."
+   }
+  ],
+  "statement": "No que concerne ao direito à educação da pessoa surda e ao emprego de intérprete da Libras, segundo a Lei nº 13.146/2015, assinale a afirmativa correta.",
+  "options": [
+   "João deve arcar com um adicional para o pagamento do intérprete da Libras, caso se transfira para a rede privada.",
+   "João tem direito a um intérprete com diploma de, no mínimo, ensino médio e certificado de proficiência em Libras.",
+   "João pode solicitar mais de um intérprete da Libras e escolher aquele com o qual estabeleça uma relação proveitosa.",
+   "João não pode efetuar a transferência, porque a obrigatoriedade de ter um intérprete é da rede pública.",
+   "João deve aguardar um número mínimo de inscritos para formar uma turma inclusiva, caso se transfira para a rede privada."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-33",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "A professora divide sua turma em grupos, entrega uma reprodução da Mona Lisa em mosaico numerado e fornece, para cada grupo, uma correspondência diferente entre a numeração e a escala cromática."
+   },
+   {
+    "text": "Ao fim da atividade, os grupos apresentam diversas versões da Mona Lisa, evocando a série de serigrafias da Arte Pop de Andy Warhol."
+   }
+  ],
+  "statement": "De acordo com os processos metodológicos do ensino de Artes, assinale a opção que caracteriza corretamente os objetivos didáticos da atividade.",
+  "options": [
+   "Aprender a reproduzir imagens prontas sem errar, de acordo com o Movimento da Escola Nova.",
+   "Guiar o processo criativo, com base no fundamento acadêmico pelo qual a repetição auxilia a fixação de modelos.",
+   "Aprimorar a técnica da pintura a lápis de cor, de acordo com a proposta sociointeracionista.",
+   "Articular conteúdos de Artes e Matemática, conforme a metodologia da Livre Expressão.",
+   "Refletir sobre o diálogo entre a intervenção artística e a cultura de massa, segundo os eixos da Proposta Triangular."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-34",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "O uso das novas Tecnologias da Informação e Comunicação (TICs) é uma realidade em todos os âmbitos sociais e nos espaços educativos."
+   },
+   {
+    "text": "A esse respeito, um docente de Artes forneceu o seu depoimento: “Nossa escola tem laboratório de informática. Os alunos fazem slides de power point sobre os pintores, digitam resumos, olham obras em museus na Internet e desenham seguindo instruções pré-programadas no paint. Também dispomos de uma sala com TV e DVD, onde podem assistir filmes e, depois, preencher fichas sobre os mesmos, ou copiar cenas com o DVD no pause.”"
+   },
+   {
+    "text": "A respeito das TICs e suas contribuições para práticas inovadoras de ensino-aprendizagem de Artes, com base no caso descrito, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. A aplicação das TICs à educação em Arte permite ao docente ampliar o contato com a produção artística em diferentes momentos históricos, mediante a consulta aos grandes acervos virtuais."
+   },
+   {
+    "text": "II. O uso das TICs é intenso no depoimento do docente, permitindo-lhe superar as práticas acadêmicas tradicionais de fazer Arte na escola."
+   },
+   {
+    "text": "III. A utilização das TICs descrita no exemplo substituiu a tradição do fazer artesanal, materializado em produtos, pela experimentação do fazer Arte digital por parte dos alunos."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-35",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "gestao-escolar"
+  ],
+  "statement": "As opções a seguir apresentam características do Projeto Político-Pedagógico, à exceção de uma. Assinale-a.",
+  "options": [
+   "O PPP estipula os objetivos da escola, bem como os meios para concretizá-los.",
+   "O PPP cria um ambiente pedagógico inflexível ao definir as necessidades de aprendizagem dos alunos.",
+   "O PPP orienta a comunidade escolar para criar espaços de formação de cidadãos responsáveis e críticos.",
+   "O PPP define e organiza atividades e projetos necessários ao processo ensino/aprendizagem.",
+   "O PPP propõe ações concretas a serem executadas durante determinado período de tempo."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-36",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O docente de Artes organiza uma visita à Aldeia Sapukai com 420 habitantes guaranis, no distrito de Bracuí, em Angra dos Reis. Durante a visita guiada, os alunos visualizaram a produção de cestaria desta etnia e participaram de uma oficina de cestos, observando a variedade de suas formas, volumes, texturas, trançados, cores e funções."
+   },
+   {
+    "text": "A respeito dos objetivos dessa visita, em consonância com uma abordagem multicultural do ensino de Arte, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Aprender a conhecer a grafia artística indígena e reconhecer as diferentes funções da arte, do trabalho e da produção dos artistas em seus meios culturais."
+   },
+   {
+    "text": "II. Compreender a linguagem artística enquanto representação simbólica dos traços espirituais, materiais, intelectuais e emocionais que caracterizam uma sociedade."
+   },
+   {
+    "text": "III. Familiarizar-se com a arte indígena como saber cultural e estético gerador de significação e integrador da organização do mundo e da própria identidade."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angradocentearte-2019-39",
+  "exam": "angradocentearte",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Docente II (Artes)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "As relações entre sociedade, tecnologia e escola e o fato de que, na sociedade digital, a quantidade de conhecimentos dobra em espaços cada vez mais curtos de tempo, exigem profunda reflexão. Vivemos na era da conectividade, da comunicação constante e instantânea."
+   },
+   {
+    "text": "A respeito do uso pedagógico das tecnologias da era da conectividade, da informação e da comunicação, assinale (V) para a afirmativa verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) É fundamental que os docentes aprendam a ensinar o uso das novas tecnologias, inserindo-as na produção cultural dos alunos."
+   },
+   {
+    "text": "( ) O desafio dos docentes é educar para a recepção, o entendimento e a produção de obras de arte tecnologizadas, formando um público crítico e consciente."
+   },
+   {
+    "text": "( ) A escola deve fornecer aos alunos uma experiência estética como propositores e espectadores de uma produção cada vez mais mediada pelas novas tecnologias."
+   }
+  ],
+  "statement": "As afirmativas são, na ordem apresentada, respectivamente,",
+  "options": [
+   "F – V – F.",
+   "F – V – V.",
+   "V – F – F.",
+   "V – V – V.",
+   "F – F – V."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NS01_Docente_II_-_Arte_(Continente)_(NS01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
  }
 ]

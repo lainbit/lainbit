@@ -207,6 +207,150 @@
   "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp2022_gabarito_definitivo-edital-2.pdf"
  },
  {
+  "id": "smespprofessorinfantil-2023-17",
+  "exam": "smespprofessorinfantil",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Infantil e Ensino Fundamental I",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "support": [
+   {
+    "text": "O código EI 02 EO 03 é um exemplo de combinação alfanumérica que a Base Nacional Comum Curricular (BNCC) estabelece para organizar as aprendizagens em cada etapa de ensino da Educação Básica."
+   }
+  ],
+  "statement": "Assinale a opção que indica corretamente o que significam, respectivamente, os pares do código acima.",
+  "options": [
+   "EI - Etapa de Ensino, 02 - Campo de Experiência, EO - Posição da Habilidade e 03 - Grupo por Faixa Etária.",
+   "EI - Campo de experiência, 02 - Grupo por Faixa Etária, EO - Etapa de Ensino e 03 - Posição da Habilidade.",
+   "EI - Etapa de Ensino, 02 - Posição da Habilidade, EO - Campo de Experiência e 03 - Grupo por Faixa Etária.",
+   "EI - Campo de Experiência, 02 - Posição da Habilidade, EO - Etapa de Ensino e 03 - Grupo por Faixa Etária.",
+   "EI - Etapa de Ensino, 02 - Grupo por Faixa Etária, EO - Campo de Experiência e 03 - Posição da Habilidade."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm001_-_professor_de_educacao_infantil_e_ensino_fundamental_i_cnm001_tipo_1_-_15.01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp2022_gabarito_definitivo-edital-2.pdf"
+ },
+ {
+  "id": "smespprofessorinfantil-2023-26",
+  "exam": "smespprofessorinfantil",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Infantil e Ensino Fundamental I",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "legislacao-educacional"
+  ],
+  "support": [
+   {
+    "text": "A Lei de Diretrizes e Bases da Educação Nacional de 1996 estabeleceu as diretrizes e as bases da educação nacional e, em seu Art. 3º, apresentou os princípios básicos sobre os quais o ensino deve ser ministrado."
+   }
+  ],
+  "statement": "A LDB foi atualizada pela Lei Federal nº 12.796/2013, que incluiu o seguinte princípio de ensino:",
+  "options": [
+   "pluralismo de ideias e de concepções pedagógicas.",
+   "respeito à liberdade e apreço à tolerância.",
+   "consideração com a diversidade étnico-racial.",
+   "aprimoramento do profissional da educação escolar.",
+   "valorização da experiência extraescolar."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm001_-_professor_de_educacao_infantil_e_ensino_fundamental_i_cnm001_tipo_1_-_15.01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp2022_gabarito_definitivo-edital-2.pdf"
+ },
+ {
+  "id": "smespprofessorinfantil-2023-27",
+  "exam": "smespprofessorinfantil",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Infantil e Ensino Fundamental I",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "curriculo-escolar"
+  ],
+  "statement": "Assinale a opção que descreve corretamente a função da Base Nacional Comum Curricular.",
+  "options": [
+   "Implanta políticas públicas de caráter educacional, em âmbito nacional, de acordo com os princípios do governo vigente.",
+   "Garante o acesso escolar dos estudantes nos três níveis de ensino: Educação Infantil, ensino fundamental e médio.",
+   "Estabelece e executa as leis e normas curriculares para cada segmento da educação.",
+   "Assegura a permanência dos estudantes no ensino público, seja ele federal, estadual ou municipal.",
+   "Colabora para a superação da fragmentação das políticas educacionais."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm001_-_professor_de_educacao_infantil_e_ensino_fundamental_i_cnm001_tipo_1_-_15.01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp2022_gabarito_definitivo-edital-2.pdf"
+ },
+ {
+  "id": "smespprofessorinfantil-2023-30",
+  "exam": "smespprofessorinfantil",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Infantil e Ensino Fundamental I",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "didatica"
+  ],
+  "support": [
+   {
+    "text": "Leia o trecho a seguir."
+   },
+   {
+    "text": "Os projetos abrem para a possibilidade de aprender os diferentes conhecimentos construídos na história da humanidade de modo relacional e não-linear, propiciando às crianças aprender através de múltiplas linguagens, ao mesmo tempo em que lhes proporcionam a reconstrução do que já foi aprendido. BARBOSA e HORN. Projetos Pedagógicos na educação infantil. Porto Alegre: Artmed, 2008, p. 35."
+   }
+  ],
+  "statement": "Com base no trecho citado, é correto afirmar que o trabalho com projetos",
+  "options": [
+   "enfatiza as experiências motoras e sensoriais, apresentadas na teoria de Montessori, possibilitando que as crianças aprendam sozinha e se desenvolvam naturalmente a partir do seu ambiente.",
+   "corrobora a teoria de Vygotsky, que considera o meio social como preponderante no desenvolvimento cognitivo dos sujeitos: as crianças aprendem ao interagirem com o meio e com outros seres.",
+   "possibilita a organização das atividades, de acordo com os centros de interesse descritos por Decroly, a partir de conteúdos divididos por matérias.",
+   "baseia-se nas ideias de Dewey, pautando-se na premissa que a assimilação de conhecimentos ocorre de forma linear e formal, mediante a qual o aluno aprende o que o professor transmite.",
+   "está pautado na teoria de Freinet dos estágios de desenvolvimento no processo de aprendizagem, mediante os quais os alunos aprendem os conteúdos para se relacionarem com o meio por etapas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm001_-_professor_de_educacao_infantil_e_ensino_fundamental_i_cnm001_tipo_1_-_15.01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp2022_gabarito_definitivo-edital-2.pdf"
+ },
+ {
+  "id": "smespprofessorinfantil-2023-39",
+  "exam": "smespprofessorinfantil",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor de Educação Infantil e Ensino Fundamental I",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "alfabetizacao-letramento"
+  ],
+  "support": [
+   {
+    "text": "Ensinamos as crianças a traçar as letras e a formar palavras com elas, mas não ensinamos a linguagem escrita."
+   },
+   {
+    "text": "Essa visão crítica de Lev Vygotsky sobre o processo inicial de aquisição da escrita permanece atual, uma vez que ainda há equívocos no modo como, em geral, é apresentada a escrita para as crianças: mais focando em um ensino do mecanismo do que na utilização racional, funcional e social da escrita."
+   },
+   {
+    "text": "Adaptado de FARIA & MELLO (orgs.). Linguagens infantis: outras formas de leitura. Campinas, SP: Autores Associados, 2009."
+   }
+  ],
+  "statement": "Assinale a opção que descreve corretamente a perspectiva da educadora Suely Amaral Mello a respeito do processo de aquisição da escrita na Educação Infantil.",
+  "options": [
+   "A aprendizagem da lecto-escritura deve ser entendida como construção de um conhecimento específico a respeito da função e do valor desse objeto cultural que é a língua escrita.",
+   "A escrita produzida pelas crianças é parte de seu esquema de assimilação da aprendizagem, isto é, conforme o seu desenvolvimento manifestado pela linguagem oral.",
+   "No processo de alfabetização e letramento, o professor deve se configurar como um modelo, ou seja, um professor-leitor, um incentivador da leitura/escrita para as crianças.",
+   "A alfabetização e o letramento devem acontecer simultaneamente desde a Educação Infantil e durante todo o processo de aprendizagem da língua escrita.",
+   "Atividades de expressão, como o desenho e a brincadeira de faz-de-conta, constituem as bases para a aquisição da escrita como um instrumento cultural complexo."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm001_-_professor_de_educacao_infantil_e_ensino_fundamental_i_cnm001_tipo_1_-_15.01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/smesp2022_gabarito_definitivo-edital-2.pdf"
+ },
+ {
   "id": "smespprofessorinfantil-2023-41",
   "exam": "smespprofessorinfantil",
   "year": 2023,
