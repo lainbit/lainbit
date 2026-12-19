@@ -49,6 +49,7 @@ library
                       Lainbit.Outline
                       Lainbit.Paper
                       Lainbit.Parts
+                      Lainbit.Picture
                       Lainbit.Progress
                       Lainbit.Properties
                       Lainbit.Questions

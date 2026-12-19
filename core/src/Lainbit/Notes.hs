@@ -33,6 +33,7 @@ import Lainbit.Outline
   , renameLinks
   , withoutProperties
   )
+import Lainbit.Picture qualified as Picture
 import Lainbit.Properties (Properties)
 
 type PageName = Text
@@ -72,7 +73,7 @@ preview page =
     [] -> ""
     text : _ -> T.takeWhile (/= '\n') text
   where
-    readable text = not (T.null text || "```" `T.isPrefixOf` text)
+    readable text = not (T.null text || "```" `T.isPrefixOf` text || isJust (Picture.fromText text))
 
 links :: Page -> [PageName]
 links page = Map.elems (Map.fromList [(nameKey name, name) | b <- page.blocks, name <- pageLinks b.text])

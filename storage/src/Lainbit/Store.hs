@@ -15,6 +15,8 @@ module Lainbit.Store
   , saveExam
   , loadAnswers
   , saveAnswers
+  , pictureNames
+  , picturePath
   ) where
 
 import Control.Concurrent.MVar (MVar, newMVar, withMVar)
@@ -26,6 +28,7 @@ import Data.Char (chr, digitToInt, isAlphaNum, isHexDigit, ord)
 import Data.List (find, sortOn)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe)
+import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Text.Encoding (decodeUtf8With, encodeUtf8)
 import Data.Text.Encoding.Error (lenientDecode)
@@ -38,7 +41,7 @@ import Lainbit.Progress (Progress, emptyProgress)
 import Lainbit.Questions (Answers)
 import Numeric (showHex)
 import System.Directory (createDirectoryIfMissing, doesFileExist, listDirectory, renameFile)
-import System.FilePath (dropExtension, takeExtension, takeFileName, (<.>), (</>))
+import System.FilePath (dropExtension, takeDirectory, takeExtension, takeFileName, (<.>), (</>))
 
 data Store = Store
   { root :: FilePath
@@ -47,7 +50,7 @@ data Store = Store
 
 openStore :: FilePath -> IO Store
 openStore path = do
-  mapM_ (createDirectoryIfMissing True . (path </>)) ["pages", "journals", "trash"]
+  mapM_ (createDirectoryIfMissing True . (path </>)) ["pages", "journals", "trash", "pictures"]
   Store path <$> newMVar ()
 
 exclusively :: Store -> IO a -> IO a
@@ -153,6 +156,14 @@ saveAnswers store = writeAtomically (answersPath store) . LBS.toStrict . encode
 
 answersPath :: Store -> FilePath
 answersPath store = store.root </> "answers.json"
+
+pictureNames :: Store -> IO [Text]
+pictureNames store = do
+  files <- listDirectory (takeDirectory (picturePath store ""))
+  pure [T.pack (dropExtension file) | file <- files, takeExtension file == ".webp"]
+
+picturePath :: Store -> Text -> FilePath
+picturePath store name = store.root </> "pictures" </> T.unpack name <.> "webp"
 
 salvaged :: FromJSON a => a -> FilePath -> IO a
 salvaged usual path = do

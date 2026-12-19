@@ -19,6 +19,7 @@ module Lainbit.Format
   , frame
   , codeFrame
   , isCode
+  , isWidget
   , codeBlock
   ) where
 
@@ -30,6 +31,7 @@ import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Moment qualified as Moment
+import Lainbit.Picture qualified as Picture
 import Text.Read (readMaybe)
 
 data Kind
@@ -201,6 +203,9 @@ codeFrame source = do
 
 isCode :: Text -> Bool
 isCode = isJust . codeFrame
+
+isWidget :: Text -> Bool
+isWidget source = isCode source || isJust (Picture.fromText source)
 
 codeBlock :: Text -> Text
 codeBlock language = fence <> language <> "\n\n" <> fence

@@ -3,6 +3,7 @@ module Lainbit.Completion
   , Match (..)
   , Item (..)
   , Insertion (..)
+  , Lens (..)
   , detect
   , items
   , accept
@@ -25,7 +26,10 @@ data Match = Match
   }
   deriving stock (Show, Eq)
 
-data Insertion = Insert Text Int | TurnInto Kind | NewPage | Quiz
+data Lens = Album | Camera
+  deriving stock (Show, Eq, Enum, Bounded)
+
+data Insertion = Insert Text Int | TurnInto Kind | NewPage | Quiz | Shoot Lens
   deriving stock (Show, Eq)
 
 data Item = Item
@@ -75,6 +79,8 @@ commands today =
   , Item "Link" "ligar a outra página" (Insert "[[" 0)
   , Item "Fórmula" "LaTeX na linha" (Insert "$$" 1)
   , Item "Fórmula em destaque" "LaTeX em bloco" (Insert "$$$$" 2)
+  , Item "Imagem" "foto do celular" (Shoot Album)
+  , Item "Foto do caderno" "abre a câmera" (Shoot Camera)
   , Item "Divisória" "---" (Insert "---" 0)
   , Item "Hoje" "link para o diário" (pageLink today)
   , code "Haskell" "haskell"
@@ -96,6 +102,7 @@ accept match insertion source = case insertion of
      in (turned, T.length turned - T.length after)
   NewPage -> (before <> after, match.from)
   Quiz -> (before <> after, match.from)
+  Shoot _ -> (before <> after, match.from)
   where
     before = T.take match.from source
     after = T.drop match.to source

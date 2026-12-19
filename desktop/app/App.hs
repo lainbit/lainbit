@@ -174,5 +174,6 @@ perform app effects = do
     CreatePage -> do
       act app Session.createLinked
       greet app
+    Capture _ _ -> pure ()
     Save _ -> pure ()
   unless (null effects) requestFrame

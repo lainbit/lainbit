@@ -4,6 +4,7 @@ import Data.Foldable (forM_)
 import Data.Maybe (isJust, listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
+import Lainbit.Completion (Lens (Camera))
 import Lainbit.Document (Caret (..), Doc, Place (..))
 import Lainbit.Document qualified as Document
 import Lainbit.Editor
@@ -26,6 +27,8 @@ import Lainbit.Moment (Moment (..))
 import Lainbit.Moment qualified as Moment
 import Lainbit.Numbered (shownAt)
 import Lainbit.Outline (Block (Block), normalize)
+import Lainbit.Picture (Picture (..))
+import Lainbit.Picture qualified as Picture
 import Lainbit.Rich qualified as Rich
 import Lainbit.Search (finds)
 import Lainbit.Table qualified as Table
@@ -90,6 +93,38 @@ spec = do
           (waiting, effects) = update (Choose 0) asking
       effects `shouldBe` [CreatePage]
       contents (fst (update (LinkCreatedPage "Cálculo") waiting)) `shouldBe` [Block 0 "[[Cálculo]]"]
+
+    it "a picture takes the place of an empty line, or comes after a written one" $ do
+      contents (run [Attach (Just 0) snapshot] [Block 0 "", Block 0 "fim"])
+        `shouldBe` [Block 0 snapshot, Block 0 "fim"]
+      contents (run [Attach (Just 0) snapshot] [Block 0 "tema", Block 0 "fim"])
+        `shouldBe` [Block 0 "tema", Block 0 snapshot, Block 0 "fim"]
+      contents (run [Attach Nothing snapshot] [Block 0 "tema", Block 0 "fim"])
+        `shouldBe` [Block 0 "tema", Block 0 "fim", Block 0 snapshot]
+
+    it "only who can take pictures is offered to" $ do
+      let typed = Type "/foto" 5
+          capable = (open "hoje" [] []) {captures = True}
+          asking = foldl' (\model msg -> fst (update msg model)) capable [Focus 0 0, typed]
+          (shot, effects) = update (Choose 1) asking
+      length (Editor.choices (run [Focus 0 0, typed] [Block 0 ""])) `shouldBe` 0
+      length (Editor.choices asking) `shouldBe` 2
+      effects `shouldBe` [Save [Block 0 ""], Capture Camera 0]
+      contents shot `shouldBe` [Block 0 ""]
+
+    it "the caption of a picture is written as one step" $ do
+      let captioned = [Caption 0 "a", Caption 0 "a [b]\n"]
+      contents (run captioned [Block 0 snapshot]) `shouldBe` [Block 0 "![a [b) ](picture:a1)"]
+      contents (run (captioned <> [Undo]) [Block 0 snapshot]) `shouldBe` [Block 0 snapshot]
+      contents (run [Caption 0 "a"] [Block 0 "texto"]) `shouldBe` [Block 0 "texto"]
+
+    it "nothing is written over a picture" $ do
+      contents (run [Focus 1 0, JoinAbove] [Block 0 snapshot, Block 0 "texto"])
+        `shouldBe` [Block 0 snapshot, Block 0 "texto"]
+      contents (run [Focus 1 0, JoinAbove] [Block 0 snapshot, Block 0 ""]) `shouldBe` [Block 0 snapshot]
+      contents (run [Focus 0 0, Apply Bold (Range 0 0)] [Block 0 snapshot])
+        `shouldBe` [Block 0 snapshot, Block 0 "****"]
+      contents (run [Clear 0] [Block 0 snapshot]) `shouldBe` [Block 0 ""]
 
     it "bold wraps the selection" $
       contents (run [Focus 0 0, Apply Bold (Range 0 2)] [Block 0 "hi"]) `shouldBe` [Block 0 "**hi**"]
@@ -197,6 +232,16 @@ spec = do
       body (marked <> "a ideia") `shouldBe` "a ideia"
       kindOf "[site](https://youtu.be/abc?t=65) a" `shouldBe` Paragraph
 
+  describe "Picture" $ do
+    it "is a whole line" $ do
+      Picture.fromText " ![folha 2](picture:a1) " `shouldBe` Just (Picture "picture:a1" "folha 2")
+      Picture.fromText "![](https://a.b/c.png)" `shouldBe` Just (Picture "https://a.b/c.png" "")
+      map
+        Picture.fromText
+        ["veja ![](picture:a1)", "![]()", "![a]b](picture:a1)", "[a](picture:a1)", "![](a b)"]
+        `shouldBe` replicate 5 Nothing
+    it "is written as it was read" $
+      fmap Picture.toText (Picture.fromText "![x](picture:a1)") `shouldBe` Just "![x](picture:a1)"
   describe "Moment" $ do
     let lecture = Moment "abc"
         stamped at = Stamp "Laços" (lecture at)
@@ -303,9 +348,15 @@ someMsg =
     , Nest <$> elements [-1, 1]
     , Move <$> elements [-1, 1]
     , Choose <$> choose (0, 3)
+    , Attach <$> oneof [pure Nothing, Just <$> someKey] <*> pure snapshot
+    , Caption <$> someKey <*> someText
+    , Clear <$> someKey
     , elements
         [JoinAbove, Unstyle, GoUp, GoDown, WriteAtEnd, SelectAll, Duplicate, Cut, Erase, Undo, Redo]
     ]
+
+snapshot :: Text
+snapshot = "![](picture:a1)"
 
 someKey :: Gen Int
 someKey = choose (0, 8)

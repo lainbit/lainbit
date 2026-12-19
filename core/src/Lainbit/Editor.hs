@@ -24,13 +24,14 @@ module Lainbit.Editor
   , screen
   ) where
 
+import Control.Applicative ((<|>))
 import Data.List (find, mapAccumL)
 import Data.Maybe (fromMaybe, isJust, listToMaybe)
 import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Completion (Insertion (NewPage), Item (..), Match)
+import Lainbit.Completion (Insertion (NewPage, Shoot), Item (..), Lens, Match)
 import Lainbit.Completion qualified as Completion
 import Lainbit.Document (Caret (..), Doc (..), Edit (..), Place, Row (..), Span)
 import Lainbit.Document qualified as Document
@@ -43,6 +44,8 @@ import Lainbit.Markup (Token, tokenize)
 import Lainbit.Moment (Moment)
 import Lainbit.Numbered qualified as Numbered
 import Lainbit.Outline (Block (..))
+import Lainbit.Picture (Picture (..))
+import Lainbit.Picture qualified as Picture
 import Lainbit.Properties (Properties)
 
 data Model = Model
@@ -56,6 +59,7 @@ data Model = Model
   , awaiting :: Maybe Awaiting
   , today :: Text
   , pages :: [Text]
+  , captures :: Bool
   }
   deriving stock (Show, Eq)
 
@@ -97,6 +101,9 @@ data Msg
   | Stamp Text Moment
   | Apply Style Range
   | InsertCode Text
+  | Attach (Maybe Int) Text
+  | Caption Int Text
+  | Clear Int
   | TurnInto Int Kind
   | ToggleTask Int
   | ToggleFold Int
@@ -126,6 +133,7 @@ data Effect
   = Save [Block]
   | CopyText Text
   | CreatePage
+  | Capture Lens Int
   deriving stock (Show, Eq)
 
 open :: Text -> [Text] -> [Block] -> Model
@@ -141,6 +149,7 @@ open today pages blocks =
     , awaiting = Nothing
     , today = today
     , pages = pages
+    , captures = False
     }
 
 document :: Model -> Doc
@@ -170,8 +179,12 @@ visible model = doc {rows = Document.visibleRows model.folded doc}
 
 choices :: Model -> [Item]
 choices model = case model.menu of
-  Just shown -> Completion.items model.today model.pages shown.match
+  Just shown -> filter (offered . (.insertion)) (Completion.items model.today model.pages shown.match)
   Nothing -> []
+  where
+    offered = \case
+      Shoot _ -> model.captures
+      _ -> True
 
 selectedSpan :: Model -> Maybe Span
 selectedSpan model = do
@@ -191,7 +204,7 @@ update msg model = case msg of
   Type new at -> onFocused (typed new at)
   Paste source -> onFocused $ \r -> edited (Document.paste r.rowId (Document.fromPlain source) doc) model
   Break range -> onFocused (broken range)
-  JoinAbove -> onFocused $ \r -> edited (Document.mergeUp r.rowId doc) model
+  JoinAbove -> onFocused joinedAbove
   Unstyle -> onFocused $ \r ->
     let plain = if Format.isCode r.text then "" else Format.body r.text
      in apply (Edit (Document.setText r.rowId plain doc) (Caret r.rowId 0)) model
@@ -203,6 +216,12 @@ update msg model = case msg of
   Stamp title moment -> apply (Document.stamp title moment ((.row) <$> model.focus) doc) model
   Apply style range -> styled style range
   InsertCode language -> insertCode (Format.codeBlock language)
+  Attach key block -> attached (key >>= (`Document.rowAt` doc)) block
+  Caption key caption -> captioned key (Picture.tidy caption)
+  Clear key
+    | isJust (Document.rowAt key doc) ->
+        apply (Edit (Document.setText key "" doc) (Caret key 0)) model
+    | otherwise -> still model
   TurnInto key kind -> retext key (Format.turnInto kind)
   ToggleTask key -> retext key Format.flipTask
   ToggleFold key
@@ -257,18 +276,44 @@ update msg model = case msg of
           formatted = if code then raw else Format.autoformat raw
           offset = T.length shape.opening + at + T.length formatted - T.length raw
           changed = Document.setText r.rowId formatted doc
-          sameGroup = model.typingIn == Just r.rowId
-          remember = if sameGroup then History.replaceCurrent else History.record
           suggestion = if code then Nothing else Completion.detect formatted offset
           written =
-            model
-              { history = remember changed model.history
-              , typingIn = Just r.rowId
-              , focus = Just (Caret r.rowId offset)
+            (typingOn r.rowId changed)
+              { focus = Just (Caret r.rowId offset)
               , menu = fmap (`Menu` 0) suggestion
               }
           reshaped = T.length (Format.frame formatted).opening /= T.length shape.opening
        in (if reshaped then moveTo (Caret r.rowId offset) written else written, [save changed])
+
+    typingOn :: Int -> Doc -> Model
+    typingOn key changed = model {history = remember changed model.history, typingIn = Just key}
+      where
+        remember = if model.typingIn == Just key then History.replaceCurrent else History.record
+
+    joinedAbove :: Row -> Step
+    joinedAbove r = case listToMaybe (reverse (takeWhile ((/= r.rowId) . (.rowId)) doc.rows)) of
+      Just above
+        | Format.isWidget above.text
+        , not (T.null r.text) ->
+            still (moveTo (Caret above.rowId 0) model)
+      _ -> edited (Document.mergeUp r.rowId doc) model
+
+    attached :: Maybe Row -> Text -> Step
+    attached wanted block = case wanted <|> lastRow of
+      Just r
+        | T.null (T.strip (Format.body r.text)) ->
+            apply (Edit (Document.setText r.rowId block doc) (Caret r.rowId 0)) model
+        | otherwise -> apply (Document.insertAfter r.rowId block doc) model
+      Nothing -> apply (Document.append block doc) model
+
+    captioned :: Int -> Text -> Step
+    captioned key caption = fromMaybe (still model) $ do
+      picture <- Picture.fromText . (.text) =<< Document.rowAt key doc
+      let changed = Document.setText key (Picture.toText picture {caption}) doc
+      pure
+        ( (typingOn key changed) {focus = Just (Caret key 0), menu = Nothing, selection = Nothing}
+        , [save changed]
+        )
 
     broken :: Range -> Row -> Step
     broken range r
@@ -302,7 +347,7 @@ update msg model = case msg of
     styled :: Style -> Range -> Step
     styled style range = case focusedRow model of
       Just r
-        | not (Format.isCode r.text) ->
+        | not (Format.isWidget r.text) ->
             let shift = T.length (Format.frame r.text).opening
              in restyle doc r.rowId r.text (shift + range.start) (shift + range.end)
         | otherwise -> onBlank (Document.insertAfter r.rowId "" doc)
@@ -346,6 +391,7 @@ update msg model = case msg of
         Completion.Quiz ->
           edited (Document.quiz r.rowId (fst (Completion.accept shown.match item.insertion r.text)) doc) model
         NewPage -> (model {menu = Nothing, awaiting = Just (Awaiting r.rowId shown.match)}, [CreatePage])
+        Shoot lens -> (<> [Capture lens r.rowId]) <$> accepted shown.match item.insertion r
         insertion -> accepted shown.match insertion r
 
     linkPage :: Text -> Step
@@ -475,6 +521,7 @@ data Line = Line
 data Content
   = Prose [Token]
   | Code Text Text
+  | Figure Picture
   | Divider
   deriving stock (Show, Eq)
 
@@ -526,6 +573,7 @@ screen model =
     contentOf :: Text -> Content
     contentOf source
       | Just shape <- Format.codeFrame source = Code (T.strip (T.drop 3 shape.opening)) shape.value
+      | Just picture <- Picture.fromText source = Figure picture
       | source == "---" = Divider
       | otherwise = Prose (tokenize (Format.body source))
 
