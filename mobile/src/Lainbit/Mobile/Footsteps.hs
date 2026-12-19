@@ -96,6 +96,7 @@ beginning = \case
   OnJournal -> Journal
   OnPages -> Library
   OnCourse -> Course
+  OnExam -> Vestibular Today
 
 bundled :: FromJSON a => Device -> Text -> IO (Maybe a)
 bundled device path = decodeStrict <$> device.asset path

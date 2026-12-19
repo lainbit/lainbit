@@ -288,11 +288,12 @@ section settings = \case
   Diary ->
     [ setting "Abrir o app em" (Just "A primeira tela quando você abre o lainbit.") $
         segmented
-          3
+          2
           settings.start
           (\start -> settings {start})
           [ (OnJournal, "Diário")
           , (OnPages, "Páginas")
+          , (OnExam, "Prova")
           , (OnCourse, "Computação")
           ]
     , switch

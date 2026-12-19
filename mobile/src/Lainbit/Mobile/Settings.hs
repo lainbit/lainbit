@@ -36,7 +36,7 @@ data Corners = Round | Soft | Square
 data Bullets = Hidden | Dots | Dashes
   deriving stock (Show, Read, Eq, Enum, Bounded)
 
-data Start = OnJournal | OnPages | OnCourse
+data Start = OnJournal | OnPages | OnCourse | OnExam
   deriving stock (Show, Read, Eq, Enum, Bounded)
 
 data Settings = Settings
