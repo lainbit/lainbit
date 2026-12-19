@@ -28,6 +28,7 @@ import Lainbit.Essay (Skill, Theme)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Admission (Admission, unlisted)
 import Lainbit.Mobile.Admission qualified as Admission
+import Lainbit.Mobile.Album (Album, Shot)
 import Lainbit.Mobile.Atlas (Chart, chart)
 import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
@@ -47,6 +48,7 @@ import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Mobile.Theater (Theater, seated)
 import Lainbit.Mobile.Theater qualified as Theater
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
+import Lainbit.Picture (Picture)
 import Lainbit.Progress (Mark (..), Progress (..))
 import Lainbit.Properties qualified as Properties
 import Lainbit.Roadmap (Course, Slug, Topic (..), Track (..))
@@ -106,6 +108,7 @@ data Choice
   | Customization Section
   | DeckChoice Contact
   | ExamMenu ExamChoice Contact
+  | Enlarged Picture
   deriving stock (Show, Eq)
 
 data ExamChoice
@@ -142,6 +145,8 @@ data Model = Model
   , concluded :: Maybe Topic
   , hour :: Int
   , notebook :: Notebook
+  , album :: Album
+  , shot :: Maybe Shot
   , monthsBack :: Int
   , earlier :: Int
   , gusts :: Int
@@ -216,6 +221,8 @@ data Msg
   | Screening Theater.Step
   | Write PageName [Editor.Msg]
   | Typing PageName Text Int
+  | Snap PageName (Maybe PageName)
+  | Pictured FilePath
   | Picked Int Int
   | Rest
   | TurnMonth Int
@@ -256,6 +263,8 @@ open window store today progress =
     , concluded = Nothing
     , hour = 12
     , notebook = Notebook.empty (nameOf today)
+    , album = Map.empty
+    , shot = Nothing
     , monthsBack = 0
     , earlier = 5
     , gusts = 0

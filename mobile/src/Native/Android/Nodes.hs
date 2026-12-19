@@ -133,6 +133,7 @@ destroy stage node = do
   for_ gone $ \live -> do
     cancelMotions live
     when (live.kind == Player) $ call (webView live) destroyPage
+    forgotten stage live
     forget live.view
 
 root :: Stage -> NodeId -> Jni ()

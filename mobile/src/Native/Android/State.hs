@@ -1,5 +1,7 @@
 module Native.Android.State
   ( Stage (..)
+  , Errand (..)
+  , Arrival (..)
   , Edges (..)
   , Edge (..)
   , Live (..)
@@ -42,11 +44,16 @@ data Stage = Stage
   , faces :: IORef (Map (Text, Int) (Ref Typeface))
   , pictures :: IORef (Map Text (Ref Bitmap))
   , requested :: IORef (Set Text)
-  , downloads :: Chan Text
-  , arrived :: IORef [(Text, Ref Bitmap)]
+  , errands :: Chan Errand
+  , arrived :: IORef [Arrival]
+  , wished :: IORef (Maybe FilePath)
   , player :: IORef (Maybe (Ref MediaPlayer))
   , expected :: IORef (Maybe Double)
   }
+
+data Errand = Load Text | Keep Text FilePath
+
+data Arrival = Loaded Text (Ref Bitmap) | Stored FilePath
 
 data Edge = Edge
   { thickness :: Double

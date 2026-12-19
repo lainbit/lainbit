@@ -21,6 +21,7 @@ import Lainbit.Mobile.Tokens hiding (line)
 import Lainbit.Mobile.Tokens qualified as Tokens
 import Lainbit.Mobile.Writing.Block
 import Lainbit.Mobile.Writing.CardTag (cardTag)
+import Lainbit.Mobile.Writing.Figure (figure)
 import Lainbit.Mobile.Writing.Lettering
 import Lainbit.Mobile.Writing.Marks (marks)
 import Lainbit.Mobile.Writing.Table (table)
@@ -30,7 +31,10 @@ import Native.Runtime (Window (..))
 import Native.View
 
 outline :: Model -> PageName -> Maybe Double -> View Model.Msg
-outline model page room =
+outline = lined False
+
+lined :: Bool -> Model -> PageName -> Maybe Double -> View Model.Msg
+lined isRead model page room =
   column
     [keyed ("outline-" <> page)]
     ( zipWith (\first -> framed . blockFor first) (True : repeat False) shown
@@ -42,7 +46,7 @@ outline model page room =
     links
       | isJournal page = accent
       | otherwise = (fst (lookOf model page)).tone
-    blockFor first line = Block {model, page, line, paint, tone, first, alone = length shown == 1}
+    blockFor first line = Block {model, page, line, paint, tone, first, alone = length shown == 1, isRead}
       where
         paint = maybe Bare paintOf line.tint
         tone = case paint of
@@ -51,7 +55,7 @@ outline model page room =
           Bare -> links
 
 reading :: Model -> PageName -> View Model.Msg
-reading model page = opened <$> outline model page Nothing
+reading model page = opened <$> lined True model page Nothing
   where
     opened = \case
       Model.Write name _ -> Model.Open name
@@ -77,7 +81,10 @@ framed block
     guided = marked && settings.guides && line.level > 0
     origin = if marked then gutter - 7 else gutter
     above = if block.first then 0 else spaceAbove settings line.kind
-    identity = keyed (if isJust line.field then "writing" else number line.key)
+    identity = keyed (if isJust line.field && not isFigure then "writing" else number line.key)
+    isFigure = case line.content of
+      Figure _ -> True
+      _ -> False
     rail level =
       column
         [ keyed ("rail-" <> number level)
@@ -107,11 +114,15 @@ framed block
             )
             inside
     inside = marks block <> [content block [grow, place Start Start]]
-    around = if isItem line.kind then max 0 (blockGap settings - 1) else blockGap settings + 4
+    around
+      | isFigure = 10
+      | isItem line.kind = max 0 (blockGap settings - 1)
+      | otherwise = blockGap settings + 4
     callout = mix block.tone bg (case block.paint of Filled _ -> wash; _ -> 0.13)
 
 content :: Block -> [Attr Model.Msg] -> View Model.Msg
 content block placing = case (line.content, line.field) of
+  (Figure picture, _) -> figure block picture placing
   (Prose _, _) | Just found <- Table.fromText line.source -> table (textSize settings) room block.tone found attrs
   (_, Just writing) -> editing block writing (attrs <> dressed block)
   (Code _ source, _) ->

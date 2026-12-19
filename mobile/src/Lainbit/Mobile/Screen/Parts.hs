@@ -154,28 +154,32 @@ goal setting model topic name = case setting of
             ]
       | otherwise = label ([keyed "state", ink muted] <> body 400 14) "Anotar"
     writing = Jot topic name
+    snapping = jotTool True "camera" "Foto do caderno" (Snap page (Just topic.title))
     note =
       column
         [keyed "note", margin 6 (-gutter) 18 16]
         ( if isJust written
             then
               [ outline model page Nothing
-              , column
-                  [keyed "tools", hug, margin 4 0 0 12]
-                  [jotTool [label ([keyed "text", ink muted] <> captionText) "Escrever"] writing]
+              , row
+                  [keyed "tools", hug, margin 4 0 0 12, gap 2]
+                  [jotTool True "pencil" "Escrever" writing, snapping]
               ]
             else
               [ label
                   ([keyed "unwritten", ink muted, least 40, padding 4 gutter 4 gutter, onTap writing] <> copyText)
                   "Escreva aqui"
+              , row [keyed "tools", hug, margin 4 0 0 12] [snapping]
               ]
         )
 
-jotTool :: [View Msg] -> Msg -> View Msg
-jotTool caption writing =
+jotTool :: Bool -> Text -> Text -> Msg -> View Msg
+jotTool isWorded shape title msg =
   row
-    [keyed "write", hug, pad 8, corner radius.control, gap 6, onTap writing]
-    (icon "pencil" 18 muted [keyed "pencil"] : caption)
+    [keyed shape, hug, pad 8, corner radius.control, gap 6, onTap msg]
+    ( icon shape 18 muted [keyed "icon"]
+        : [label ([keyed "text", ink muted] <> captionText) title | isWorded]
+    )
 
 lecture :: Place -> Model -> Topic -> Lesson -> View Msg
 lecture setting model topic lesson =

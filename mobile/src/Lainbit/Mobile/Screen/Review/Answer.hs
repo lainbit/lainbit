@@ -16,8 +16,10 @@ import Lainbit.Mobile.Screen.Review.Grade (GradeLook (..), gradeLook, wait)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (isWritten, reading)
+import Lainbit.Mobile.Writing.Figure (sheet)
 import Lainbit.Notes (Card (..))
 import Lainbit.Outline (Block (..))
+import Lainbit.Picture qualified as Picture
 import Lainbit.Progress (Progress (..))
 import Lainbit.Roadmap (Topic (..))
 import Lainbit.Srs (CardState (..), Grade (..))
@@ -74,7 +76,11 @@ solved model card =
     told = maybe id (const (drop 1)) (filledFront card) card.back
     lapses = maybe 0 (.lapses) (Map.lookup card.cardId model.progress.cards)
     links = (fst (lookOf model card.page)).tone
-    written block =
+    written block
+      | Just picture <- Picture.fromText block.text =
+          sheet model picture [padding 10 0 10 (fromIntegral block.indent * 26)]
+      | otherwise = worded block
+    worded block =
       rich
         ( [ ink foreground
           , padding 7 0 7 (fromIntegral block.indent * 26)
@@ -95,6 +101,9 @@ recollected model topic
               ([ink (legible (toneOf topic.track).tone), onTap (Go (Discipline topic.slug))] <> plainText)
               "Conferir nas aulas"
           ]
+      , label
+          ([keyed "notebook", ink muted, margin 12 0 0 0] <> copyText)
+          "Escreveu no caderno? Anexe uma foto da folha nas notas do assunto com /foto e ela aparece aqui na próxima vez."
       ]
   | otherwise =
       [column [keyed "notes", margin 0 (-gutter) 0 (hanging - gutter), gap 12] (concat pages)]

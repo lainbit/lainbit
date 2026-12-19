@@ -12,11 +12,13 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Clock (getCurrentTime)
 import Lainbit.Calendar (nameOf)
+import Lainbit.Completion (Lens (..))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (..))
 import Lainbit.Essay qualified as Essay
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Admission (applied, decided, relisted)
+import Lainbit.Mobile.Album (Shot (..), sourceAt)
 import Lainbit.Mobile.Atlas (chart)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
@@ -56,6 +58,8 @@ import Lainbit.Notes
   , sameName
   )
 import Lainbit.Outline (Block (..))
+import Lainbit.Picture (Picture (..))
+import Lainbit.Picture qualified as Picture
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Progress qualified as Progress
 import Lainbit.Properties qualified as Properties
@@ -65,7 +69,11 @@ import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..))
 import Lainbit.Store (exclusively, loadPages, trashPage, validName)
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
-import Native.Runtime (Device (browse, copy, play, steer), Steering (..), Window (..))
+import Native.Runtime
+  ( Device (browse, copy, pick, play, snap, steer)
+  , Steering (..)
+  , Window (..)
+  )
 import Native.View (Playback (Ended, Playing))
 
 retreating :: Model -> Maybe Msg
@@ -290,18 +298,21 @@ update device msg model = case msg of
   Jot topic item -> do
     named <- settled model
     let page = itemPage topic item
-        owned name blocks now
-          | any (sameName name . (.name)) now.pages = pure now
-          | otherwise = record now name blocks
-    owned topic.title [] named
-      >>= owned page [nestedIn topic.title]
-      >>= write page [Editor.WriteAtEnd]
+    housed (Just topic.title) page named >>= write page [Editor.WriteAtEnd]
   Write name msgs
     | isJust model.naming -> do
         named <- settled model
         write (nameAfter name model named) msgs named
     | otherwise -> write name msgs model
   Typing name content at -> write name (Notebook.typing (Notebook.sheet name model.notebook) content at) model
+  Snap page holder -> settled model >>= shooting device Camera page Nothing holder
+  Pictured path -> case model.shot of
+    Just taken | taken.path == path -> do
+      let album = Map.insert taken.source path model.album
+          picture = Picture {source = taken.source, caption = ""}
+      housed taken.holder taken.page model {album, shot = Nothing}
+        >>= write taken.page [Editor.Attach taken.spot (Picture.toText picture)]
+    _ -> pure model
   Picked start end -> pure model {notebook = Notebook.picked start end model.notebook}
   Rest -> do
     named <- settled model
@@ -396,6 +407,7 @@ update device msg model = case msg of
         }
   where
     again = update device
+    write = writing device
     anchored topic = case currentSlice model topic of
       Just part
         | Map.notMember (topic.slug, part) model.syllabus.parts ->
@@ -541,19 +553,42 @@ rename old new model
       | page.name == old = Page {name = new, blocks = page.blocks}
       | otherwise = page
 
-write :: PageName -> [Editor.Msg] -> Model -> IO Model
-write name msgs model = foldM perform model {notebook} (settling effects)
+housed :: Maybe PageName -> PageName -> Model -> IO Model
+housed holder page model = case holder of
+  Nothing -> pure model
+  Just above -> owned above [] model >>= owned page [nestedIn above]
+  where
+    owned name blocks now
+      | any (sameName name . (.name)) now.pages = pure now
+      | otherwise = record now name blocks
+
+shooting :: Device -> Lens -> PageName -> Maybe Int -> Maybe PageName -> Model -> IO Model
+shooting device lens page spot holder model = case model.store of
+  Nothing -> pure model
+  Just store -> do
+    (source, path) <- sourceAt store <$> getCurrentTime
+    case lens of
+      Album -> device.pick path
+      Camera -> device.snap path
+    pure model {shot = Just Shot {page, spot, holder, source, path}}
+
+writing :: Device -> PageName -> [Editor.Msg] -> Model -> IO Model
+writing device name msgs model = foldM perform model {notebook} (settling effects)
   where
     (notebook, effects) = Notebook.tell name msgs model.notebook
     settling done =
       take 1 [effect | effect@(Editor.Save _) <- reverse done]
-        <> [effect | effect@Editor.CreatePage <- done]
+        <> filter (not . isSave) done
+    isSave = \case
+      Editor.Save _ -> True
+      _ -> False
     perform now = \case
       Editor.Save blocks -> record now name blocks
       Editor.CopyText _ -> pure now
+      Editor.Capture lens spot -> shooting device lens name (Just spot) Nothing now
       Editor.CreatePage -> do
         let created = Tree.untitled (map pageInfo now.pages)
-        record now created [] >>= write name [Editor.LinkCreatedPage created]
+        record now created [] >>= writing device name [Editor.LinkCreatedPage created]
 
 record :: Model -> PageName -> [Block] -> IO Model
 record model name blocks = case model.store of

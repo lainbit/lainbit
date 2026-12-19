@@ -67,6 +67,7 @@ module Native.View
   , alpha
   , turned
   , contain
+  , uncropped
   , centered
   , numeric
   , rightward
@@ -255,6 +256,7 @@ data Prop
   | Alpha Double
   | Turned Double
   | Contain
+  | Uncropped Double
   | Centered
   | Numeric
   | Trailing
@@ -303,6 +305,7 @@ data PropKey
   | KAlpha
   | KTurned
   | KContain
+  | KUncropped
   | KCentered
   | KNumeric
   | KTrailing
@@ -353,6 +356,7 @@ propKey = \case
   Alpha _ -> KAlpha
   Turned _ -> KTurned
   Contain -> KContain
+  Uncropped _ -> KUncropped
   Centered -> KCentered
   Numeric -> KNumeric
   Trailing -> KTrailing
@@ -547,6 +551,9 @@ hug = AProp (Width Hugging)
 limit, least :: Double -> Attr msg
 limit = AProp . Limit
 least = AProp . Least
+
+uncropped :: Double -> Attr msg
+uncropped = AProp . Uncropped
 
 unclip, single :: Attr msg
 unclip = AProp Unclip

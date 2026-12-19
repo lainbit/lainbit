@@ -1,11 +1,17 @@
 package lainbit;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.content.res.Configuration;
+import android.graphics.Bitmap;
+import android.graphics.ImageDecoder;
 import android.graphics.Insets;
+import android.net.Uri;
 import android.os.Bundle;
+import android.provider.MediaStore;
 import android.text.Editable;
 import android.text.TextWatcher;
+import android.util.Size;
 import android.view.KeyEvent;
 import android.view.MotionEvent;
 import android.view.View;
@@ -18,12 +24,21 @@ import android.webkit.WebChromeClient;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.window.OnBackInvokedDispatcher;
+import androidx.core.content.FileProvider;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.OutputStream;
 
 public final class MainActivity
         extends Activity implements View.OnClickListener, View.OnLayoutChangeListener, Runnable {
     static {
         System.loadLibrary("lainbit");
     }
+
+    private static final int PICKING = 1;
+    private static final int TAKING = 2;
+    private static final int QUALITY = 84;
 
     private long session;
 
@@ -51,6 +66,8 @@ public final class MainActivity
     native void laid(long session, int view, int width, int height);
 
     native void followed(long session, int view, int seconds, int phase);
+
+    native void chosen(long session, String address);
 
     native void wake(long session);
 
@@ -122,6 +139,49 @@ public final class MainActivity
 
     void follow(int view, int seconds, int phase) {
         followed(session, view, seconds, phase);
+    }
+
+    void pickPicture() {
+        startActivityForResult(new Intent(MediaStore.ACTION_PICK_IMAGES), PICKING);
+    }
+
+    void takePicture() {
+        startActivityForResult(
+                new Intent(MediaStore.ACTION_IMAGE_CAPTURE).putExtra(MediaStore.EXTRA_OUTPUT, photo()),
+                TAKING);
+    }
+
+    private Uri photo() {
+        return FileProvider.getUriForFile(
+                this, getPackageName() + ".photos", new File(getCacheDir(), "photo.jpg"));
+    }
+
+    @Override
+    protected void onActivityResult(int request, int result, Intent data) {
+        super.onActivityResult(request, result, data);
+        if (result == RESULT_OK) {
+            chosen(session, (request == TAKING ? photo() : data.getData()).toString());
+        }
+    }
+
+    boolean shrink(String from, String to, int longest) {
+        ImageDecoder.Source source =
+                ImageDecoder.createSource(getContentResolver(), Uri.parse(from));
+        try (OutputStream file = new FileOutputStream(to)) {
+            return ImageDecoder
+                    .decodeBitmap(source,
+                            (decoder, info, origin) -> {
+                                Size size = info.getSize();
+                                int side = Math.max(size.getWidth(), size.getHeight());
+                                float share = Math.min(1f, (float) longest / side);
+                                decoder.setTargetSize(Math.max(1, Math.round(size.getWidth() * share)),
+                                        Math.max(1, Math.round(size.getHeight() * share)));
+                                decoder.setAllocator(ImageDecoder.ALLOCATOR_SOFTWARE);
+                            })
+                    .compress(Bitmap.CompressFormat.WEBP_LOSSY, QUALITY, file);
+        } catch (IOException problem) {
+            return false;
+        }
     }
 
     void setDaylight(boolean on) {

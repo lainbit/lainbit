@@ -6,7 +6,8 @@ module Native.Android.Picture
   , frameImage
   , resized
   , readAsset
-  , download
+  , forgotten
+  , errand
   , drain
   ) where
 
@@ -33,6 +34,7 @@ import Native.Jni
   , bytes
   , call
   , constant
+  , forget
   , framed
   , global
   , isNil
@@ -49,7 +51,7 @@ display stage keeping source live
   | keeping == Passing = do
       void (update stage live (\l -> l {wanted = Nothing, bitmap = nil}))
       openedAsset stage source >>= decoded >>= call (imageView live) setImageBitmap
-  | "http" `T.isPrefixOf` source = do
+  | isDistant source = do
       waiting <- update stage live (\l -> l {wanted = Just source})
       known <- liftIO (readIORef stage.pictures)
       case Map.lookup source known of
@@ -60,6 +62,9 @@ display stage keeping source live
   | otherwise = do
       settled <- update stage live (\l -> l {wanted = Nothing})
       asset stage source >>= wear stage settled
+
+isDistant :: Text -> Bool
+isDistant source = any (`T.isPrefixOf` source) ["http", "file:"]
 
 wear :: Stage -> Live -> Ref Bitmap -> Jni ()
 wear stage live bitmap = do
@@ -140,22 +145,47 @@ request :: Stage -> Text -> Jni ()
 request stage address = liftIO $ do
   isNew <- atomicModifyIORef' stage.requested $ \asked ->
     (Set.insert address asked, Set.notMember address asked)
-  when isNew $ writeChan stage.downloads address
+  when isNew $ writeChan stage.errands (Load address)
 
-download :: Stage -> Machine -> IO ()
-download stage vm = attached vm $ \env -> forever $ do
-  address <- readChan stage.downloads
+forgotten :: Stage -> Live -> Jni ()
+forgotten stage live = for_ live.wanted $ \address -> when ("file:" `T.isPrefixOf` address) $ do
+  others <- liftIO (readIORef stage.lives)
+  unless (any ((== Just address) . (.wanted)) others) $ do
+    liftIO (atomicModifyIORef' stage.requested (\asked -> (Set.delete address asked, ())))
+    bitmap <- liftIO . atomicModifyIORef' stage.pictures $ \known ->
+      (Map.delete address known, Map.lookup address known)
+    for_ bitmap forget
+
+errand :: Stage -> Machine -> IO ()
+errand stage vm = attached vm $ \env -> forever $ do
+  next <- readChan stage.errands
   runJni stage.cache env . framed $ do
-    link <- new url address
-    bitmap <- if isNil link then pure nil else call link openStream >>= decoded >>= kept
-    unless (isNil bitmap) $ do
-      liftIO (atomicModifyIORef' stage.arrived (\waiting -> ((address, bitmap) : waiting, ())))
+    arrival <- case next of
+      Load address -> fmap (Loaded address) <$> loaded address
+      Keep from path -> do
+        isSaved <- call stage.activity shrink from (T.pack path) longest
+        pure (if isSaved then Just (Stored path) else Nothing)
+    for_ arrival $ \found -> do
+      liftIO (atomicModifyIORef' stage.arrived (\waiting -> (found : waiting, ())))
       call stage.activity runOnUiThread (upcast stage.activity)
+  where
+    longest = 1600
 
-drain :: Stage -> Jni ()
+loaded :: Text -> Jni (Maybe (Ref Bitmap))
+loaded address = do
+  link <- new url address
+  bitmap <- if isNil link then pure nil else call link openStream >>= decoded >>= kept
+  if isNil bitmap
+    then pure Nothing
+    else Just bitmap <$ call bitmap setBitmapDensity pixelPerPoint
+  where
+    pixelPerPoint = 160
+
+drain :: Stage -> Jni [FilePath]
 drain stage = do
   arrivals <- liftIO (atomicModifyIORef' stage.arrived ([],))
-  for_ arrivals $ \(address, bitmap) -> do
+  for_ [(address, bitmap) | Loaded address bitmap <- arrivals] $ \(address, bitmap) -> do
     liftIO (modifyIORef' stage.pictures (Map.insert address bitmap))
     known <- liftIO (readIORef stage.lives)
     for_ known $ \live -> when (live.wanted == Just address) $ wear stage live bitmap
+  pure [path | Stored path <- reverse arrivals]

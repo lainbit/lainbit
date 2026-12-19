@@ -10,6 +10,7 @@ module Native.Runtime
   , retreat
   , resize
   , pulse
+  , deliver
   ) where
 
 import Control.Exception (bracket_)
@@ -43,6 +44,8 @@ data Device = Device
   , copy :: Text -> IO ()
   , play :: Text -> IO ()
   , steer :: Steering -> IO ()
+  , pick :: FilePath -> IO ()
+  , snap :: FilePath -> IO ()
   }
 
 data Steering = Resume | Halt | SeekTo Int
@@ -55,6 +58,7 @@ data App model msg = App
   , back :: model -> Maybe msg
   , resized :: Window -> msg
   , beat :: model -> Maybe msg
+  , pictured :: FilePath -> msg
   }
 
 data Platform = Platform
@@ -118,6 +122,11 @@ pulse :: Runtime -> Platform -> IO ()
 pulse (Runtime app live busy) platform = do
   now <- readIORef live
   mapM_ (step app live busy platform now) (app.beat now.model)
+
+deliver :: Runtime -> Platform -> FilePath -> IO ()
+deliver (Runtime app live busy) platform path = do
+  now <- readIORef live
+  step app live busy platform now (app.pictured path)
 
 step
   :: App model msg -> IORef (Live model msg) -> IORef Bool -> Platform -> Live model msg -> msg -> IO ()

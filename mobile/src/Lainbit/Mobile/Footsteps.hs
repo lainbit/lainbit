@@ -30,6 +30,7 @@ import Data.Time.Calendar (Day)
 import Data.Time.LocalTime (LocalTime (..), TimeOfDay (..), getZonedTime, zonedTimeToLocalTime)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Album (gathered)
 import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
@@ -69,6 +70,7 @@ load device = do
   progress <- loadProgress store
   exam <- loadExam store
   answers <- loadAnswers store
+  album <- gathered store
   shelves <- fromMaybe [] <$> bundled device "questions/index.json"
   clock <- recalled Nothing (ticking folder)
   language <- recalled idle.language (tongue folder)
@@ -84,6 +86,7 @@ load device = do
     (open device.window (Just store) today progress)
       { recent
       , exam
+      , album
       , practice = idle {shelves, answers, language, board, subject}
       , clock
       , opened = Set.fromList opened

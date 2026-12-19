@@ -142,7 +142,7 @@ tip =
     [ image [keyed "friend", width 38, height 38, contain] (drawing "bit")
     , label
         ([keyed "text", grow, ink muted] <> body 400 15 <> [leading 20.25])
-        "Toque em um item para anotar nele."
+        "Toque em um item para anotar nele. Vale texto ou foto do caderno."
     , stack
         [keyed "hide", width 38, height 38, margin 0 (-12) 0 0, onTap (Browsing HideTip)]
         [icon "close" 15 muted [keyed "close", place Middle Middle]]
@@ -155,7 +155,11 @@ notes model topic =
     ( [ row
           [keyed "header", margin 0 gutter 16 gutter, gap 12]
           [ label ([keyed "heading", ink foreground] <> headingText) "Suas notas"
-          , jotTool [] (Write topic.title [WriteAtEnd])
+          , row
+              [keyed "tools", hug, gap 2]
+              [ jotTool False "pencil" "Escrever" (Write topic.title [WriteAtEnd])
+              , jotTool False "camera" "Foto do caderno" (Snap topic.title Nothing)
+              ]
           ]
       , outline model topic.title (Just 56)
       ]

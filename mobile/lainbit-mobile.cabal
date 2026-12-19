@@ -20,6 +20,7 @@ library
     import:           shared
     hs-source-dirs:   src
     exposed-modules:  Lainbit.Mobile.Admission
+                      Lainbit.Mobile.Album
                       Lainbit.Mobile.Atlas
                       Lainbit.Mobile.Choices
                       Lainbit.Mobile.Clock
@@ -91,6 +92,7 @@ library
                       Lainbit.Mobile.Writing
                       Lainbit.Mobile.Writing.Block
                       Lainbit.Mobile.Writing.CardTag
+                      Lainbit.Mobile.Writing.Figure
                       Lainbit.Mobile.Writing.Lettering
                       Lainbit.Mobile.Writing.Marks
                       Lainbit.Mobile.Writing.Table

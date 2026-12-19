@@ -20,6 +20,7 @@ import Lainbit.Editor (Effect, Field (..), Msg (..), Range (..))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Format qualified as Format
 import Lainbit.Notes (Page (..), PageName)
+import Lainbit.Outline (Block)
 
 data Notebook = Notebook
   { today :: PageName
@@ -35,15 +36,18 @@ gather :: PageName -> [Page] -> Notebook
 gather today pages =
   Notebook
     { today
-    , sheets = Map.fromList [(page.name, Editor.open today names page.blocks) | page <- pages]
+    , sheets = Map.fromList [(page.name, opened today names page.blocks) | page <- pages]
     , front = Nothing
     , range = Range 0 0
     }
   where
     names = map (.name) pages
 
+opened :: PageName -> [PageName] -> [Block] -> Editor.Model
+opened today names blocks = (Editor.open today names blocks) {Editor.captures = True}
+
 sheet :: PageName -> Notebook -> Editor.Model
-sheet name book = fromMaybe (Editor.open book.today [] []) (Map.lookup name book.sheets)
+sheet name book = fromMaybe (opened book.today [] []) (Map.lookup name book.sheets)
 
 tell :: PageName -> [Msg] -> Notebook -> (Notebook, [Effect])
 tell name msgs book = (written {range = maybe book.range (atCaret . snd) (Editor.activeField after)}, effects)

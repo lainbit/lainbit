@@ -10,6 +10,7 @@ module Native.Android
   , selected
   , erased
   , followed
+  , chosen
   , back
   , barsChanged
   , laidOut
@@ -18,7 +19,7 @@ module Native.Android
   ) where
 
 import Control.Concurrent (ThreadId, forkOS, killThread)
-import Control.Concurrent.Chan (newChan)
+import Control.Concurrent.Chan (newChan, writeChan)
 import Control.Monad (void, when)
 import Control.Monad.IO.Class (MonadIO (..))
 import Data.Foldable (for_, traverse_)
@@ -41,6 +42,7 @@ import Native.Jni
   ( Chars (..)
   , Env
   , Jni
+  , Method
   , Raw
   , Ref (..)
   , assume
@@ -64,6 +66,7 @@ import Native.Runtime
   , Runtime
   , Steering (..)
   , Window (..)
+  , deliver
   , dispatch
   , pulse
   , resize
@@ -79,7 +82,7 @@ type JString = Raw
 data Session = Session
   { stage :: Stage
   , runtime :: Runtime
-  , downloader :: ThreadId
+  , runner :: ThreadId
   }
 
 open
@@ -98,8 +101,9 @@ open env this folder app = do
   faces <- newIORef Map.empty
   pictures <- newIORef Map.empty
   requested <- newIORef Set.empty
-  downloads <- newChan
+  errands <- newChan
   arrived <- newIORef []
+  wished <- newIORef Nothing
   player <- newIORef Nothing
   expected <- newIORef Nothing
   let stage =
@@ -113,12 +117,13 @@ open env this folder app = do
           , faces
           , pictures
           , requested
-          , downloads
+          , errands
           , arrived
+          , wished
           , player
           , expected
           }
-  downloader <- forkOS (download stage vm)
+  runner <- forkOS (errand stage vm)
   let device =
         Device
           { window
@@ -128,19 +133,22 @@ open env this folder app = do
           , copy = onStage stage env . copied stage
           , play = onStage stage env . played stage
           , steer = onStage stage env . steered stage
+          , pick = onStage stage env . picturing stage pickPicture
+          , snap = onStage stage env . picturing stage takePicture
           }
   runtime <- start (app device) (platform stage env)
-  pure Session {stage, runtime, downloader}
+  pure Session {stage, runtime, runner}
 
 close :: Env -> Session -> IO ()
 close env session = do
-  killThread session.downloader
+  killThread session.runner
   onStage stage env $ do
     lives <- liftIO (readIORef stage.lives)
     for_ lives $ \live -> cancelMotions live >> forget live.view
     liftIO (readIORef stage.faces) >>= traverse_ forget
     liftIO (readIORef stage.pictures) >>= traverse_ forget
-    liftIO (readIORef stage.arrived) >>= traverse_ (forget . snd)
+    arrivals <- liftIO (readIORef stage.arrived)
+    for_ [bitmap | Loaded _ bitmap <- arrivals] forget
     silenced stage
     forget stage.activity
   where
@@ -202,6 +210,11 @@ steered stage steering = do
       Halt -> "halt()"
       SeekTo seconds -> "seek(" <> T.pack (show seconds) <> ")"
 
+picturing :: Stage -> Method MainActivity (Jni ()) -> FilePath -> Jni ()
+picturing stage ask path = do
+  liftIO (writeIORef stage.wished (Just path))
+  call stage.activity ask
+
 expecting :: Stage -> Jni ()
 expecting stage = do
   waiting <- liftIO (readIORef stage.expected)
@@ -241,6 +254,16 @@ followed :: Env -> Session -> Int32 -> Int32 -> Int32 -> IO ()
 followed env session viewId seconds phase =
   signal env session viewId (Followed (fromIntegral seconds) (phaseOf phase))
 
+chosen :: Env -> Session -> JString -> IO ()
+chosen env session address = do
+  wished <- readIORef stage.wished
+  for_ wished $ \path -> do
+    writeIORef stage.wished Nothing
+    from <- onStage stage env (fromJava (Ref address))
+    writeChan stage.errands (Keep from path)
+  where
+    stage = session.stage
+
 phaseOf :: Int32 -> Playback
 phaseOf = \case
   0 -> Ended
@@ -265,7 +288,7 @@ laidOut env session viewId width height =
 
 woken :: Env -> Session -> IO ()
 woken env session = do
-  onStage stage env (drain stage)
+  onStage stage env (drain stage) >>= traverse_ (deliver session.runtime (platform stage env))
   now <- getMonotonicTime
   expected <- readIORef stage.expected
   when (maybe False (<= now) expected) $ do

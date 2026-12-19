@@ -68,6 +68,10 @@ assign stage prop live = case prop of
     call (entryOf live) edit (fromIntegral offset)
   Source keeping source | live.kind == Image -> display stage keeping source live
   Contain | live.kind == Image -> fitting (imageView live) fitCenter
+  Uncropped highest | live.kind == Image -> do
+    call (imageView live) setAdjustViewBounds True
+    call (imageView live) imageMaxHeight (pixels stage highest)
+    fitting (imageView live) fitCenter
   Crop framing | live.kind == Image -> do
     shown <- change (\l -> l {crop = Just framing})
     call (imageView live) setAdjustViewBounds True
@@ -143,6 +147,10 @@ unassign stage key live = case key of
     _ -> when (isText live) $ call (label live) textGravity topLeading
   KSource | live.kind == Image -> hide stage live
   KContain | live.kind == Image -> fitting (imageView live) centerCrop
+  KUncropped | live.kind == Image -> do
+    call (imageView live) setAdjustViewBounds False
+    call (imageView live) imageMaxHeight maxBound
+    fitting (imageView live) centerCrop
   KCrop | live.kind == Image -> do
     void (change (\l -> l {crop = Nothing}))
     call live.view removeOnLayoutChangeListener (upcast stage.activity)

@@ -39,6 +39,7 @@ import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Settings (Settings (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Update (retreating, update)
+import Lainbit.Mobile.Writing.Figure (enlarged)
 import Lainbit.Mobile.Writing.Toolbar (suggestions, toolbar)
 import Lainbit.Roadmap (Course (Computing, Enem))
 import Lainbit.Study qualified as Study
@@ -54,6 +55,7 @@ trail device =
     , back = retreating
     , resized = Resize
     , beat = beating
+    , pictured = Pictured
     }
 
 beating :: Model -> Maybe Msg
@@ -112,6 +114,7 @@ view model =
       Just (ExamMenu (Warned one) at) -> [("warnings", warningMenu model one at)]
       Just (ExamMenu choice at) -> [("exam-menu", examMenu model choice at)]
       Just Searching -> [("search", finder model)]
+      Just (Enlarged picture) -> [("picture", enlarged model picture)]
       _ -> []
     kept
       | Vestibular Essays <- current = 82

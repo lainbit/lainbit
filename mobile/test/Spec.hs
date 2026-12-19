@@ -107,6 +107,8 @@ import Lainbit.Moment (Moment (..))
 import Lainbit.Moment qualified as Moment
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
+import Lainbit.Picture (Picture (..))
+import Lainbit.Picture qualified as Picture
 import Lainbit.Progress (Mark (..), TopicProgress (..), emptyProgress, updateTopic)
 import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
 import Lainbit.Questions qualified as Questions
@@ -225,6 +227,8 @@ deviceOn folder window =
     , copy = const (pure ())
     , play = const (pure ())
     , steer = const (pure ())
+    , pick = const (pure ())
+    , snap = const (pure ())
     }
 
 main :: IO ()
@@ -1352,6 +1356,72 @@ main = hspec $ do
           , Screening PlayPause
           ]
       readIORef orders `shouldReturn` [SeekTo 65, Resume, SeekTo 30, Halt]
+  describe "pictures" $ do
+    let anywhere = open window Nothing (fromGregorian 2026 1 1) emptyProgress
+        picture = Picture {source = "picture:a1", caption = ""}
+        line = Picture.toText picture
+        holding = anywhere {album = Map.singleton "picture:a1" "/pictures/a1.webp"}
+        withStore
+          :: ((IO Model -> Msg -> IO Model) -> Model -> IO [(Text, FilePath)] -> IO ()) -> IO ()
+        withStore act = do
+          folder <- (</> "lainbit-pictures") <$> getTemporaryDirectory
+          removePathForcibly folder
+          createDirectoryIfMissing True folder
+          asked <- newIORef []
+          let ask how path = modifyIORef asked (<> [(how, path)])
+              shooter = trail (deviceOn folder window) {pick = ask "album", snap = ask "camera"}
+          launched <- shooter.initial
+          begun <- shooter.update (Embark Journal) launched
+          act (\model msg -> model >>= shooter.update msg) begun (readIORef asked)
+          removePathForcibly folder
+        blocksOf name model = concat [page.blocks | page <- model.pages, page.name == name]
+    it "puts the photo asked by a command on the line of the command" $
+      withStore $ \go begun asked -> do
+        let name = "Ideias"
+            offered = [CreateNamed name, Write name [Editor.WriteAtEnd], Typing name "/foto" 5]
+        chosen <- foldl' go (pure begun) (offered <> [Write name [Editor.Choose 1]])
+        blocksOf name chosen `shouldBe` [Block 0 ""]
+        [(how, path)] <- asked
+        how `shouldBe` "camera"
+        taken <- go (pure chosen) (Pictured path)
+        Map.elems taken.album `shouldBe` [path]
+        [Block 0 (Picture.toText (Picture source' "")) | source' <- Map.keys taken.album]
+          `shouldBe` blocksOf name taken
+        ignored <- go (pure taken) (Pictured path)
+        ignored.pages `shouldBe` taken.pages
+    it "opens the note of an item only when its photo arrives" $
+      withStore $ \go begun asked -> do
+        let topic = head' curriculum
+            page = itemPage topic (head' topic.goals)
+        waiting <- go (pure begun) (Snap page (Just topic.title))
+        map (.name) waiting.pages `shouldBe` map (.name) begun.pages
+        [(_, path)] <- asked
+        taken <- go (pure waiting) (Pictured path)
+        length (blocksOf page taken) `shouldBe` 2
+        [topic.title, page] `shouldSatisfy` all (`elem` map (.name) taken.pages)
+    it "shows the caption and how to remove only while the picture is chosen" $ do
+      let go = foldl (\model msg -> model >>= app.update msg) (pure holding)
+          name = "Ideias"
+          written = [CreateNamed name, Write name [Editor.Attach Nothing line]]
+      chosen <- go written
+      ["drop", "captioning"] `shouldSatisfy` all (`elem` keysIn (app.view chosen))
+      rested <- go (written <> [Rest])
+      ["drop", "captioning"] `shouldSatisfy` all (`notElem` keysIn (app.view rested))
+      keysIn (app.view rested) `shouldContain` ["picture:a1"]
+      named <- go (written <> [Write name [Editor.Caption 0 "folha"], Rest])
+      keysIn (app.view named) `shouldContain` ["caption"]
+    it "says when the picture is on another device" $ do
+      away <-
+        foldl
+          (\model msg -> model >>= app.update msg)
+          (pure anywhere)
+          [CreateNamed "Ideias", Write "Ideias" [Editor.Attach Nothing line]]
+      keysIn (app.view away) `shouldContain` ["missing"]
+    it "shows the picture full screen until back" $ do
+      near <- app.update (Choose (Enlarged picture)) holding
+      keysIn (app.view near) `shouldContain` ["enlarged"]
+      back <- maybe (pure near) (\msg -> app.update msg near) (app.back near)
+      keysIn (app.view back) `shouldNotContain` ["enlarged"]
   describe "clock" $ do
     let noon = UTCTime (fromGregorian 2026 1 1) 43200
         later seconds = addUTCTime seconds noon

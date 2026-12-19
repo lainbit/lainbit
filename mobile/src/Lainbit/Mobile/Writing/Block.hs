@@ -23,6 +23,7 @@ data Block = Block
   , tone :: Color
   , first :: Bool
   , alone :: Bool
+  , isRead :: Bool
   }
 
 write :: Block -> [Editor.Msg] -> Model.Msg

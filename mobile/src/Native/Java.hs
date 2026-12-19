@@ -203,6 +203,13 @@ startActivity = Method "startActivity"
 setDaylight :: Method MainActivity (Bool -> Jni ())
 setDaylight = Method "setDaylight"
 
+pickPicture, takePicture :: Method MainActivity (Jni ())
+pickPicture = Method "pickPicture"
+takePicture = Method "takePicture"
+
+shrink :: Method MainActivity (Text -> Text -> Int32 -> Jni Bool)
+shrink = Method "shrink"
+
 setContentView :: Method Activity (Ref View -> Jni ())
 setContentView = Method "setContentView"
 
@@ -289,6 +296,9 @@ openStream = Method "openStream"
 
 decodeStream :: Static BitmapFactory (Ref InputStream -> Jni (Ref Bitmap))
 decodeStream = Static "decodeStream"
+
+setBitmapDensity :: Method Bitmap (Int32 -> Jni ())
+setBitmapDensity = Method "setDensity"
 
 setId :: Method View (Int32 -> Jni ())
 setId = Method "setId"

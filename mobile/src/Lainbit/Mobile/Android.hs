@@ -51,6 +51,9 @@ foreign export ccall "Java_lainbit_MainActivity_laid"
 foreign export ccall "Java_lainbit_MainActivity_followed"
   followed :: Env -> JObject -> Handle -> Int32 -> Int32 -> Int32 -> IO ()
 
+foreign export ccall "Java_lainbit_MainActivity_chosen"
+  chosen :: Env -> JObject -> Handle -> JString -> IO ()
+
 foreign export ccall "Java_lainbit_MainActivity_wake"
   wake :: Env -> JObject -> Handle -> IO ()
 
@@ -98,6 +101,9 @@ laid env _ handle view width height =
 followed :: Env -> JObject -> Handle -> Int32 -> Int32 -> Int32 -> IO ()
 followed env _ handle view seconds phase =
   during () handle $ \session -> Android.followed env session view seconds phase
+
+chosen :: Env -> JObject -> Handle -> JString -> IO ()
+chosen env _ handle address = during () handle $ \session -> Android.chosen env session address
 
 wake :: Env -> JObject -> Handle -> IO ()
 wake env _ handle = during () handle (Android.woken env)
