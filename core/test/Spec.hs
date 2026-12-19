@@ -25,6 +25,7 @@ import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
 import Test.QuickCheck
 import TextSpec qualified
+import TrainingSpec qualified
 
 newtype Outline = Outline [Block]
   deriving stock (Show)
@@ -48,6 +49,7 @@ main = hspec $ do
   SisuSpec.spec
   StudySpec.spec
   TextSpec.spec
+  TrainingSpec.spec
 
   describe "Outline" $ do
     prop "parse . render == id" $ \(Outline blocks) ->

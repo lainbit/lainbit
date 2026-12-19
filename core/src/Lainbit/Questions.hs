@@ -19,6 +19,8 @@ module Lainbit.Questions
   , scores
   , weakest
   , topicsOn
+  , missedFrom
+  , holds
   , sourceName
   , creditOf
   , cardOf
@@ -33,7 +35,7 @@ import Data.Char (chr, ord)
 import Data.List (elemIndex, find, sortBy)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust, listToMaybe, mapMaybe)
+import Data.Maybe (isJust, listToMaybe, mapMaybe, maybeToList)
 import Data.Ord (Down (..), comparing)
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -49,7 +51,10 @@ import Lainbit.Paper
 import Lainbit.Roadmap (Slug, Topic (..))
 
 boardOf :: Value -> Parser Board
-boardOf = oneOf [("enem", Inep), ("fuvest", Fuvest), ("unicamp", Unicamp), ("unesp", Unesp)]
+boardOf = oneOf [(code, board) | (board, code) <- boardCodes]
+
+boardCodes :: [(Board, Text)]
+boardCodes = [(Inep, "enem"), (Fuvest, "fuvest"), (Unicamp, "unicamp"), (Unesp, "unesp")]
 
 data Shelf = Shelf
   { exam :: Board
@@ -227,6 +232,24 @@ weakest plan = weakArea plan.mocks <|> (listToMaybe (weakTracks plan) >>= areaOf
 
 topicsOn :: [Shelf] -> Map Slug Int
 topicsOn = Map.unionsWith (+) . map (.topics)
+
+missedFrom :: Board -> Answers -> [Text]
+missedFrom board answers =
+  [ code
+  | name <- maybeToList (lookup board boardCodes)
+  , (code, answer) <- Map.toList answers
+  , not answer.right
+  , (name <> "-") `T.isPrefixOf` code
+  ]
+
+holds :: [Text] -> Shelf -> Bool
+holds codes shelf = any (edition `T.isPrefixOf`) codes
+  where
+    edition =
+      foldMap (<> "-") $
+        maybeToList (lookup shelf.exam boardCodes)
+          <> [T.pack (show shelf.year)]
+          <> maybeToList shelf.edition
 
 sourceName :: Question -> Text
 sourceName question = examName question.exam <> maybe "" ((" " <>) . T.toUpper) question.edition

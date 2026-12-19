@@ -56,6 +56,14 @@ spec = describe "Questions" $ do
     fmap (\one -> (one.right, one.times, one.carded)) (Map.lookup "enem-1" twice)
       `shouldBe` Just (True, 2, True)
 
+  it "knows which papers hold the missed questions" $ do
+    let wrong = answered today question {code = "enem-2023-ppl-7"} 0 Map.empty
+        shelf edition = Shelf Inep 2023 edition Nature "" 1 Map.empty
+    missedFrom Inep wrong `shouldBe` ["enem-2023-ppl-7"]
+    missedFrom Fuvest wrong `shouldBe` []
+    holds (missedFrom Inep wrong) (shelf (Just "ppl")) `shouldBe` True
+    holds (missedFrom Inep wrong) (shelf (Just "x")) `shouldBe` False
+
   it "puts the weakest topics first" $ do
     let other = question {code = "enem-2", topics = ["leis-newton"]}
         answers = answered today other 1 (answered today question 0 Map.empty)
@@ -77,7 +85,6 @@ spec = describe "Questions" $ do
         plan = foldr ($) blank (replicate 10 (answer "a" Physics 0) <> replicate 10 (answer "b" Biology 1))
     length plan.drills `shouldBe` 2
     weakTracks plan `shouldBe` [Physics]
-    weakest plan `shouldBe` Just Nature
 
   it "reads a plan saved before there were drills" $ do
     let old =

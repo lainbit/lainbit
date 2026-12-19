@@ -11,7 +11,7 @@ import Data.Text (Text)
 import GHC.Generics (Generic)
 
 data Board = Inep | Fuvest | Unicamp | Unesp | Other
-  deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
+  deriving stock (Show, Read, Eq, Ord, Enum, Bounded, Generic)
   deriving anyclass (ToJSON, FromJSON, ToJSONKey, FromJSONKey)
 
 boardName :: Board -> Text

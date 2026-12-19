@@ -68,7 +68,7 @@ data Track
   | Revenue
   | Banking
   | SocialSecurity
-  deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
+  deriving stock (Show, Read, Eq, Ord, Enum, Bounded, Generic)
   deriving anyclass (ToJSON, FromJSON, ToJSONKey, FromJSONKey)
 
 trackName :: Track -> Text
