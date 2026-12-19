@@ -34,7 +34,7 @@ composing model wanted = case find ((== wanted) . (.number)) model.exam.essays o
       [ heading essay
       , column
           [keyed "sheet", margin 0 20 0 20]
-          ( [timer [margin 0 0 24 0] clock | clock <- maybeToList model.clock]
+          ( [timer panel [margin 0 0 24 0] clock | clock <- maybeToList model.clock]
               <> zipWith (stopRow model.drafting essay) [0 ..] (steps essay.theme.board)
               <> [textRow model.drafting essay]
               <> [marking essay | essay.theme.board == Inep, isJust essay.finished]
@@ -62,7 +62,7 @@ heading essay =
                    coral
                    "hour"
                    "Marcar 1 hora"
-                   (StartClock "Redação" (Composing essay.number) 60)
+                   (StartClock "Redação" (ToScreen (Vestibular (Composing essay.number))) 60)
                ]
            | not isDone
            ]

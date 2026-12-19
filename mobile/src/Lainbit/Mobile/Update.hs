@@ -28,6 +28,7 @@ import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Pieces (leadingTo)
 import Lainbit.Mobile.Planning (arranged, noticed, unplanned)
 import Lainbit.Mobile.Practice
   ( Practice (..)
@@ -200,6 +201,8 @@ update device msg model = case msg of
   StartClock name place minutes -> do
     now <- getCurrentTime
     keepClock (Just (Clock.set name place minutes now)) model
+  Tackle name place minutes ->
+    again (StartClock name place minutes) model >>= again (leadingTo place)
   ToggleClock -> do
     now <- getCurrentTime
     keepClock (Clock.toggled now <$> model.clock) model

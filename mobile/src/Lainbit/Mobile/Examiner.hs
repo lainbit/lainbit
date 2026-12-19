@@ -41,7 +41,9 @@ rehearse step model = case step of
     now <- getCurrentTime
     planned <- sitting (const (Just (begun board year model.practice.language choice))) model
     timed <-
-      keepClock (Just (Clock.set (titleOf board year choice.areas) Taking choice.minutes now)) planned
+      keepClock
+        (Just (Clock.set (titleOf board year choice.areas) (ToScreen (Vestibular Taking)) choice.minutes now))
+        planned
     pure (timed, Just Taking)
   Picking code option -> staying <$> sitting (fmap (picking code option)) model
   Flagging code -> staying <$> sitting (fmap (flagging code)) model

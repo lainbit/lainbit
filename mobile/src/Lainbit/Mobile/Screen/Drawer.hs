@@ -16,6 +16,7 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Screen.Exam.Timer (timer)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Studies (Studies (..), offered)
 import Lainbit.Mobile.Tokens
@@ -94,35 +95,37 @@ drawer model =
     examPlaces =
       column
         [keyed "exam", gap 1, margin 0 0 22 0]
-        [ row
-            [keyed "heading", height 34, padding 0 10 0 10, onTap (Go (Vestibular Setup))]
-            ( label ([keyed "name", grow, ink muted] <> captionText) "Vestibular"
-                : [label ([keyed "left", ink muted] <> body 400 14) left | left <- maybeToList countdown]
-            )
-        , spot
-            "exam-today"
-            "Hoje"
-            (here == Just (Vestibular Today))
-            (Tab (Vestibular Today))
-            [tally remaining | remaining > 0]
-        , spot "exam-week" "Semana" (here == Just (Vestibular Week)) (Tab (Vestibular Week)) []
-        , spot "exam-subjects" "Matérias" (here == Just (Vestibular Subjects)) (Tab (Vestibular Subjects)) []
-        , spot
-            "exam-essays"
-            "Redação"
-            (here == Just (Vestibular Essays) || isComposing here)
-            (Tab (Vestibular Essays))
-            []
-        , spot "exam-mocks" "Simulados" (isRehearsing here) (Tab (Vestibular Mocks)) []
-        , spot "exam-sisu" "Sisu" (here == Just (Vestibular Sisu)) (Tab (Vestibular Sisu)) []
-        , spot "exam-dates" "Datas" (here == Just (Vestibular Dates)) (Tab (Vestibular Dates)) []
-        , spot
-            "exam-questions"
-            "Questões"
-            (here == Just (Vestibular Questions))
-            (Tab (Vestibular Questions))
-            []
-        ]
+        ( [ row
+              [keyed "heading", height 34, padding 0 10 0 10, onTap (Go (Vestibular Setup))]
+              ( label ([keyed "name", grow, ink muted] <> captionText) "Vestibular"
+                  : [label ([keyed "left", ink muted] <> body 400 14) left | left <- maybeToList countdown]
+              )
+          , spot
+              "exam-today"
+              "Hoje"
+              (here == Just (Vestibular Today))
+              (Tab (Vestibular Today))
+              [tally remaining | remaining > 0]
+          , spot "exam-week" "Semana" (here == Just (Vestibular Week)) (Tab (Vestibular Week)) []
+          , spot "exam-subjects" "Matérias" (here == Just (Vestibular Subjects)) (Tab (Vestibular Subjects)) []
+          , spot
+              "exam-essays"
+              "Redação"
+              (here == Just (Vestibular Essays) || isComposing here)
+              (Tab (Vestibular Essays))
+              []
+          , spot "exam-mocks" "Simulados" (isRehearsing here) (Tab (Vestibular Mocks)) []
+          , spot "exam-sisu" "Sisu" (here == Just (Vestibular Sisu)) (Tab (Vestibular Sisu)) []
+          , spot "exam-dates" "Datas" (here == Just (Vestibular Dates)) (Tab (Vestibular Dates)) []
+          , spot
+              "exam-questions"
+              "Questões"
+              (here == Just (Vestibular Questions))
+              (Tab (Vestibular Questions))
+              []
+          ]
+            <> [timer raised [margin 6 0 0 0] clock | clock <- maybeToList model.clock]
+        )
     isComposing = \case
       Just (Vestibular (Composing _)) -> True
       _ -> False

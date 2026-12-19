@@ -52,7 +52,7 @@ data Errand = Errand
   , title :: Text
   , kind :: Text
   , notes :: [Text]
-  , target :: Msg
+  , target :: Destination
   , act :: Text
   }
 
@@ -63,14 +63,14 @@ errandOf model item = case item.task of
       { title = titleOf slug
       , kind = trackName track
       , notes = goals
-      , target = Go (Discipline slug)
+      , target = ToScreen (Discipline slug)
       }
   Recall track slug _ ->
     (toned track)
       { title = titleOf slug
       , kind = "Revisão"
       , notes = [recallNote (maybe 0 (.times) (Map.lookup slug model.exam.kept))]
-      , target = Go (Discipline slug)
+      , target = ToScreen (Discipline slug)
       , act = "Revisar"
       }
   Compose ->
@@ -80,7 +80,7 @@ errandOf model item = case item.task of
       , title = "Redação da semana"
       , kind = "Redação"
       , notes = ["Um tema, uma hora, sem parar."]
-      , target = Go (Vestibular Essays)
+      , target = ToScreen (Vestibular Essays)
       , act = "Escolher o tema"
       }
   Rehearse ->
@@ -90,7 +90,7 @@ errandOf model item = case item.task of
       , title = "Uma prova antiga"
       , kind = "Simulado"
       , notes = ["Com tempo marcado e sem consulta. Depois anote os acertos."]
-      , target = Go (Vestibular Mocks)
+      , target = ToScreen (Vestibular Mocks)
       , act = "Escolher a prova"
       }
   Practice track ->
@@ -98,7 +98,7 @@ errandOf model item = case item.task of
       { title = "Questões de " <> trackName track
       , kind = "Treino"
       , notes = ["De provas antigas, refazendo as que errar."]
-      , target = maybe (Go (Vestibular Questions)) (Practise . OnSubject) (subjectFor track)
+      , target = maybe (ToScreen (Vestibular Questions)) (ToPractice . OnSubject) (subjectFor track)
       , act = "Achar questões"
       }
   where
@@ -111,7 +111,7 @@ errandOf model item = case item.task of
         , title = ""
         , kind = ""
         , notes = []
-        , target = Close
+        , target = ToScreen (Vestibular Today)
         , act = "Começar"
         }
 

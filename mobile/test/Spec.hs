@@ -37,6 +37,7 @@ import Lainbit.Mobile.Model
   ( Aspect (ByBoard)
   , Choice (..)
   , Corner (..)
+  , Destination (..)
   , ExamChoice (..)
   , Model (..)
   , Msg (..)
@@ -47,6 +48,7 @@ import Lainbit.Mobile.Model
   , propertiesOf
   )
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Pieces (leadingTo)
 import Lainbit.Mobile.Planning qualified as Planning
 import Lainbit.Mobile.Practice
   ( Practice (..)
@@ -1241,10 +1243,23 @@ main = hspec $ do
       let over = Clock.ticked (later 4000) hour
       (Clock.isOver over, Clock.isRunning over) `shouldBe` (True, False)
     it "beats only while it runs" $ do
-      running <- steps [StartClock "Redação" Essays 60]
+      running <- steps [StartClock "Redação" (ToScreen (Vestibular Essays)) 60]
       paused <- app.update ToggleClock running
       still <- steps []
       map (isJust . app.beat) [running, paused, still] `shouldBe` [True, False, False]
+    it "starts with the errand of the day and shows in the menu" $ do
+      begun <- steps [Tackle "Biomas" (ToScreen (Discipline "biomas")) 45]
+      listToMaybe begun.screens `shouldBe` Just (Discipline "biomas")
+      fmap (.left) begun.clock `shouldBe` Just (45 * 60)
+      opened <- mapM (app.update (Choose Menu)) [begun, begun {clock = Nothing}]
+      map (elem "timer" . keysIn . app.view) opened `shouldBe` [True, False]
+    it "leads back to the questions of the same subject" $ do
+      let history = OnSubject (Subject History Nothing)
+      begun <- steps [Tackle "Questões de História" (ToPractice history) 45, Tab Journal]
+      fmap (.place) begun.clock `shouldBe` Just (ToPractice history)
+      back <- app.update (leadingTo (ToPractice history)) begun
+      listToMaybe back.screens `shouldBe` Just (Vestibular Questions)
+      back.practice.focus `shouldBe` Just history
   describe "render" $
     it "shows the root patched building it" $ do
       let (_, ops, next) = render 0 (list ["a", "b"])

@@ -41,6 +41,7 @@ import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Pieces (leadingTo)
 import Lainbit.Mobile.Screen.Exam.Desk (Errand (..), counted, errandOf)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Settings (Settings (..))
@@ -391,7 +392,7 @@ planPanel model = case Exam.pending model.today model.progress model.exam of
                   <> " para hoje, "
                   <> Study.duration (sum (map (.minutes) (first : later)))
             , title = shown.title
-            , target = shown.target
+            , target = leadingTo shown.target
             }
           listed
   [] ->
@@ -412,7 +413,7 @@ planPanel model = case Exam.pending model.today model.progress model.exam of
        in row
             [keyed (number index <> shown.title), padding 8 8 8 10, gap 10]
             [ column
-                [keyed "view", grow, onTap shown.target]
+                [keyed "view", grow, onTap (leadingTo shown.target)]
                 [ entryOf
                     (if done then [ink muted, struck] else [])
                     shown.title

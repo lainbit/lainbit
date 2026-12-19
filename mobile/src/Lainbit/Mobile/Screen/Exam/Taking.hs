@@ -41,7 +41,7 @@ taking model = case model.exam.sitting of
     column
       [keyed "exam-taking", padding 0 20 120 20]
       ( [heading sitting questions]
-          <> [timer [margin 0 0 24 0] clock | clock <- maybeToList model.clock]
+          <> [timer panel [margin 0 0 24 0] clock | clock <- maybeToList model.clock]
           <> case drop at questions of
             [] -> [label ([keyed "missing", ink muted] <> copyText) "Não deu para abrir esta prova."]
             current : _ ->

@@ -9,6 +9,7 @@ import Lainbit.Exam (Agenda (..), Chosen (..), Ending (..), Item (..), Task (..)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Pieces (leadingTo)
 import Lainbit.Mobile.Screen.Exam.Desk
 import Lainbit.Mobile.Tokens
 import Native.View
@@ -83,7 +84,7 @@ dayRow model agenda =
     entry :: Int -> Item -> View Msg
     entry index item =
       row
-        [keyed (number index), gap 11, onTap shown.target]
+        [keyed (number index), gap 11, onTap (leadingTo shown.target)]
         [ mask "bear" 18 shown.hue.tone [keyed "bear", place Start Start, margin 3 0 0 0]
         , label
             ( [keyed "title", grow, ink (if done then muted else foreground)]

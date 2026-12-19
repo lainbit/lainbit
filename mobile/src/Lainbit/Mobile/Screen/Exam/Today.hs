@@ -25,8 +25,9 @@ todayPlan :: Model -> View Msg
 todayPlan model =
   column
     [keyed "exam-today", padding 0 0 120 0]
-    ( [banner model, strip Today, examDates model]
-        <> [timer [margin 0 20 24 20] clock | clock <- maybeToList model.clock]
+    ( [banner model, strip Today]
+        <> [timer panel [margin 0 20 24 20] clock | clock <- maybeToList model.clock]
+        <> [examDates model]
         <> maybeToList (alertList model)
         <> maybeToList (passedNotice model)
         <> [ column
@@ -52,7 +53,7 @@ banner model = case Exam.pending model.today model.progress model.exam of
           (Just (still <> ", " <> time))
           shown.title
           (T.concat (take 1 shown.notes))
-          [primary shown.hue "begin" shown.act shown.target]
+          [primary shown.hue "begin" shown.act (beginning item shown)]
   []
     | daysLeft == Just 0 ->
         opening
@@ -80,6 +81,12 @@ banner model = case Exam.pending model.today model.progress model.exam of
       [ primary purple "more" content (Replan StudyMore)
       | Just _ <- [Exam.extra model.today model.progress model.exam]
       ]
+
+beginning :: Item -> Errand -> Msg
+beginning item shown = case item.task of
+  Compose -> leadingTo shown.target
+  Rehearse -> leadingTo shown.target
+  _ -> Tackle shown.title shown.target item.minutes
 
 examDates :: Model -> View Msg
 examDates model = column [keyed "exams", margin 0 20 28 20, gap 14] (map ahead model.exam.exams)
@@ -141,7 +148,7 @@ errand model index item =
     ( [ row
           [keyed "main", gap 12]
           [ row
-              [keyed "view", grow, gap 14, onTap shown.target]
+              [keyed "view", grow, gap 14, onTap (leadingTo shown.target)]
               [ scenery
                   [place Start Start, corner radius.card, alpha (if done then 0.45 else 1)]
                   shown.hue

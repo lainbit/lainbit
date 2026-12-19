@@ -1,5 +1,6 @@
 module Lainbit.Mobile.Pieces
-  ( cover
+  ( leadingTo
+  , cover
   , headline
   , lead
   , actions
@@ -249,3 +250,8 @@ lectureTime minutes
   | minutes <= 0 = ""
   | minutes < 60 = ", " <> number minutes <> " min"
   | otherwise = ", " <> number ((minutes + 30) `div` 60) <> " h"
+
+leadingTo :: Destination -> Msg
+leadingTo = \case
+  ToScreen screen -> Go screen
+  ToPractice focus -> Practise focus

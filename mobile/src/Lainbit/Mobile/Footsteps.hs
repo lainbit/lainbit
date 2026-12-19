@@ -148,7 +148,7 @@ keepAnswers change model = do
   where
     answers = change model.practice.answers
 
-keepClock :: Maybe (Clock Corner) -> Model -> IO Model
+keepClock :: Maybe (Clock Destination) -> Model -> IO Model
 keepClock clock model = do
   when (isJust model.store) (stored (ticking model.folder) clock)
   pure model {clock}

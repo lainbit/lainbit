@@ -6,6 +6,7 @@ module Lainbit.Mobile.Model
   , Choice (..)
   , Section (..)
   , Corner (..)
+  , Destination (..)
   , ExamChoice (..)
   , Aspect (..)
   , open
@@ -65,7 +66,10 @@ data Screen
   | Projects
   | Review
   | Vestibular Corner
-  deriving stock (Show, Eq)
+  deriving stock (Show, Read, Eq)
+
+data Destination = ToScreen Screen | ToPractice Focus
+  deriving stock (Show, Read, Eq)
 
 data Corner
   = Today
@@ -152,7 +156,7 @@ data Model = Model
   , planning :: Planning
   , syllabus :: Syllabus
   , studies :: Maybe Studies
-  , clock :: Maybe (Clock Corner)
+  , clock :: Maybe (Clock Destination)
   }
 
 data Msg
@@ -183,7 +187,8 @@ data Msg
   | Jot Topic Text
   | Pursue Course
   | Embark Screen
-  | StartClock Text Corner Int
+  | StartClock Text Destination Int
+  | Tackle Text Destination Int
   | ToggleClock
   | StopClock
   | Beat
