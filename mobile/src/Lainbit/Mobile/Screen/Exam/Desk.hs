@@ -2,10 +2,10 @@ module Lainbit.Mobile.Screen.Exam.Desk
   ( Errand (..)
   , errandOf
   , opening
+  , bannerTitle
   , strip
   , sliding
   , filterChip
-  , boardChip
   , areaTone
   , wrapped
   , tool
@@ -133,14 +133,16 @@ opening hue picture greeting title text buttons =
     ( [ label ([keyed "greeting", ink hue.front, margin 0 0 8 0] <> body 600 17 <> [leading 20.4]) hello
       | Just hello <- [greeting]
       ]
-        <> [ label
-               ( [keyed "headline", balance, ink hue.front, leading 33, tracking (-0.025)]
-                   <> display 800 33
-               )
-               title
-           ]
+        <> [bannerTitle hue title]
         <> [lead hue text | not (T.null text)]
         <> [actions buttons | not (null buttons)]
+    )
+
+bannerTitle :: Tone -> Text -> View msg
+bannerTitle hue =
+  label
+    ( [keyed "headline", balance, ink hue.front, leading 33, tracking (-0.025)]
+        <> display 800 33
     )
 
 strip :: Corner -> View Msg
@@ -204,18 +206,6 @@ filterChip name hue active msg =
         <> body 600 15
     )
     name
-
-boardChip :: Text -> Board -> Bool -> Msg -> View Msg
-boardChip name board active msg =
-  row
-    ( [keyed name, hug, gap 12, padding 7 18 7 7, onTap msg]
-        <> chipLook green active
-    )
-    [ logo board 58 36
-    , label
-        ([keyed "name", single, ink (if active then darkInk else foreground)] <> actionText)
-        name
-    ]
 
 chipLook :: Tone -> Bool -> [Attr Msg]
 chipLook hue active =
@@ -308,6 +298,7 @@ examMenu model choice at = menu model End 220 at $ case choice of
         | n <- sort ([year | year `notElem` [thisYear .. thisYear + 3]] <> [thisYear .. thisYear + 3])
         ]
   AboutTopic -> []
+  AboutPaper _ -> []
   Grading _ _ -> []
   Warned _ -> []
   where

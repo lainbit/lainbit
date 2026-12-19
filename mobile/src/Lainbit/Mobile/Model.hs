@@ -7,6 +7,7 @@ module Lainbit.Mobile.Model
   , Section (..)
   , Corner (..)
   , ExamChoice (..)
+  , Aspect (..)
   , open
   , propertiesOf
   ) where
@@ -100,8 +101,12 @@ data ExamChoice
   | MonthOf Board Day
   | YearOf Board Day
   | AboutTopic
+  | AboutPaper Aspect
   | Grading Int Skill
   | Warned Row
+  deriving stock (Show, Eq)
+
+data Aspect = ByBoard | ByYear | ByLanguage
   deriving stock (Show, Eq)
 
 data Section = Colors | Lettering | Paging | Diary

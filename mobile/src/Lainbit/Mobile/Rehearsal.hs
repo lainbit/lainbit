@@ -8,6 +8,7 @@ module Lainbit.Mobile.Rehearsal
   , rested
   , boardOf
   , yearOf
+  , offerOf
   , mocksOf
   , isAbout
   , rehearsed
@@ -22,21 +23,22 @@ import Data.Text qualified as T
 import Data.Text.Read (decimal)
 import Lainbit.Exam (Board (..), Chosen (..), Plan (..))
 import Lainbit.Mock
-import Lainbit.Paper (Language)
+import Lainbit.Paper (Area, Language)
 import Lainbit.Questions (Question, Shelf)
 import Lainbit.Scale (Items)
-import Lainbit.Sitting (Offer, yearsOf)
+import Lainbit.Sitting (Offer (..), yearsOf)
 
 data Rehearsal = Rehearsal
   { board :: Maybe Board
   , edition :: Maybe Int
-  , isStarting :: Bool
+  , wanted :: [Area]
   , draft :: Maybe Draft
   , sheet :: Maybe Sheet
   , scale :: Maybe Items
   , shown :: Int
   , isTurning :: Bool
   , ask :: Maybe Ask
+  , deleting :: Maybe Int
   }
 
 data Draft = Draft
@@ -60,7 +62,7 @@ data Step
   = OnBoard Board
   | OnYear Int
   | Speaking Language
-  | Starting
+  | Choosing [Area]
   | Noting
   | Dropping
   | Titling Text
@@ -69,6 +71,7 @@ data Step
   | Essaying Int
   | Keeping
   | Aiming Int
+  | Deleting (Maybe Int)
   | Erasing Int
   | Beginning Offer
   | Picking Text Int
@@ -85,13 +88,14 @@ unrehearsed =
   Rehearsal
     { board = Nothing
     , edition = Nothing
-    , isStarting = False
+    , wanted = []
     , draft = Nothing
     , sheet = Nothing
     , scale = Nothing
     , shown = 0
     , isTurning = False
     , ask = Nothing
+    , deleting = Nothing
     }
 
 rested :: Rehearsal -> Rehearsal
@@ -107,6 +111,9 @@ yearOf board shelves rehearsal = find ((== rehearsal.edition) . Just) years <|> 
   where
     years = yearsOf board shelves
 
+offerOf :: Rehearsal -> [Offer] -> Maybe Offer
+offerOf rehearsal offers = find ((== rehearsal.wanted) . (.areas)) offers <|> listToMaybe offers
+
 mocksOf :: Board -> Plan -> [Mock]
 mocksOf board plan = sortOn (.day) (filter ((== board) . (.board)) plan.mocks)
 
@@ -119,13 +126,13 @@ isAbout board paper sheet =
 
 rehearsed :: Plan -> Step -> Rehearsal -> Rehearsal
 rehearsed plan step rehearsal = case step of
-  OnBoard board -> rehearsal {board = Just board, draft = Nothing}
+  OnBoard board -> rehearsal {board = Just board, edition = Nothing, draft = Nothing}
   OnYear year -> rehearsal {edition = Just year}
-  Starting -> rehearsal {isStarting = True}
+  Choosing wanted -> rehearsal {wanted}
+  Deleting deleting -> rehearsal {deleting}
   Noting ->
     rehearsal
-      { isStarting = False
-      , draft = Just Draft {title = "", counts = blankParts (boardOf plan rehearsal) plan.mocks, mark = 0}
+      { draft = Just Draft {title = "", counts = blankParts (boardOf plan rehearsal) plan.mocks, mark = 0}
       }
   Dropping -> rehearsal {draft = Nothing}
   Titling title -> drafting (\draft -> draft {title = T.filter (/= '\n') title})

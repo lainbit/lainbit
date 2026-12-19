@@ -173,7 +173,7 @@ update device msg model = case msg of
     replanning (\plan -> plan {Exam.essays = filter ((/= wanted) . (.number)) plan.essays}) model
       >>= again (Tab (Vestibular Essays))
   Mocking step -> do
-    (stepped, corner) <- rehearse step model
+    (stepped, corner) <- rehearse step model {choosing = Nothing}
     (today, _) <- moment
     studied <-
       if length stepped.exam.mocks > length model.exam.mocks

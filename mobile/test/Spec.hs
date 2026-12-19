@@ -33,7 +33,8 @@ import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
 import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Model
-  ( Choice (..)
+  ( Aspect (ByBoard)
+  , Choice (..)
   , Corner (..)
   , ExamChoice (..)
   , Model (..)
@@ -59,6 +60,8 @@ import Lainbit.Mobile.Rehearsal
     ( Aiming
     , Asking
     , Beginning
+    , Choosing
+    , Deleting
     , Erasing
     , Essaying
     , Facing
@@ -69,9 +72,9 @@ import Lainbit.Mobile.Rehearsal
     , Leave
     , Noting
     , Picking
-    , Starting
     , Titling
     )
+  , offerOf
   )
 import Lainbit.Mobile.Rehearsal qualified as Rehearsal
 import Lainbit.Mobile.Rich (Touch (..), touched)
@@ -80,7 +83,7 @@ import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Settings qualified as Settings
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
-import Lainbit.Mock (Mock (..), Sitting (..), Taken (..), averageOf, hitsOf)
+import Lainbit.Mock (Mock (..), Part (area), Sitting (..), Taken (..), averageOf, hitsOf)
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
 import Lainbit.Progress (emptyProgress)
@@ -890,7 +893,7 @@ main = hspec $ do
           found <- shelved
           pure (take 1 [one | one <- offersOf Inep year found, one.label == wanted])
         sat year wanted = do
-          model <- onBank [Tab (Vestibular Mocks), Mocking Starting, Mocking (Rehearsal.OnYear year)]
+          model <- onBank [Tab (Vestibular Mocks), Mocking (Rehearsal.OnYear year)]
           offers <- offer year wanted
           continue (map (Mocking . Beginning) offers) model
         questionsOf model = foldMap (.questions) model.rehearsal.sheet
@@ -910,13 +913,32 @@ main = hspec $ do
       two <- onMocks (noting <> noting <> [Aiming 500])
       keysIn (app.view two) `shouldContain` ["climb"]
       Map.elems two.exam.goals `shouldBe` [500]
-      erased <- continue [Mocking (Erasing 1)] two
+      asked <- continue [Mocking (Deleting (Just 1))] two
+      keysIn (app.view asked) `shouldContain` ["erase"]
+      erased <- continue [Mocking (Erasing 1)] asked
+      keysIn (app.view erased) `shouldNotContain` ["erase"]
       map (.number) erased.exam.mocks `shouldBe` [2]
     it "gives the manual mock a score per area once the bank is there" $ do
       model <- onBank [Tab (Vestibular Mocks)]
       kept <- continue (map Mocking (Noting : counts <> [Keeping])) model
       map (Map.size . (.scores)) kept.exam.mocks `shouldBe` [4]
       map averageOf kept.exam.mocks `shouldSatisfy` all isJust
+    it "leaves the areas without any hit out of the mock" $ do
+      model <- onBank [Tab (Vestibular Mocks)]
+      kept <- continue (map Mocking [Noting, Hitting 0 30, Keeping]) model
+      map (map (.area) . (.parts)) kept.exam.mocks `shouldBe` [[Just Letters]]
+      map (Map.keys . (.scores)) kept.exam.mocks `shouldBe` [[Letters]]
+    it "has a paper picked from the start, and none for a board without papers" $ do
+      model <- onBank [Tab (Vestibular Mocks)]
+      keysIn (app.view model) `shouldContain` ["start"]
+      chosen <- continue (map Mocking [Rehearsal.OnYear 2024, Choosing [Numeracy]]) model
+      fmap (.label) (offerOf chosen.rehearsal (offersOf Inep 2024 chosen.practice.shelves))
+        `shouldBe` Just "Matemática"
+      let menu = Choose (ExamMenu (AboutPaper ByBoard) (Contact 0 0 0))
+      other <- continue [menu, Mocking (Rehearsal.OnBoard Exam.Other)] chosen
+      keysIn (app.view other) `shouldContain` ["missing"]
+      keysIn (app.view other) `shouldNotContain` ["start"]
+      other.choosing `shouldBe` Nothing
     it "sits an old exam with the clock running" $ do
       model <- sat 2024 "2º dia"
       model.screens `shouldBe` [Vestibular Taking, Vestibular Mocks]

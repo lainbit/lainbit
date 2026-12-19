@@ -7,7 +7,7 @@ module Lainbit.Mobile.Screen.Exam.Charts
 import Data.Map.Strict qualified as Map
 import Data.Text (Text)
 import Lainbit.Mobile.Look
-import Lainbit.Mobile.Screen.Exam.Desk (areaTone, wrapped)
+import Lainbit.Mobile.Screen.Exam.Desk (areaTone)
 import Lainbit.Mobile.Tokens
 import Lainbit.Mock
 import Lainbit.Paper
@@ -82,11 +82,11 @@ trend :: Double -> [Mock] -> View msg
 trend across mocks =
   column
     [keyed "trend", gap 16]
-    [ label ([keyed "heading", ink foreground] <> headingText) "Sua nota por área"
+    [ label ([keyed "heading", ink muted] <> body 600 17) "Sua nota por área"
     , stack
         [keyed "plot", height trendHeight, wide]
         (concatMap ruled rules <> concatMap curveOf areas <> concatMap dotsOf areas)
-    , wrapped "legend" 8 (map legend areas)
+    , flow [keyed "legend", gap 8, margin 0 (-20) (-8) 0] (map legend areas)
     ]
   where
     room = across - trendIndent

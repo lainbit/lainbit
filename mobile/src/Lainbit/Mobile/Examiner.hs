@@ -33,7 +33,10 @@ rehearse step model = case step of
           <$> replanning (\plan -> plan {mocks = plan.mocks <> [kept today draft plan]}) (calmed Dropping)
   Aiming goal -> staying <$> replanning (\plan -> plan {goals = Map.insert board goal plan.goals}) model
   Erasing number ->
-    staying <$> replanning (\plan -> plan {mocks = filter ((/= number) . (.number)) plan.mocks}) model
+    staying
+      <$> replanning
+        (\plan -> plan {mocks = filter ((/= number) . (.number)) plan.mocks})
+        (calmed (Deleting Nothing))
   Beginning choice | Just year <- yearOf board model.practice.shelves rehearsal -> do
     now <- getCurrentTime
     planned <- sitting (const (Just (begun board year model.practice.language choice))) model
@@ -65,10 +68,12 @@ rehearse step model = case step of
     sitting change = replanning (\plan -> plan {sitting = change plan.sitting})
     recalling today answers (question, option) = answered today question option answers
     kept today draft plan =
-      (noted today board (T.strip draft.title) draft.counts plan.mocks)
+      (noted today board (T.strip draft.title) parts plan.mocks)
         { essay = if draft.mark > 0 then Just draft.mark else Nothing
-        , scores = if board == Inep then foldMap (`counted` draft.counts) rehearsal.scale else Map.empty
+        , scores = if board == Inep then foldMap (`counted` parts) rehearsal.scale else Map.empty
         }
+      where
+        parts = filter ((> 0) . (.right)) draft.counts
 
 handed :: Day -> Mock -> [(Question, Int)] -> Plan -> Plan
 handed today mock given plan =
