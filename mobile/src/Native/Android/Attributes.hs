@@ -87,6 +87,7 @@ assign stage prop live = case prop of
   Width extent -> change (\l -> l {wide = Just extent}) >>= place stage
   Height extent -> change (\l -> l {high = Just extent}) >>= place stage
   Grow share -> change (\l -> l {grow = share}) >>= place stage
+  Shrink -> change (\l -> l {shrinks = True}) >>= place stage
   Lead points -> change (\l -> l {lead = points}) >>= place stage
   Within parent -> change (\l -> l {within = Just parent}) >>= place stage
   Place across down -> change (\l -> l {spot = Just (across, down)}) >>= place stage
@@ -147,6 +148,7 @@ unassign stage key live = case key of
   KWidth -> change (\l -> l {wide = Nothing}) >>= place stage
   KHeight -> change (\l -> l {high = Nothing}) >>= place stage
   KGrow -> change (\l -> l {grow = 0}) >>= place stage
+  KShrink -> change (\l -> l {shrinks = False}) >>= place stage
   KLead -> change (\l -> l {lead = 0}) >>= place stage
   KWithin -> change (\l -> l {within = Nothing}) >>= place stage
   KPlace -> change (\l -> l {spot = Nothing}) >>= place stage

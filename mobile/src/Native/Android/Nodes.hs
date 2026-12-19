@@ -64,6 +64,10 @@ widget stage = \case
     call box setFlexWrap wrapping
     call box setAlignItems stretching
     unclipped box
+  Supple -> do
+    box <- make @Flexbox
+    call box setAlignItems centering
+    unclipped box
   Stack -> make @FrameLayout >>= unclipped
   Scroll -> do
     box <- make @ScrollView

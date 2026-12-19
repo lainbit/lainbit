@@ -68,6 +68,7 @@ data Live = Live
   , attached :: Bool
   , lead :: Double
   , grow :: Double
+  , shrinks :: Bool
   , fill :: Int32
   , corner :: Double
   , stroke :: Maybe Edge
@@ -99,6 +100,7 @@ fresh node kind view =
     , attached = False
     , lead = 0
     , grow = 0
+    , shrinks = False
     , fill = 0
     , corner = 0
     , stroke = Nothing
@@ -137,7 +139,7 @@ channels :: Color -> Int32
 channels = fromIntegral . argb
 
 isGroup :: Live -> Bool
-isGroup live = live.kind `elem` [Column, Row, Scroll, Stack, Slide, Flow]
+isGroup live = live.kind `elem` [Column, Row, Scroll, Stack, Slide, Flow, Supple]
 
 isText :: Live -> Bool
 isText live = live.kind `elem` [Label, Button, Field]

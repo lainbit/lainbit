@@ -24,12 +24,14 @@ layout stage live = do
     Just Stack -> framing (sized live.wide wrapContent) (sized live.high wrapContent) (gravity True True)
     Just Scroll -> framing matchParent (sized live.high wrapContent) noGravity
     Just Slide -> framing (sized live.wide wrapContent) (sized live.high wrapContent) noGravity
-    Just Flow -> flexible (sized live.wide wrapContent) (sized live.high wrapContent)
+    Just parent
+      | parent `elem` [Flow, Supple] ->
+          flexible (sized live.wide wrapContent) (sized live.high wrapContent)
     _ -> new marginParams (sized live.wide matchParent) (sized live.high wrapContent)
   call
     params
     setMargins
-    (px live.margin.left + leadIn Row)
+    (px live.margin.left + leadIn Row + leadIn Supple)
     (px live.margin.above + leadIn Column + live.trim)
     (px live.margin.right + leadIn Flow)
     (px live.margin.below + leadIn Flow + live.trim)
@@ -70,6 +72,7 @@ layout stage live = do
     flexible w h = do
       params <- new flexParams w h
       when (live.grow > 0) $ call params setFlexGrow (realToFrac live.grow)
+      when (live.within == Just Supple && not live.shrinks) $ call params setFlexShrink 0
       pure (upcast params)
 
 horizontalGravity, verticalGravity :: Spot -> Int32

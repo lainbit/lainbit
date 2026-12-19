@@ -17,6 +17,7 @@ module Native.Android.Constants
   , balancedBreaks
   , wrapping
   , stretching
+  , centering
   , unitDip
   , unitSp
   , platformTextSize
@@ -64,7 +65,8 @@ simpleBreaks, balancedBreaks :: Int32
 simpleBreaks = 0
 balancedBreaks = 2
 
-wrapping, stretching :: Int32
+wrapping, stretching, centering :: Int32
+centering = 2
 wrapping = 1
 stretching = 4
 

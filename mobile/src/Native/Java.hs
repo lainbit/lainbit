@@ -588,6 +588,9 @@ flexParams = New
 setFlexGrow :: Method FlexParams (Float -> Jni ())
 setFlexGrow = Method "setFlexGrow"
 
+setFlexShrink :: Method FlexParams (Float -> Jni ())
+setFlexShrink = Method "setFlexShrink"
+
 marginParams :: New MarginParams (Int32 -> Int32 -> Jni (Ref MarginParams))
 marginParams = New
 

@@ -33,6 +33,7 @@ module Native.View
   , slide
   , stack
   , flow
+  , supple
   , label
   , rich
   , button
@@ -50,6 +51,7 @@ module Native.View
   , gap
   , corner
   , grow
+  , shrink
   , width
   , height
   , wide
@@ -103,7 +105,7 @@ import Data.Text (Text)
 import Data.Word (Word32)
 import Prelude hiding (cycle)
 
-data Widget = Column | Row | Scroll | Label | Button | Field | Image | Stack | Slide | Flow
+data Widget = Column | Row | Scroll | Label | Button | Field | Image | Stack | Slide | Flow | Supple
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Color
@@ -222,6 +224,7 @@ data Prop
   | Gap Double
   | Corner Double
   | Grow Double
+  | Shrink
   | Within Widget
   | Lead Double
   | Source Keeping Text
@@ -269,6 +272,7 @@ data PropKey
   | KGap
   | KCorner
   | KGrow
+  | KShrink
   | KWithin
   | KLead
   | KSource
@@ -316,6 +320,7 @@ propKey = \case
   Gap _ -> KGap
   Corner _ -> KCorner
   Grow _ -> KGrow
+  Shrink -> KShrink
   Within _ -> KWithin
   Lead _ -> KLead
   Source _ _ -> KSource
@@ -406,11 +411,12 @@ build widget attrs children =
     , children
     }
 
-column, row, stack, flow :: [Attr msg] -> [View msg] -> View msg
+column, row, stack, flow, supple :: [Attr msg] -> [View msg] -> View msg
 column = build Column
 row = build Row
 stack = build Stack
 flow = build Flow
+supple = build Supple
 
 scroll, slide :: [Attr msg] -> View msg -> View msg
 scroll attrs inner = build Scroll attrs [inner]
@@ -448,6 +454,10 @@ grow = stretch 1
 
 stretch :: Double -> Attr msg
 stretch = AProp . Grow
+
+shrink :: Attr msg
+shrink = AProp Shrink
+
 wide = AProp (Width Filling)
 tall = AProp (Height Filling)
 contain = AProp Contain
@@ -560,7 +570,7 @@ settle = go []
         ( Within view.widget
             : [ Lead (gapOf view)
               | gapOf view > 0
-              , index > 0 && view.widget `elem` [Column, Row] || view.widget == Flow
+              , index > 0 && view.widget `elem` [Column, Row, Supple] || view.widget == Flow
               ]
         )
     gapOf view = last (0 : [n | Gap n <- view.props])
