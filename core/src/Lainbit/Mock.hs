@@ -8,8 +8,10 @@ module Lainbit.Mock
   , isCountable
   , hitsOf
   , totalOf
+  , percentOf
   , averageOf
   , meanOf
+  , latest
   , weakArea
   , picking
   , flagging
@@ -100,6 +102,11 @@ isCountable parts = any ((> 0) . (.right)) parts && all fits parts
 hitsOf, totalOf :: Mock -> Int
 hitsOf mock = sum (map (.right) mock.parts)
 totalOf mock = sum (map (.total) mock.parts)
+
+percentOf :: Mock -> Int
+percentOf mock
+  | totalOf mock == 0 = 0
+  | otherwise = round (100 * fromIntegral (hitsOf mock) / fromIntegral (totalOf mock) :: Double)
 
 averageOf :: Mock -> Maybe Int
 averageOf mock

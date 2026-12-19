@@ -35,7 +35,7 @@ climb room goal total mocks =
     hue = blue.tone
     final = length mocks - 1
     goalShare = 100 * fromIntegral goal / fromIntegral (max 1 total)
-    shares = map percentOf mocks
+    shares = map (fromIntegral . percentOf) mocks
     values = shares <> [goalShare | goal > 0]
     low = minimum values
     high = max (low + 10) (maximum values)
@@ -74,13 +74,6 @@ climbHeight, trendHeight, trendIndent :: Double
 climbHeight = 200
 trendHeight = 210
 trendIndent = 42
-
-percentOf :: Mock -> Double
-percentOf mock
-  | totalOf mock == 0 = 0
-  | otherwise =
-      fromIntegral
-        (round (100 * fromIntegral (hitsOf mock) / fromIntegral (totalOf mock) :: Double) :: Int)
 
 hasTrend :: [Mock] -> Bool
 hasTrend = (>= 2) . length . filter (not . Map.null . (.scores))
