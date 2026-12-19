@@ -13,6 +13,7 @@ module Lainbit.Mobile.Footsteps
   , keepClock
   , keepTip
   , keepStudies
+  , keepPlaces
   ) where
 
 import Control.Exception (IOException, try)
@@ -76,6 +77,7 @@ load device = do
   Saved pace teachers watches <- recalled fresh (saved folder)
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
   settings <- recalled standard (preferences folder)
+  places <- recalled Map.empty (whereabouts folder)
   hasTip <- recalled True (hint folder)
   studies <- greeted store folder progress
   (today, _) <- moment
@@ -95,6 +97,7 @@ load device = do
       , pace
       , teachers = Map.fromList teachers
       , watches = Map.fromList watches
+      , places
       }
   where
     folder = device.folder
@@ -201,6 +204,7 @@ saved
   , hint
   , greeting
   , enrolment
+  , whereabouts
     :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
@@ -211,6 +215,7 @@ ticking folder = folder <> "/clock.txt"
 hint folder = folder <> "/tip.txt"
 greeting folder = folder <> "/greeted.txt"
 enrolment folder = folder <> "/studies.txt"
+whereabouts folder = folder <> "/lectures.txt"
 
 remember :: Model -> IO Model
 remember model = do
@@ -245,4 +250,9 @@ keepTip model = do
 keepStudies :: Model -> IO Model
 keepStudies model = do
   when (isJust model.store) (stored (enrolment model.folder) model.studies)
+  pure model
+
+keepPlaces :: Model -> IO Model
+keepPlaces model = do
+  when (isJust model.store) (stored (whereabouts model.folder) model.places)
   pure model

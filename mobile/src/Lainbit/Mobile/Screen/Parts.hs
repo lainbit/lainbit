@@ -2,6 +2,10 @@ module Lainbit.Mobile.Screen.Parts
   ( Place (..)
   , partList
   , jotTool
+  , goal
+  , shapeOf
+  , wordsOf
+  , toneFor
   ) where
 
 import Data.List (find)
@@ -17,6 +21,7 @@ import Lainbit.Mobile.Syllabus (Syllabus (..))
 import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (outline)
+import Lainbit.Moment (clock)
 import Lainbit.Notes (Page (..), PageInfo (..), pageInfo, sameName)
 import Lainbit.Roadmap (Lesson (..), Topic (..))
 import Lainbit.Study qualified as Study
@@ -183,12 +188,11 @@ lecture setting model topic lesson =
         , shrink
         , corner radius.card
         , fill (mix hue.tone bg 0.24)
-        , onTap (Visit lesson.url)
+        , onTap (attend topic lesson)
         ]
         ( [ image
               [keyed "thumbnail", wide, tall, alpha (if isJust chosen then 0.5 else 1)]
-              address
-          | Just address <- [thumbnail lesson]
+              (thumbnail lesson)
           ]
             <> [ label
                    ( [ keyed "length"
@@ -204,18 +208,30 @@ lecture setting model topic lesson =
                    )
                    (Study.duration lesson.minutes)
                ]
+            <> [ column
+                   [ keyed "progress"
+                   , wide
+                   , height 4
+                   , place Start End
+                   , sweep accent (faded shade 0.5) (fromIntegral seconds / fromIntegral (lesson.minutes * 60))
+                   ]
+                   []
+               | Just seconds <- [stopped]
+               ]
         )
     , column
         [keyed "text", width roomForMarks, grow, padding 2 0 0 0]
         [ column
-            [keyed "names", gap 4, onTap (Visit lesson.url)]
+            [keyed "names", gap 4, onTap (attend topic lesson)]
             [ label
                 ( [keyed "title", ink (if isJust chosen then liftedDetail else foreground)]
                     <> display 650 17
                     <> [leading 21.25]
                 )
                 lesson.title
-            , label ([keyed "teacher", ink liftedDetail] <> body 400 14) lesson.teacher
+            , label
+                ([keyed "teacher", ink liftedDetail] <> body 400 14)
+                (lesson.teacher <> foldMap ((", parou em " <>) . clock) stopped)
             ]
         , row [keyed "marks", margin 4 0 0 0, gap 2] (maybe choices (pure . picked) chosen)
         ]
@@ -223,6 +239,7 @@ lecture setting model topic lesson =
   where
     hue = toneOf topic.track
     chosen = Map.lookup lesson.url model.watches
+    stopped = resumeAt model lesson
     (ground, pressed) = case setting of
       OnPage -> (lifted, liftedButton)
       Unfolded -> (bg, mix hue.tone bg 0.18)
@@ -270,9 +287,5 @@ toneFor = \case
   Skipped -> blue.tone
   Unhelpful -> orange.tone
 
-thumbnail :: Lesson -> Maybe Text
-thumbnail lesson = case T.breakOn "v=" lesson.url of
-  (_, rest)
-    | not (T.null rest) ->
-        Just ("https://i.ytimg.com/vi/" <> T.takeWhile (/= '&') (T.drop 2 rest) <> "/mqdefault.jpg")
-  _ -> Nothing
+thumbnail :: Lesson -> Text
+thumbnail lesson = "https://i.ytimg.com/vi/" <> videoOf lesson <> "/mqdefault.jpg"

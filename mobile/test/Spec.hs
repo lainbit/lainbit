@@ -6,6 +6,7 @@ import Data.Aeson qualified as Aeson
 import Data.Aeson.KeyMap qualified as KeyMap
 import Data.ByteString (ByteString)
 import Data.ByteString qualified as BS
+import Data.IORef (modifyIORef, newIORef, readIORef)
 import Data.List (nub, permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
@@ -23,6 +24,7 @@ import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
 import Lainbit.Exam (Board (Fuvest, Inep))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Format qualified as Format
+import Lainbit.Lessons (lessonsOf)
 import Lainbit.Mobile.Admission (Admission (..))
 import Lainbit.Mobile.Admission qualified as Admission
 import Lainbit.Mobile.Atlas (Chart (..), Edge (..), Place (..), chart, nodeHeight)
@@ -31,7 +33,16 @@ import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
 import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
-import Lainbit.Mobile.Lessons (Slice (..), isUnfolded, itemPage, lessonsIn, slices)
+import Lainbit.Mobile.Lessons
+  ( Slice (..)
+  , isUnfolded
+  , itemPage
+  , lessonsIn
+  , nextLesson
+  , resumeAt
+  , slices
+  , videoOf
+  )
 import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Model
   ( Aspect (ByBoard)
@@ -88,9 +99,12 @@ import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Settings qualified as Settings
 import Lainbit.Mobile.Studies (Studies (..))
 import Lainbit.Mobile.Syllabus qualified as Syllabus
+import Lainbit.Mobile.Theater (Step (PlayPause, Reach, Retry, Rewind), Theater (..))
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
 import Lainbit.Mock (Mock (..), Part (area), Sitting (..), Taken (..), averageOf, hitsOf)
+import Lainbit.Moment (Moment (..))
+import Lainbit.Moment qualified as Moment
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
 import Lainbit.Progress (emptyProgress)
@@ -104,7 +118,7 @@ import Lainbit.Study qualified as Study
 import Lainbit.Training (Focus (..), Pick (question), Subject (..))
 import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
-import Native.Runtime (App (..), Device (..), Window (..))
+import Native.Runtime (App (..), Device (..), Steering (..), Window (..))
 import Native.View hiding (Place)
 import System.Directory (createDirectoryIfMissing, getTemporaryDirectory, removePathForcibly)
 import System.FilePath ((</>))
@@ -1226,6 +1240,62 @@ main = hspec $ do
       gone <- dating [mark, warn, Milestones.Unmarking . rowAt Dates.Call]
       length gone.exam.dates `shouldBe` 0
 
+  describe "room" $ do
+    let slug = "primeiro-programa"
+        lessons = lessonsOf slug
+        (first, second) = (head' lessons, lessons !! 1)
+        enter lesson = Go (Room slug lesson.url)
+        reach seconds = Screening . Reach seconds
+        video = videoOf first
+        nextLesson' model = Study.topicAt slug >>= nextLesson model
+    it "keeps the player above what scrolls and shows the discipline below" $ do
+      keys <- keysIn . app.view <$> steps [enter first]
+      keys `shouldContain` ["theater", first.url <> "0"]
+      filter (`elem` keys) ["marks", "onward", "notes", "queue", "tabs"]
+        `shouldBe` ["marks", "onward", "notes", "queue", "tabs"]
+    it "remembers where the lecture stopped and starts there" $ do
+      left <- steps [enter first, reach 92 Playing, Back]
+      Map.lookup first.url left.places `shouldBe` Just 92
+      resumeAt left first `shouldBe` Just 92
+      back <- app.update (enter first) left
+      back.theater.start `shouldBe` 92
+    it "starts over what was barely begun" $ do
+      left <- steps [enter first, reach 9 Playing, Back, enter first]
+      left.theater.start `shouldBe` 0
+    it "marks the lecture as watched at the end and points to the next" $ do
+      ended <- steps [enter first, reach 1200 Ended]
+      Map.lookup first.url ended.watches `shouldBe` Just Watched
+      Map.member first.url ended.places `shouldBe` False
+      fmap ((.url) . snd) (nextLesson' ended) `shouldBe` Just second.url
+    it "does not undo a mark when the lecture ends again" $ do
+      ended <- steps [enter first, reach 1200 Ended, reach 3 Playing, reach 1200 Ended]
+      Map.lookup first.url ended.watches `shouldBe` Just Watched
+    it "puts the lecture left halfway before the others" $ do
+      left <- steps [enter second, reach 92 Paused, Back]
+      fmap ((.url) . snd) (nextLesson' left) `shouldBe` Just second.url
+    it "tries again from where it got stuck" $ do
+      again <- steps [enter first, reach 92 Playing, reach 0 Stuck, Screening Retry]
+      (again.theater.start, again.theater.attempt, again.theater.phase) `shouldBe` (92, 1, Waiting)
+    it "opens the lecture at the minute written in a note" $ do
+      opened <- steps [Visit (Moment.address (Moment video 65))]
+      opened.screens `shouldBe` [Room slug first.url, Journal]
+      opened.theater.start `shouldBe` 65
+    it "steers the player when the minute is of the lecture on screen" $ do
+      orders <- newIORef []
+      let steered = trail (deviceOn "." window) {steer = \order -> modifyIORef orders (<> [order])}
+          go model msg = model >>= steered.update msg
+          blank' = open window Nothing (fromGregorian 2026 1 1) emptyProgress
+      _ <-
+        foldl
+          go
+          (pure blank')
+          [ enter first
+          , reach 40 Playing
+          , Visit (Moment.address (Moment video 65))
+          , Screening Rewind
+          , Screening PlayPause
+          ]
+      readIORef orders `shouldReturn` [SeekTo 65, Resume, SeekTo 30, Halt]
   describe "clock" $ do
     let noon = UTCTime (fromGregorian 2026 1 1) 43200
         later seconds = addUTCTime seconds noon

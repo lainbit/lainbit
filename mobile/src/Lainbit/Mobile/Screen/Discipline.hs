@@ -30,7 +30,6 @@ import Lainbit.Roadmap
   , trackCourse
   , trackName
   )
-import Lainbit.Roadmap qualified as Roadmap
 import Lainbit.Study qualified as Study
 import Lainbit.Training (Focus (OnTopic))
 import Native.View
@@ -103,7 +102,7 @@ banner model topic =
       Just (_, lesson) ->
         [ pressed
             "watch"
-            (Visit lesson.url)
+            (attend topic lesson)
             [ icon "play" 20 letters [keyed "play"]
             , label ([keyed "text", ink letters] <> strong) "Assistir"
             , label

@@ -23,7 +23,7 @@ import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
 import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
-import Lainbit.Mobile.Lessons (courseOf, currentSlice, itemPage, studiesOf, trackKey)
+import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
@@ -42,6 +42,9 @@ import Lainbit.Mobile.Session
 import Lainbit.Mobile.Studies (Studies (..), toggled)
 import Lainbit.Mobile.Syllabus (Syllabus (..), turned)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
+import Lainbit.Mobile.Theater (Step (..), Theater (..), following, isRolling, placed, seated)
+import Lainbit.Moment (Moment (..))
+import Lainbit.Moment qualified as Moment
 import Lainbit.Notes
   ( Card (..)
   , Page (..)
@@ -58,11 +61,12 @@ import Lainbit.Progress qualified as Progress
 import Lainbit.Properties qualified as Properties
 import Lainbit.Questions qualified as Questions
 import Lainbit.Records (renameNote, reviseProgress, saveNote)
-import Lainbit.Roadmap (Status (..), Topic (..))
+import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..))
 import Lainbit.Store (exclusively, loadPages, trashPage, validName)
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
-import Native.Runtime (Device (browse, copy, play), Window (..))
+import Native.Runtime (Device (browse, copy, play, steer), Steering (..), Window (..))
+import Native.View (Playback (Ended, Playing))
 
 retreating :: Model -> Maybe Msg
 retreating model
@@ -74,8 +78,8 @@ retreating model
 
 update :: Device -> Msg -> Model -> IO Model
 update device msg model = case msg of
-  Go screen -> leave model >>= remember . charting . visiting screen >>= entering
-  Tab screen -> leave model >>= \left -> freshen left {screens = [screen]} >>= entering . charting
+  Go screen -> leave model >>= remember . seating . charting . visiting screen >>= entering
+  Tab screen -> leave model >>= \left -> freshen left {screens = [screen]} >>= entering . seating . charting
   ShowAnswer -> pure model {session = revealing model.session}
   Pick index -> pure model {session = choosing index model.session}
   Answer grade -> case facing model.session of
@@ -216,7 +220,7 @@ update device msg model = case msg of
   Train step -> training step model
   Back ->
     leave model >>= \left ->
-      preparing device . charting $
+      preparing device . seating . charting $
         left {screens = if length left.screens > 1 then drop 1 left.screens else left.screens}
   Toggle topic goal ->
     let changed = Study.toggled goal topic model.progress
@@ -224,7 +228,16 @@ update device msg model = case msg of
      in reviseWith (anchored topic) topic (if finished then changed {mark = Just Done} else changed)
   MarkAs mark topic -> reviseWith model topic (Study.marked mark topic model.progress)
   Restart topic -> reviseWith model topic Study.restarted
-  Visit address -> model <$ device.browse address
+  Visit address
+    | Just spot <- Moment.fromAddress address
+    , Just (topic, lesson) <- lessonShowing spot.video ->
+        if (videoOf . snd <$> attended model) == Just spot.video
+          then model <$ (device.steer (SeekTo spot.seconds) *> device.steer Resume)
+          else do
+            arrived <- again (attend topic lesson) model
+            pure arrived {theater = seated spot.seconds}
+    | otherwise -> model <$ device.browse address
+  Screening step -> screening step
   Choose choice -> do
     named <- settled model
     pure
@@ -373,6 +386,32 @@ update device msg model = case msg of
     training step now =
       keepPractice now {practice = trained now.exam step now.practice, choosing = Nothing}
         >>= practising device
+    screening = \case
+      PlayPause -> model <$ device.steer (if isRolling model.theater then Halt else Resume)
+      Rewind -> model <$ device.steer (SeekTo (max 0 (model.theater.seconds - 10)))
+      Retry ->
+        pure
+          model
+            { theater =
+                (seated model.theater.seconds) {attempt = model.theater.attempt + 1}
+            }
+      Reach seconds phase -> case attended model of
+        Just (topic, lesson)
+          | phase == Ended
+          , not (watched model lesson) ->
+              keeping lesson now >>= again (Watch topic lesson.url Watched)
+          | phase /= Playing || seconds `mod` 5 == 0 -> keeping lesson now
+        _ -> pure now
+        where
+          now = model {theater = following seconds phase model.theater}
+    keeping lesson now
+      | places == now.places = pure now
+      | otherwise = keepPlaces now {places}
+      where
+        places = placed lesson.url now.theater now.places
+    seating now = case attended now of
+      Just (_, lesson) -> now {theater = seated (fromMaybe 0 (resumeAt now lesson))}
+      Nothing -> now
     attending now = case (now.studies, listToMaybe now.screens >>= courseOf) of
       (Just studies, Just course)
         | studies.latest /= course -> keepStudies now {studies = Just studies {latest = course}}
@@ -397,7 +436,7 @@ update device msg model = case msg of
         [ info.name | name <- maybeToList (current now), info <- Tree.ancestors (map pageInfo now.pages) name
         ]
     leave now = do
-      named <- settled now
+      named <- maybe pure (keeping . snd) (attended now) now >>= settled
       pure
         named
           { choosing = Nothing
@@ -424,6 +463,11 @@ update device msg model = case msg of
 
 nestedIn :: PageName -> Block
 nestedIn holder = Block 0 (Properties.toText (Map.singleton "dentro" (Tree.inside holder)))
+
+attended :: Model -> Maybe (Topic, Lesson)
+attended model = case model.screens of
+  Room slug address : _ -> lessonAt slug address
+  _ -> Nothing
 
 current :: Model -> Maybe PageName
 current model = case model.screens of

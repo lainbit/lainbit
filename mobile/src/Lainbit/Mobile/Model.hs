@@ -43,6 +43,8 @@ import Lainbit.Mobile.Settings (Settings (..), standard)
 import Lainbit.Mobile.Studies (Studies, everything)
 import Lainbit.Mobile.Syllabus (Syllabus, untouched)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
+import Lainbit.Mobile.Theater (Theater, seated)
+import Lainbit.Mobile.Theater qualified as Theater
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
 import Lainbit.Progress (Mark (..), Progress (..))
 import Lainbit.Properties qualified as Properties
@@ -63,6 +65,7 @@ data Screen
   | Course
   | Areas (Maybe Track)
   | Discipline Slug
+  | Room Slug Text
   | Projects
   | Review
   | Vestibular Corner
@@ -130,6 +133,8 @@ data Model = Model
   , later :: Bool
   , teachers :: Map Text Text
   , watches :: Map Text Watch
+  , places :: Map Text Int
+  , theater :: Theater
   , today :: Day
   , pages :: [Page]
   , session :: Session
@@ -204,6 +209,7 @@ data Msg
   | Pace Int
   | Prefer Track (Maybe Text)
   | Watch Topic Text Watch
+  | Screening Theater.Step
   | Write PageName [Editor.Msg]
   | Typing PageName Text Int
   | Picked Int Int
@@ -238,6 +244,8 @@ open window store today progress =
     , later = False
     , teachers = Map.empty
     , watches = Map.empty
+    , places = Map.empty
+    , theater = seated 0
     , today
     , pages = []
     , session = begin []

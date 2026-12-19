@@ -10,6 +10,7 @@ import Data.Text qualified as T
 import Lainbit.Calendar (titleOf)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Lessons (lessonsOf)
+import Lainbit.Mobile.Lessons (attend)
 import Lainbit.Mobile.Model
 import Lainbit.Notes (PageInfo (..), pageInfo, sameName)
 import Lainbit.Roadmap (Lesson (..), Topic (..))
@@ -55,7 +56,7 @@ corners =
   , entry "Projetos" "computação" (Go Projects)
   ]
 lectures =
-  [ entry lesson.title ("aula de " <> topic.title) (Visit lesson.url)
+  [ entry lesson.title ("aula de " <> topic.title) (attend topic lesson)
   | topic <- curriculum
   , lesson <- lessonsOf topic.slug
   ]

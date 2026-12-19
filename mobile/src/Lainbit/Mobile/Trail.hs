@@ -32,6 +32,7 @@ import Lainbit.Mobile.Screen.Note (customizer, note)
 import Lainbit.Mobile.Screen.Projects (projects)
 import Lainbit.Mobile.Screen.Review (review)
 import Lainbit.Mobile.Screen.Review.Deck (deckOptions)
+import Lainbit.Mobile.Screen.Room (room, theaterOf)
 import Lainbit.Mobile.Screen.Start (start)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Settings (Settings (..))
@@ -65,6 +66,7 @@ view model =
       ( column
           [keyed "shell", wide, tall]
           ( [topBar (current /= Welcome) | not cramped]
+              <> [shown | Just (topic, lesson) <- [lecture], shown <- theaterOf model topic lesson cramped]
               <> [ stack
                      [keyed "body", grow]
                      ( scroll
@@ -118,6 +120,9 @@ view model =
       | null writing = 0
       | otherwise = 70
     current = fromMaybe Journal (listToMaybe model.screens)
+    lecture = case current of
+      Room slug address -> lessonAt slug address
+      _ -> Nothing
     over
       | Note name <- current
       , model.choosing
@@ -140,6 +145,7 @@ view model =
       Course -> course model
       Areas track -> areas model track
       Discipline slug -> maybe (course model) (discipline model) (Study.topicAt slug)
+      Room _ _ -> maybe (course model) (uncurry (room model)) lecture
       Projects -> projects model
       Review -> review model
       Vestibular corner' -> exam model corner'
@@ -152,6 +158,7 @@ view model =
       Course -> "course"
       Areas track -> "areas" <> maybe "" trackKey track
       Discipline slug -> "topic-" <> slug
+      Room _ address -> "room-" <> address
       Projects -> "projects"
       Review -> "review"
       Vestibular corner' -> "exam-" <> T.pack (show (shownAt model corner'))

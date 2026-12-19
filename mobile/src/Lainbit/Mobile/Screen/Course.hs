@@ -75,7 +75,7 @@ course model =
           [ watching
               green
               ("Assistir a aula " <> number n <> " de " <> topic.title)
-              (Visit lesson.url)
+              (attend topic lesson)
           , plain "Ver a disciplina" (Go (Discipline topic.slug))
           ]
         Nothing ->

@@ -248,7 +248,7 @@ heavens model =
     nextOfExam = find ((== Learning) . statusOf model) ofExam <|> find ((== Available) . statusOf model) ofExam
     ofExam = filter ((== Enem) . trackCourse . (.track)) curriculum
     invitation topic = case nextLesson model topic of
-      Just (index, lesson) -> ("Assistir a " <> lectureName index topic, Visit lesson.url)
+      Just (index, lesson) -> ("Assistir a " <> lectureName index topic, attend topic lesson)
       Nothing -> begin topic
     begin topic =
       ( (if statusOf model topic == Learning then "Continuar " else "Começar ") <> topic.title
@@ -430,7 +430,7 @@ lecturePanel :: Model -> Topic -> View Msg
 lecturePanel model topic = case nextLesson model topic of
   Just (index, lesson) ->
     panelled
-      (about (capitalized (lectureName index topic)) lesson.title (Visit lesson.url))
+      (about (capitalized (lectureName index topic)) lesson.title (attend topic lesson))
       (upcoming (drop index (lessonsIn model topic)))
   Nothing ->
     panelled
@@ -450,7 +450,7 @@ lecturePanel model topic = case nextLesson model topic of
           ([keyed "caption", ink muted, tracking 0.04, margin 4 10 6 10] <> tinyText)
           "DEPOIS DESTA"
           : [ column
-                [keyed lesson.url, padding 8 8 8 10, onTap (Visit lesson.url)]
+                [keyed lesson.url, padding 8 8 8 10, onTap (attend topic lesson)]
                 [entryOf [] lesson.title (number lesson.minutes <> " min")]
             | lesson <- take 3 later
             ]

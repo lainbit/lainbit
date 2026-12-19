@@ -16,15 +16,22 @@ module Lainbit.Mobile.Lessons
   , studiesOf
   , isStudying
   , courseOf
+  , attend
+  , videoOf
+  , resumeAt
+  , lessonAt
+  , lessonShowing
   ) where
 
+import Control.Applicative ((<|>))
+import Control.Monad (guard)
 import Data.List (find)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, listToMaybe, mapMaybe)
+import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Curriculum (essentials)
+import Lainbit.Curriculum (curriculum, essentials)
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Studies (Studies (..), only)
@@ -34,6 +41,7 @@ import Lainbit.Parts (Part (..), partsOf)
 import Lainbit.Roadmap
   ( Course (Computing, Enem)
   , Lesson (..)
+  , Slug
   , Status (..)
   , Topic (..)
   , Track (..)
@@ -62,7 +70,32 @@ lessonsIn :: Model -> Topic -> [Lesson]
 lessonsIn model topic = concatMap (\s -> s.lessons) (slices model topic)
 
 nextLesson :: Model -> Topic -> Maybe (Int, Lesson)
-nextLesson model topic = find (not . watched model . snd) (zip [1 ..] (lessonsIn model topic))
+nextLesson model topic = find started numbered <|> find (not . watched model . snd) numbered
+  where
+    started = isJust . resumeAt model . snd
+    numbered = zip [1 ..] (lessonsIn model topic)
+
+attend :: Topic -> Lesson -> Msg
+attend topic lesson = Go (Room topic.slug lesson.url)
+
+videoOf :: Lesson -> Text
+videoOf lesson = T.takeWhile (/= '&') (T.drop 2 (snd (T.breakOn "v=" lesson.url)))
+
+resumeAt :: Model -> Lesson -> Maybe Int
+resumeAt model lesson = do
+  seconds <- Map.lookup lesson.url model.places
+  guard (not (watched model lesson) && seconds >= 15 && seconds < lesson.minutes * 60 - 20)
+  pure seconds
+
+lessonAt :: Slug -> Text -> Maybe (Topic, Lesson)
+lessonAt slug address = do
+  topic <- Study.topicAt slug
+  (topic,) <$> find ((== address) . (.url)) (lessonsOf slug)
+
+lessonShowing :: Text -> Maybe (Topic, Lesson)
+lessonShowing video =
+  listToMaybe
+    [(topic, lesson) | topic <- curriculum, lesson <- lessonsOf topic.slug, videoOf lesson == video]
 
 watched :: Model -> Lesson -> Bool
 watched model lesson = Map.member lesson.url model.watches
@@ -123,8 +156,11 @@ isStudying model course = course `elem` (studiesOf model).courses
 courseOf :: Screen -> Maybe Course
 courseOf = \case
   Vestibular _ -> Just Enem
-  Discipline slug -> trackCourse . (.track) <$> Study.topicAt slug
+  Discipline slug -> ofTopic slug
+  Room slug _ -> ofTopic slug
   Course -> Just Computing
   Areas _ -> Just Computing
   Projects -> Just Computing
   _ -> Nothing
+  where
+    ofTopic slug = trackCourse . (.track) <$> Study.topicAt slug

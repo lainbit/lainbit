@@ -70,6 +70,7 @@ library
                       Lainbit.Mobile.Screen.Parts
                       Lainbit.Mobile.Screen.Projects
                       Lainbit.Mobile.Screen.Review
+                      Lainbit.Mobile.Screen.Room
                       Lainbit.Mobile.Screen.Start
                       Lainbit.Mobile.Screen.Review.Answer
                       Lainbit.Mobile.Screen.Review.Deck
@@ -82,6 +83,7 @@ library
                       Lainbit.Mobile.Studies
                       Lainbit.Mobile.Syllabus
                       Lainbit.Mobile.Tokens
+                      Lainbit.Mobile.Theater
                       Lainbit.Mobile.Trail
                       Lainbit.Mobile.Update
                       Lainbit.Mobile.Welcome

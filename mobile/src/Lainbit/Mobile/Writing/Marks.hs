@@ -13,6 +13,8 @@ import Lainbit.Mobile.Settings (Bullets (Dashes), Settings (..), textSize)
 import Lainbit.Mobile.Tokens hiding (line)
 import Lainbit.Mobile.Writing.Block
 import Lainbit.Mobile.Writing.Lettering
+import Lainbit.Moment (Moment (..))
+import Lainbit.Moment qualified as Moment
 import Lainbit.Numbered (shownAt)
 import Native.View
 
@@ -44,6 +46,25 @@ kindMark block = case block.line.kind of
             <> lettering
         )
         "💡"
+    ]
+  Timed marker ->
+    [ row
+        [ keyed "minute"
+        , height (high * 0.94)
+        , place Start Start
+        , margin 0 (markGap + 1) 0 0
+        , padding 0 9 0 7
+        , corner 9
+        , gap 5
+        , fill (faded block.tone 0.22)
+        , onTap (Model.Visit (Moment.address moment))
+        ]
+        [ icon "play-solid" 12 (legible block.tone) [keyed "play"]
+        , label
+            ([keyed "clock", single, ink (legible block.tone)] <> body 600 (textSize settings * 0.9))
+            (Moment.clock moment.seconds)
+        ]
+    | Just (_, moment) <- [Moment.leading marker]
     ]
   _ -> []
   where
