@@ -6,7 +6,7 @@ import Lainbit.Roadmap (Resource (..), Topic (..), Track (..))
 
 civilService :: [Topic]
 civilService =
-  concat [core, courts, police, revenue, banking, socialSecurity]
+  concat [core, courts, police, revenue, banking, socialSecurity, education]
 
 core :: [Topic]
 core =
@@ -619,5 +619,205 @@ socialSecurity =
           ]
       , project =
           "Resolva 60 questões do Cebraspe de provas do INSS sobre segurados e benefícios. Depois monte uma tabela com carência, renda e regra de transição de cada aposentadoria."
+      }
+  ]
+
+education :: [Topic]
+education =
+  [ Topic
+      { slug = "didatica"
+      , title = "Didática"
+      , track = Education
+      , prereqs = []
+      , summary =
+          "O que é ensinar e aprender, a relação pedagógica, o planejamento, as estratégias de ensino e a avaliação, como cobrados nas provas para professor e pedagogo."
+      , goals =
+          [ "Explicar o papel da didática e da relação entre professor, aluno e saber"
+          , "Planejar aulas com objetivos, conteúdos, estratégias e recursos coerentes"
+          , "Diferenciar avaliação diagnóstica, formativa e somativa"
+          , "Resolver questões sobre planejamento, ensino e avaliação"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHei7tKvUD6agO9yBYjfuzrA"
+          , Resource
+              "LDB atualizada, Lei 9.394 de 1996 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html"
+          , Resource
+              "BNCC da Educação Infantil e do Ensino Fundamental em PDF (MEC)"
+              "http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+          ]
+      , project =
+          "Resolver cerca de 30 questões de didática em provas para professor da FGV ou do Cebraspe. Depois escrever um plano de aula completo, com objetivo, conteúdo, estratégia e avaliação."
+      }
+  , Topic
+      { slug = "psicologia-educacao"
+      , title = "Psicologia da Educação"
+      , track = Education
+      , prereqs = []
+      , summary =
+          "Como a criança se desenvolve e aprende segundo Piaget, Vygotsky e Wallon, com o papel da afetividade e do professor, tema certo nas provas para professor e pedagogo."
+      , goals =
+          [ "Comparar as teorias de Piaget, Vygotsky e Wallon"
+          , "Relacionar desenvolvimento, aprendizagem e mediação docente"
+          , "Explicar o papel da afetividade na sala de aula"
+          , "Resolver questões sobre teorias da aprendizagem"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHcHWGaIXTP48g6_VKEKf_do"
+          , Resource
+              "ECA atualizado, Lei 8.069 de 1990 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html"
+          , Resource
+              "BNCC da Educação Infantil e do Ensino Fundamental em PDF (MEC)"
+              "http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+          ]
+      , project =
+          "Resolver cerca de 30 questões sobre Piaget, Vygotsky e Wallon em provas para professor da FGV ou do Cebraspe. Depois escrever um quadro comparativo dos três autores com um exemplo de sala de aula para cada um."
+      }
+  , Topic
+      { slug = "curriculo-escolar"
+      , title = "Currículo e Tendências Pedagógicas"
+      , track = Education
+      , prereqs = ["didatica"]
+      , summary =
+          "As teorias tradicionais, críticas e pós-críticas do currículo, as tendências pedagógicas, os documentos curriculares e o projeto político-pedagógico cobrados nas provas para professor e pedagogo."
+      , goals =
+          [ "Diferenciar teorias tradicionais, críticas e pós-críticas do currículo"
+          , "Reconhecer as tendências pedagógicas e seus autores"
+          , "Explicar o papel dos documentos curriculares e do projeto político-pedagógico"
+          , "Resolver questões sobre currículo e tendências pedagógicas"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdOz83XuTSFkSWYi1YkpP8P"
+          , Resource
+              "BNCC da Educação Infantil e do Ensino Fundamental em PDF (MEC)"
+              "http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+          , Resource
+              "LDB atualizada, Lei 9.394 de 1996 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html"
+          , Resource "Conselho Nacional de Educação (MEC)" "https://www.gov.br/mec/pt-br/cne"
+          ]
+      , project =
+          "Resolver cerca de 30 questões sobre currículo e tendências pedagógicas em provas para professor da FGV ou do Cebraspe. Depois escrever uma tabela com cada tendência, o papel do professor, o papel do aluno e um autor de referência."
+      }
+  , Topic
+      { slug = "legislacao-educacional"
+      , title = "Legislação Educacional"
+      , track = Education
+      , prereqs = []
+      , summary =
+          "A LDB com as mudanças recentes, o ECA, a Lei Brasileira de Inclusão, as Diretrizes Curriculares, a BNCC e o novo Plano Nacional de Educação, a base legal das provas para professor e pedagogo."
+      , goals =
+          [ "Explicar a organização da educação nacional segundo a LDB"
+          , "Reconhecer os direitos garantidos pelo ECA e pela Lei Brasileira de Inclusão"
+          , "Diferenciar as Diretrizes Curriculares, a BNCC e o Plano Nacional de Educação"
+          , "Resolver questões de legislação educacional com a lei atualizada"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (Michelle Carvalho)"
+              "https://www.youtube.com/playlist?list=PLzz4FSIJFAxtByDaWHqW9etadJJed7sL0"
+          , Resource
+              "LDB atualizada, Lei 9.394 de 1996 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html"
+          , Resource
+              "ECA atualizado, Lei 8.069 de 1990 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html"
+          , Resource
+              "Plano Nacional de Educação, Lei 15.388 de 2026 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html"
+          ]
+      , project =
+          "Resolver cerca de 30 questões de legislação em provas para professor da FGV ou do Cebraspe. Depois escrever um resumo de uma página da LDB com os deveres do Estado, as etapas da educação básica e a carga horária mínima."
+      }
+  , Topic
+      { slug = "educacao-inclusiva"
+      , title = "Educação Especial e Inclusiva"
+      , track = Education
+      , prereqs = ["didatica"]
+      , summary =
+          "A história e a legislação da inclusão, o atendimento educacional especializado, as dificuldades de aprendizagem e a acessibilidade na escola, como cobrados nas provas para professor e pedagogo."
+      , goals =
+          [ "Explicar a passagem da exclusão para a educação inclusiva"
+          , "Reconhecer os direitos do estudante com deficiência e o papel do atendimento especializado"
+          , "Planejar aulas e materiais acessíveis"
+          , "Resolver questões sobre educação especial e inclusiva"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdNMHdD4vKxA8H97hdhP8VU"
+          , Resource
+              "Lei Brasileira de Inclusão atualizada, Lei 13.146 de 2015 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html"
+          , Resource
+              "LDB atualizada, Lei 9.394 de 1996 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html"
+          ]
+      , project =
+          "Resolver cerca de 30 questões sobre educação especial e inclusiva em provas para professor da FGV ou do Cebraspe. Depois escrever a adaptação de uma atividade comum para um estudante com deficiência e explicar cada escolha."
+      }
+  , Topic
+      { slug = "alfabetizacao-letramento"
+      , title = "Alfabetização e Letramento"
+      , track = Education
+      , prereqs = ["psicologia-educacao"]
+      , summary =
+          "A psicogênese da língua escrita, a visão histórico-cultural, as contribuições da linguística, os métodos e a diferença entre alfabetizar e letrar, como cobrados nas provas para professor e pedagogo."
+      , goals =
+          [ "Explicar a psicogênese da língua escrita"
+          , "Diferenciar alfabetização e letramento"
+          , "Comparar perspectivas e métodos de alfabetização"
+          , "Resolver questões sobre aquisição da leitura e da escrita"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHfUxG3Wd0-0yV-8Sx7sKduc"
+          , Resource
+              "BNCC da Educação Infantil e do Ensino Fundamental em PDF (MEC)"
+              "http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+          , Resource
+              "Compromisso Nacional Criança Alfabetizada (MEC)"
+              "https://www.gov.br/mec/pt-br/crianca-alfabetizada"
+          ]
+      , project =
+          "Resolver cerca de 30 questões sobre alfabetização e letramento em provas para professor da FGV ou do Cebraspe. Depois escrever uma sequência didática curta para uma turma de 1º ano a partir de uma parlenda."
+      }
+  , Topic
+      { slug = "gestao-escolar"
+      , title = "Gestão Escolar"
+      , track = Education
+      , prereqs = ["legislacao-educacional"]
+      , summary =
+          "As concepções de gestão, a gestão democrática e participativa, a formação docente, as avaliações em larga escala e os recursos da escola, como cobrados nas provas para professor, pedagogo e diretor."
+      , goals =
+          [ "Comparar as concepções de gestão escolar"
+          , "Explicar a gestão democrática e os espaços de participação na escola"
+          , "Interpretar indicadores educacionais e avaliações em larga escala"
+          , "Resolver questões sobre gestão, formação docente e recursos da escola"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHcr81PeRofmgvMw-3hx0r0F"
+          , Resource
+              "LDB atualizada, Lei 9.394 de 1996 (Câmara dos Deputados)"
+              "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html"
+          , Resource
+              "Ideb (Inep)"
+              "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb"
+          , Resource
+              "Programa Dinheiro Direto na Escola (FNDE)"
+              "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pdde"
+          ]
+      , project =
+          "Resolver cerca de 30 questões sobre gestão escolar em provas para professor ou pedagogo da FGV ou do Cebraspe. Depois escrever um plano de ação de uma página para aumentar a participação das famílias no conselho escolar."
       }
   ]

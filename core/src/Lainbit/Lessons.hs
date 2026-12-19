@@ -4433,4 +4433,142 @@ lessons =
         , Lesson "Prof. Eduardo Tanaka" "Aula 226 - Questões Inéditas Seguro Desemprego Pescador Artesanal Seguro Defeso" "https://www.youtube.com/watch?v=D9ReT1-Pt4A" 10
         ]
       )
+    , ( "didatica"
+      , [ Lesson "UNIVESP" "Apresentação" "https://www.youtube.com/watch?v=0vx6R3FgYSo" 3
+        , Lesson "UNIVESP" "Didática e ensino escolar, múltiplos aspectos" "https://www.youtube.com/watch?v=SJuXaSm0vhs" 9
+        , Lesson "UNIVESP" "A relação pedagógica (1)" "https://www.youtube.com/watch?v=iDe7lOsWSgA" 10
+        , Lesson "UNIVESP" "Planejamento" "https://www.youtube.com/watch?v=TOi4XLtY6K8" 12
+        , Lesson "UNIVESP" "A identificação da didática" "https://www.youtube.com/watch?v=pDMjytkuJJw" 16
+        , Lesson "UNIVESP" "O aluno e o saber" "https://www.youtube.com/watch?v=-k1Qj1Mnd2g" 21
+        , Lesson "UNIVESP" "Breve história da educação no Brasil" "https://www.youtube.com/watch?v=eTYWvbW8XPw" 5
+        , Lesson "UNIVESP" "A relação pedagógica (2)" "https://www.youtube.com/watch?v=ia5r2Ff-5kc" 16
+        , Lesson "UNIVESP" "A aula, o ato pedagógico em si" "https://www.youtube.com/watch?v=CO58mB_hNoY" 19
+        , Lesson "UNIVESP" "Estratégias de ensino" "https://www.youtube.com/watch?v=vuvhKS-fApQ" 13
+        , Lesson "UNIVESP" "Conteúdos" "https://www.youtube.com/watch?v=bdSkSb2wEYk" 16
+        , Lesson "UNIVESP" "Planejamento de aula" "https://www.youtube.com/watch?v=otZP6XhiWx8" 17
+        , Lesson "UNIVESP" "Avaliação da aprendizagem, formativa ou somativa?" "https://www.youtube.com/watch?v=G5VEkMf5DRk" 16
+        , Lesson "UNIVESP" "Avaliação" "https://www.youtube.com/watch?v=beuoldA1eps" 13
+        , Lesson "UNIVESP" "O ensino e o aprendizado" "https://www.youtube.com/watch?v=ILy_PZ1e2y4" 19
+        , Lesson "UNIVESP" "Profissão docente" "https://www.youtube.com/watch?v=RMR0yk4RZKM" 15
+        , Lesson "UNIVESP" "Educação por competências no ensino básico, com Nilson Machado" "https://www.youtube.com/watch?v=GNh2goLlRcg" 14
+        ]
+      )
+    , ( "psicologia-educacao"
+      , [ Lesson "UNIVESP" "Apresentação e introdução da disciplina" "https://www.youtube.com/watch?v=74LyXVseCIg" 18
+        , Lesson "UNIVESP" "Relações entre os processos de desenvolvimento e de aprendizagem" "https://www.youtube.com/watch?v=bEYst4hlZQs" 13
+        , Lesson "UNIVESP" "Neurociência e educação inclusiva" "https://www.youtube.com/watch?v=0cx6GUifxIw" 12
+        , Lesson "UNIVESP" "Psicanálise e educação" "https://www.youtube.com/watch?v=UZIyEOfsfVI" 15
+        , Lesson "UNIVESP" "A epistemologia genética de Jean Piaget" "https://www.youtube.com/watch?v=_7HkwA_rVZA" 14
+        , Lesson "UNIVESP" "O papel do docente na aquisição do conhecimento em contexto escolar" "https://www.youtube.com/watch?v=I6J6Z_Rvkio" 11
+        , Lesson "UNIVESP" "A psicologia sócio-histórica de Vygotsky" "https://www.youtube.com/watch?v=UddkORw_P5M" 14
+        , Lesson "UNIVESP" "Uma didática para a pedagogia histórico-crítica" "https://www.youtube.com/watch?v=c3IantZE-38" 13
+        , Lesson "UNIVESP" "A psicogenética de Henri Wallon" "https://www.youtube.com/watch?v=Vq3KzirSXAU" 18
+        , Lesson "UNIVESP" "A afetividade na relação professor-aluno e no processo ensino-aprendizagem" "https://www.youtube.com/watch?v=k4C9TY4bQLY" 14
+        , Lesson "UNIVESP" "Vygotsky, Wallon e Piaget na prática pedagógica" "https://www.youtube.com/watch?v=XovuwtIORNs" 18
+        ]
+      )
+    , ( "curriculo-escolar"
+      , [ Lesson "UNIVESP" "Apresentação do curso" "https://www.youtube.com/watch?v=xjytbB7IAW8" 10
+        , Lesson "UNIVESP" "Currículo, história e concepções" "https://www.youtube.com/watch?v=YWys2JtHYrs" 19
+        , Lesson "UNIVESP" "Teorias tradicionais, pedagogia tradicional" "https://www.youtube.com/watch?v=S2EJaCn4kI8" 14
+        , Lesson "UNIVESP" "Teorias tradicionais, escolanovismo" "https://www.youtube.com/watch?v=-J2YXURxPXg" 16
+        , Lesson "UNIVESP" "Teorias tradicionais, tecnicismo" "https://www.youtube.com/watch?v=zLNex2F2yuQ" 16
+        , Lesson "UNIVESP" "Teorias críticas, reprodutivistas" "https://www.youtube.com/watch?v=JTNBzQy49pc" 21
+        , Lesson "UNIVESP" "Teorias críticas, reconceptualistas e neomarxistas" "https://www.youtube.com/watch?v=QLrYOm7tep0" 19
+        , Lesson "UNIVESP" "Teorias críticas, Nova Sociologia da Educação" "https://www.youtube.com/watch?v=ZSiUf7cxF1M" 13
+        , Lesson "UNIVESP" "Teorias críticas, pedagogia libertadora" "https://www.youtube.com/watch?v=Gx5MGxpz1BY" 17
+        , Lesson "UNIVESP" "Teorias críticas, pedagogia dos conteúdos" "https://www.youtube.com/watch?v=pz2NxQYws48" 17
+        , Lesson "UNIVESP" "Teorias pós-críticas, multiculturalismo crítico" "https://www.youtube.com/watch?v=pPGT6ZWTfwU" 19
+        , Lesson "UNIVESP" "Teorias pós-críticas, estudos feministas e teoria queer" "https://www.youtube.com/watch?v=o3bLXPwkKVM" 20
+        , Lesson "UNIVESP" "Teorias pós-críticas, pós-modernismo" "https://www.youtube.com/watch?v=m9e9sAF1eCo" 12
+        , Lesson "UNIVESP" "Teorias pós-críticas, pós-estruturalismo" "https://www.youtube.com/watch?v=NKNimSPNvb0" 18
+        , Lesson "UNIVESP" "Teorias pós-críticas, pós-colonialismo" "https://www.youtube.com/watch?v=lh-27JpCxc4" 18
+        , Lesson "UNIVESP" "Teorias pós-críticas, estudos culturais" "https://www.youtube.com/watch?v=qhXkCr70CHs" 21
+        , Lesson "UNIVESP" "Teorias pós-críticas, princípios curriculares" "https://www.youtube.com/watch?v=0LoNnmhG_GM" 14
+        , Lesson "UNIVESP" "Políticas curriculares" "https://www.youtube.com/watch?v=RrXnHwuJB24" 15
+        , Lesson "UNIVESP" "Documentos curriculares" "https://www.youtube.com/watch?v=WBQdlBh6Ezo" 23
+        , Lesson "UNIVESP" "Projeto político-pedagógico" "https://www.youtube.com/watch?v=M_1gCThR1aE" 22
+        , Lesson "UNIVESP" "Revisão" "https://www.youtube.com/watch?v=qD7xl0ZZjhk" 16
+        ]
+      )
+    , ( "legislacao-educacional"
+      , [ Lesson "Michelle Carvalho" "Aula 1 - Lei de Diretrizes e Bases da Educação (LDB)" "https://www.youtube.com/watch?v=a56PuyE0bSg" 12
+        , Lesson "Michelle Carvalho" "Aula 2 - Lei de Diretrizes e Bases da Educação (LDB)" "https://www.youtube.com/watch?v=PF2wk3tDN3A" 11
+        , Lesson "Michelle Carvalho" "Aula 3 - Lei de Diretrizes e Bases da Educação (LDB)" "https://www.youtube.com/watch?v=0R_68aFAUxo" 12
+        , Lesson "Michelle Carvalho" "Aula 4 - Lei de Diretrizes e Bases da Educação (LDB)" "https://www.youtube.com/watch?v=ffceiGboOSY" 14
+        , Lesson "Michelle Carvalho" "Aula 5 - Lei de Diretrizes e Bases da Educação (LDB)" "https://www.youtube.com/watch?v=IizOPINJv8c" 10
+        , Lesson "Michelle Carvalho" "Aula 6 - Lei de Diretrizes e Bases da Educação (LDB)" "https://www.youtube.com/watch?v=YAUbo2r83jY" 14
+        , Lesson "Michelle Carvalho" "Aula 1 - Alterações da LDB (2024 a 2026)" "https://www.youtube.com/watch?v=wnh_Kh4vfhY" 19
+        , Lesson "Michelle Carvalho" "Aula 2 - Alterações da LDB (2024 a 2026)" "https://www.youtube.com/watch?v=FWUF33eXYxE" 28
+        , Lesson "Michelle Carvalho" "Aula 1 - Estatuto da Criança e do Adolescente (ECA)" "https://www.youtube.com/watch?v=3-7TbdzL_Qo" 16
+        , Lesson "Michelle Carvalho" "Aula 2 - Estatuto da Criança e do Adolescente (ECA)" "https://www.youtube.com/watch?v=BZH4aRduJFc" 14
+        , Lesson "Michelle Carvalho" "Aula 3 - Estatuto da Criança e do Adolescente (ECA)" "https://www.youtube.com/watch?v=VCTimgkFpLU" 16
+        , Lesson "Michelle Carvalho" "Aula 4 - Estatuto da Criança e do Adolescente (ECA)" "https://www.youtube.com/watch?v=GIp024FIZU4" 11
+        , Lesson "Michelle Carvalho" "Aula 5 - Estatuto da Criança e do Adolescente (ECA)" "https://www.youtube.com/watch?v=9gHIYdV4rso" 10
+        , Lesson "Michelle Carvalho" "Aula 6 - Estatuto da Criança e do Adolescente (ECA)" "https://www.youtube.com/watch?v=5H4usb9aXxk" 13
+        , Lesson "Michelle Carvalho" "Aula 1 - Lei Brasileira de Inclusão (Lei 13.146/2015)" "https://www.youtube.com/watch?v=9VfbAr-kiPA" 13
+        , Lesson "Michelle Carvalho" "Aula 2 - Lei Brasileira de Inclusão (Lei 13.146/2015)" "https://www.youtube.com/watch?v=bH8st1BNSm0" 14
+        , Lesson "Michelle Carvalho" "Aula 1 - Diretrizes Curriculares da Educação Básica (Resolução CNE/CEB 4/2010)" "https://www.youtube.com/watch?v=2O9nCBlBfjw" 21
+        , Lesson "Michelle Carvalho" "Aula 2 - Diretrizes Curriculares da Educação Básica (Resolução CNE/CEB 4/2010)" "https://www.youtube.com/watch?v=Zxe5bdmyUW8" 18
+        , Lesson "Michelle Carvalho" "Aula 1 - BNCC, introdução" "https://www.youtube.com/watch?v=atAlAXaDM_8" 17
+        , Lesson "Michelle Carvalho" "Aula 2 - BNCC, competências gerais" "https://www.youtube.com/watch?v=TWsUAe8of1I" 14
+        , Lesson "Michelle Carvalho" "Aula 1 - Plano Nacional de Educação (Lei 15.388/2026)" "https://www.youtube.com/watch?v=62C-3jk97DA" 29
+        ]
+      )
+    , ( "educacao-inclusiva"
+      , [ Lesson "UNIVESP" "Apresentação" "https://www.youtube.com/watch?v=ggRUwXPPVic" 3
+        , Lesson "UNIVESP" "Aspectos históricos da educação inclusiva" "https://www.youtube.com/watch?v=WeeiCmoOokc" 21
+        , Lesson "UNIVESP" "Mecanismos, paradigmas sociais e perspectivas conceituais" "https://www.youtube.com/watch?v=NUmA2KGG5S4" 21
+        , Lesson "UNIVESP" "Normas e direitos fundamentais, políticas públicas e legislações" "https://www.youtube.com/watch?v=fJ7b4E6V0wg" 14
+        , Lesson "UNIVESP" "Análise crítica das políticas públicas de inclusão" "https://www.youtube.com/watch?v=f87N50sl540" 14
+        , Lesson "UNIVESP" "Aspectos da educação especial, mundo, países, estados e municípios" "https://www.youtube.com/watch?v=a3YzVyIv3UY" 17
+        , Lesson "UNIVESP" "Metodologias para o atendimento educacional especializado" "https://www.youtube.com/watch?v=UuEte3373Yo" 15
+        , Lesson "UNIVESP" "Atendimento educacional especializado na instituição escolar" "https://www.youtube.com/watch?v=dlkQkhBNKOA" 16
+        , Lesson "UNIVESP" "Estratégias para ensino colaborativo" "https://www.youtube.com/watch?v=MzPO54L9m0w" 14
+        , Lesson "UNIVESP" "Estudos de caso, criando ambientes acessíveis para a inclusão" "https://www.youtube.com/watch?v=u8r36SUIl14" 18
+        , Lesson "UNIVESP" "Conceitos, reflexões e práticas pedagógicas, estudos de caso" "https://www.youtube.com/watch?v=HzbDo-LPbLM" 29
+        , Lesson "UNIVESP" "Educação especial e educação inclusiva, educação para todos" "https://www.youtube.com/watch?v=lEcPZQ_bQX8" 8
+        , Lesson "UNIVESP" "Dificuldades de aprendizagem e suas implicações no cotidiano" "https://www.youtube.com/watch?v=TtG3tnM4jpg" 30
+        , Lesson "UNIVESP" "Funcionamento executivo, TDAH e possibilidades inclusivas" "https://www.youtube.com/watch?v=FZlKlQadC6g" 16
+        , Lesson "UNIVESP" "Estratégias pedagógicas para dificuldades de aprendizagem" "https://www.youtube.com/watch?v=eyLVQlA938k" 22
+        , Lesson "UNIVESP" "Desenvolvimento de materiais didáticos inclusivos" "https://www.youtube.com/watch?v=eLc3rbMzyDQ" 19
+        , Lesson "UNIVESP" "Casos práticos, adaptação de materiais e aulas inclusivas" "https://www.youtube.com/watch?v=toK36WpkAhY" 14
+        , Lesson "UNIVESP" "Acessibilidade, tecnologias digitais e assistivas na educação" "https://www.youtube.com/watch?v=Q00jFdEtU6Q" 23
+        , Lesson "UNIVESP" "Desenvolvimento de projetos de intervenção pedagógica" "https://www.youtube.com/watch?v=iqR-jPtV2dI" 19
+        , Lesson "UNIVESP" "Implementando estratégias de inclusão, casos e exemplos" "https://www.youtube.com/watch?v=NRoUCQpygiw" 18
+        , Lesson "UNIVESP" "Práticas pedagógicas inclusivas à pessoa com deficiência" "https://www.youtube.com/watch?v=Rs_4BCga76w" 17
+        , Lesson "UNIVESP" "Revisão geral dos conteúdos" "https://www.youtube.com/watch?v=VYFu8QSvHws" 18
+        ]
+      )
+    , ( "alfabetizacao-letramento"
+      , [ Lesson "UNIVESP" "Alfabetização e a psicogênese da língua escrita" "https://www.youtube.com/watch?v=HYD_UYxbF90" 15
+        , Lesson "UNIVESP" "Alfabetização e a perspectiva histórico-cultural" "https://www.youtube.com/watch?v=BIucrnTckQA" 15
+        , Lesson "UNIVESP" "Alfabetização e linguística (1)" "https://www.youtube.com/watch?v=fJt0dui4SX8" 14
+        , Lesson "UNIVESP" "Alfabetização e linguística (2)" "https://www.youtube.com/watch?v=Q8Q8HewzJ9s" 14
+        , Lesson "UNIVESP" "Alfabetização e letramento, caminhos e descaminhos" "https://www.youtube.com/watch?v=TGOtWRgHBUc" 14
+        , Lesson "UNIVESP" "Alfabetização e letramento literário" "https://www.youtube.com/watch?v=lOzakTgjfBg" 14
+        , Lesson "UNIVESP" "Alfabetização e analfabetismo" "https://www.youtube.com/watch?v=8FUe5M0NPFA" 13
+        , Lesson "UNIVESP" "Alfabetização e o método sociolinguístico" "https://www.youtube.com/watch?v=AfW88U-B7oY" 15
+        , Lesson "UNIVESP" "Norma culta e oralidade" "https://www.youtube.com/watch?v=HwmOaMVHqZM" 19
+        ]
+      )
+    , ( "gestao-escolar"
+      , [ Lesson "UNIVESP" "Apresentação" "https://www.youtube.com/watch?v=kuZ9p_CY2t8" 15
+        , Lesson "UNIVESP" "Concepções de gestão (1)" "https://www.youtube.com/watch?v=dBEPCGmQfso" 11
+        , Lesson "UNIVESP" "Concepções de gestão (2)" "https://www.youtube.com/watch?v=W0sh1ak15kI" 14
+        , Lesson "UNIVESP" "Gestão democrática, centralização versus descentralização" "https://www.youtube.com/watch?v=wcGVjlw0XcU" 15
+        , Lesson "UNIVESP" "Gestão democrática" "https://www.youtube.com/watch?v=8PO-G2VNl_Q" 14
+        , Lesson "UNIVESP" "Gestão participativa (1)" "https://www.youtube.com/watch?v=96tYQ6_NfqI" 17
+        , Lesson "UNIVESP" "Gestão participativa (2)" "https://www.youtube.com/watch?v=aSPI27SNlOM" 15
+        , Lesson "UNIVESP" "Gestão e formação docente (1)" "https://www.youtube.com/watch?v=HFAcYzk8Ddk" 17
+        , Lesson "UNIVESP" "Gestão e formação docente (2)" "https://www.youtube.com/watch?v=k2KAN5Izhhk" 16
+        , Lesson "UNIVESP" "Políticas e indicadores de larga escala, impactos e desafios para a gestão (1)" "https://www.youtube.com/watch?v=kE_R7Qq1BJM" 22
+        , Lesson "UNIVESP" "Políticas e indicadores de larga escala, impactos e desafios para a gestão (2)" "https://www.youtube.com/watch?v=k4oTBrPweB0" 13
+        , Lesson "UNIVESP" "Recursos financeiros na escola" "https://www.youtube.com/watch?v=CWR7AC7J53o" 11
+        , Lesson "UNIVESP" "Práticas de gestores (1)" "https://www.youtube.com/watch?v=x5XSCseA67c" 18
+        , Lesson "UNIVESP" "Práticas de gestores (2)" "https://www.youtube.com/watch?v=qGp2oSjnvVc" 13
+        , Lesson "UNIVESP" "Semana de revisão (1)" "https://www.youtube.com/watch?v=p5bOLqQ7Wa8" 9
+        , Lesson "UNIVESP" "Semana de revisão (2)" "https://www.youtube.com/watch?v=ZN5HLpW-9D4" 15
+        ]
+      )
     ]

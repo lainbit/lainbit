@@ -68,6 +68,7 @@ data Track
   | Revenue
   | Banking
   | SocialSecurity
+  | Education
   deriving stock (Show, Read, Eq, Ord, Enum, Bounded, Generic)
   deriving anyclass (ToJSON, FromJSON, ToJSONKey, FromJSONKey)
 
@@ -101,6 +102,7 @@ trackName = \case
   Revenue -> "Fiscal"
   Banking -> "Bancária"
   SocialSecurity -> "INSS"
+  Education -> "Educação"
 
 trackCourse :: Track -> Course
 trackCourse track

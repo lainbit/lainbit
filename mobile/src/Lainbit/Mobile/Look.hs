@@ -76,6 +76,7 @@ toneOf = \case
   Revenue -> green
   Banking -> yellow
   SocialSecurity -> coral
+  Education -> pink
 
 blue, yellow, purple, coral, green, orange, pink, lime, sand :: Tone
 blue = light 0x8cc8ff 0x95cdf8 0x0b2a55 0x234a88 "blue"
