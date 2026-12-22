@@ -3,10 +3,12 @@ module Lainbit.View.Room (Props, mkRoom, lostRoom) where
 import Prelude
 
 import Data.Array as Array
+import Data.Foldable (traverse_)
 import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (onAltShortcut)
+import Lainbit.Dom.Element (box, nearest, scrollTo, withId)
 import Lainbit.Dom.Event (preventing)
 import Lainbit.Lessons (Mark(..), clock, markOf, resumeAt, videoOf)
 import Lainbit.Lessons as Lessons
@@ -75,6 +77,12 @@ mkRoom = component "Room" \props@{ topic, lesson, classroom } -> React.do
       , onFailed: setFailed <<< Just
       , onLeave: keep
       }
+
+  useEffect video do
+    withId screenId \screen -> do
+      { top } <- box screen
+      when (top < 0.0) (nearest ".room" screen >>= traverse_ (scrollTo "start"))
+    pure (pure unit)
 
   useEffect { video, seconds } (onAltShortcut "KeyM" stamp)
   useEffect video do
