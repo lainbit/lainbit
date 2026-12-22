@@ -449,6 +449,10 @@
   overflow: hidden;
   border-radius: 26px;
   background: var(--raised);
+
+  &.tone-purple {
+    --plate: #2b2463;
+  }
 }
 
 .day-panel-head {
@@ -456,7 +460,7 @@
   display: flex;
   align-items: flex-end;
   min-height: 124px;
-  padding: 18px 120px 16px 22px;
+  padding: 14px 120px 14px 14px;
   background: var(--thumb, url(scenery/purple-thumb.webp)) center 60% / cover no-repeat, var(--tone);
   color: var(--front, #fff8ea);
 
@@ -482,8 +486,11 @@
 
 .day-panel-title {
   display: grid;
-  gap: 4px;
+  gap: 2px;
   min-width: 0;
+  padding: 8px 14px 10px;
+  border-radius: 16px;
+  background: var(--plate, #fff8ea);
 
   & small {
     overflow: hidden;
@@ -491,7 +498,6 @@
     font-weight: 600;
     text-overflow: ellipsis;
     white-space: nowrap;
-    opacity: 0.85;
   }
 
   & strong {

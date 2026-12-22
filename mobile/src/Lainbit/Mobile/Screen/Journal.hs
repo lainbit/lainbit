@@ -351,18 +351,27 @@ panelled shown inside =
             [keyed "art", width 104, height 104, contain, place End End, margin 0 12 6 0]
             shown.picture
         , column
-            [keyed "title", wide, place Start End, padding 0 120 16 22, gap 4]
-            [ label
-                ( [keyed "caption", ink shown.hue.front, alpha 0.85, single]
-                    <> body 600 13.5
-                    <> [leading 20.9]
-                )
-                shown.caption
-            , label
-                ( [keyed "name", atMost 2, ink shown.hue.front, leading 25.3, tracking (-0.01)]
-                    <> display 650 22
-                )
-                shown.title
+            [keyed "title", wide, place Start End, padding 0 120 14 14]
+            [ column
+                [ keyed "plate"
+                , hug
+                , padding 8 14 10 14
+                , corner radius.card
+                , fill (if shown.hue.dark then shown.hue.ground else paper)
+                , gap 2
+                ]
+                [ label
+                    ( [keyed "caption", ink shown.hue.front, single]
+                        <> body 600 13.5
+                        <> [leading 20.9]
+                    )
+                    shown.caption
+                , label
+                    ( [keyed "name", atMost 2, ink shown.hue.front, leading 25.3, tracking (-0.01)]
+                        <> display 650 22
+                    )
+                    shown.title
+                ]
             ]
         ]
     , column [keyed "body", padding 12 14 14 14, gap 2] inside
