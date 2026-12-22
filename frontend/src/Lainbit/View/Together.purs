@@ -22,6 +22,7 @@ import Lainbit.Together.Store as Store
 import Lainbit.Types (Topic)
 import Lainbit.View.Together.Dock (mkDock)
 import Lainbit.View.Together.Film (mkFilm)
+import Lainbit.View.Together.Gate (waiting)
 import Lainbit.View.Together.Grove (mkGrove)
 import Lainbit.View.Together.Lobby (mkLobby)
 import Lainbit.View.Together.Modal (mkModal)
@@ -156,6 +157,7 @@ mkTogether = do
     pure case view of
       Nothing -> empty
       Just seen -> case seen.outcome of
+        Inside session | session.code == code && not session.door.isInside -> waiting { session, quit, grove }
         Inside session | session.code == code -> inside seen session
         Inside _ | code == "" -> empty
         Inside _ -> lobby { code, full: false, elsewhere: true }

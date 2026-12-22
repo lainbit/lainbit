@@ -33,6 +33,14 @@ type Words =
   , invite :: String
   , invited :: String
   , leave :: String
+  , knocking :: String
+  , askedHost :: String
+  , nobodyInside :: String
+  , giveUp :: String
+  , wantsIn :: String -> String
+  , letIn :: String
+  , notNow :: String
+  , guarded :: String
   , looking :: String
   , offline :: String
   , blocked :: String
@@ -119,6 +127,14 @@ pt =
   , invite: "Convidar"
   , invited: "Link copiado"
   , leave: "Sair da sala"
+  , knocking: "Toc, toc"
+  , askedHost: "Seu pedido apareceu na sala. Alguém de dentro precisa aceitar."
+  , nobodyInside: "Ninguém de dentro está na sala agora. Seu pedido aparece assim que alguém chegar."
+  , giveUp: "Desistir"
+  , wantsIn: \name -> (if name == "" then "Alguém" else name) <> " quer entrar"
+  , letIn: "Deixar entrar"
+  , notNow: "Agora não"
+  , guarded: "Conversa cifrada, só entra quem vocês aceitarem."
   , looking: "Abrindo a sala…"
   , blocked: "A rede de um de vocês está bloqueando a conexão. Continuo tentando, mas trocar o Wi-Fi pelo 4G costuma resolver."
   , offline: "A internet oscilou e ninguém novo consegue entrar por enquanto."
@@ -202,6 +218,14 @@ en =
   , invite: "Invite"
   , invited: "Link copied"
   , leave: "Leave room"
+  , knocking: "Knock, knock"
+  , askedHost: "Your request showed up in the room. Someone inside needs to accept it."
+  , nobodyInside: "Nobody from the room is here right now. Your request shows up as soon as someone arrives."
+  , giveUp: "Give up"
+  , wantsIn: \name -> (if name == "" then "Someone" else name) <> " wants to join"
+  , letIn: "Let in"
+  , notNow: "Not now"
+  , guarded: "Encrypted chat, only people you accept get in."
   , looking: "Opening the room…"
   , blocked: "The network on one side is blocking the connection. I keep trying, but switching from Wi-Fi to mobile data usually fixes it."
   , offline: "The connection wobbled and nobody new can join for now."

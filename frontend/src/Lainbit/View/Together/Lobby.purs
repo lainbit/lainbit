@@ -5,12 +5,13 @@ import Prelude
 import Data.Array as Array
 import Data.Maybe (Maybe(..), maybe)
 import Data.String (trim)
+import Effect.Class (liftEffect)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Dom (onEdit)
 import Lainbit.Dom.Event (preventing)
 import Lainbit.Route (Route(..), navigate)
-import Lainbit.Together.Cipher (randomCode)
+import Lainbit.Together.Pass as Pass
 import Lainbit.Together.Relay as Relay
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Rooms (Saved)
@@ -41,12 +42,19 @@ mkLobby = do
 
       enter room who = do
         setFailed false
-        Api.run (const (Session.quit *> setFailed true)) (Session.enter room who) pure
+        attend (Session.enter room who)
+
+      attend request = Api.run (const (Session.quit *> setFailed true)) request pure
 
       go = when (trim name /= "") do
-        room <- if isNew then randomCode 16 else pure code
-        when isNew (navigate (Together room))
-        enter room { name: trim name, tone }
+        let who = { name: trim name, tone }
+        if isNew then do
+          setFailed false
+          attend do
+            pass <- Pass.found
+            liftEffect (navigate (Together pass.code))
+            Session.open pass who
+        else enter code who
 
       visit room = do
         navigate (Together room)

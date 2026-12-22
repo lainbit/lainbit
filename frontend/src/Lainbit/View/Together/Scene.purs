@@ -18,6 +18,7 @@ import Lainbit.Route (encodeSegment)
 import Lainbit.Together.Media (Stream)
 import Lainbit.Together.Media as Media
 import Lainbit.Together.Mesh (capacity)
+import Lainbit.Together.Pass as Pass
 import Lainbit.Together.Room (Card, Pace, Phase(..), Room)
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Session as Session
@@ -25,6 +26,7 @@ import Lainbit.Together.Stage as Stage
 import Lainbit.Together.Store (Session)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Together.Film (Film)
+import Lainbit.View.Together.Gate (guestsAt)
 import Lainbit.View.Together.Grove (Grove, bloomed, painted, seat)
 import Lainbit.View.Together.Head (headOf, peeking)
 import Lainbit.Words.Together (words)
@@ -65,13 +67,14 @@ type Scene =
   }
 
 scene :: Scene -> JSX
-scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, title, shown } = R.header
+scene { session: session@{ code, room, door, inReach, isBlocked, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, title, shown } = R.header
   { id: sceneId
   , className: "together-scene" <> if mode == Island then "" else " is-focused"
   , children:
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
       , if mode == Island then title else empty
       , recordingNote room
+      , guestsAt door
       ] <> (if mode == Island then island else focused) <>
         [ if isBlocked then R.p { className: "together-hint", role: "status", children: [ R.text words.blocked ] } else empty
         , if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
@@ -105,6 +108,7 @@ scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, is
             ]
         }
     , tools
+    , if isAlone && Pass.isGuarded code then said words.guarded else empty
     , if not inReach then R.p { className: "together-hint", role: "status", children: [ R.text (if isAlone then words.looking else words.offline) ] }
       else if isAlone then R.a { className: "together-whatsapp", href: "https://wa.me/?text=" <> encodeSegment (words.inviteText link), target: "_blank", rel: "noreferrer", children: [ peeking "green", R.span_ [ Icon.whatsApp, R.text words.whatsApp ] ] }
       else empty

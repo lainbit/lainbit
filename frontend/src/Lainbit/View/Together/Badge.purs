@@ -48,7 +48,7 @@ mkTogetherBadge = do
       pure (when (isJust shown) (window >>= Window.document >>= HTMLDocument.setTitle title))
 
     pure case outcome of
-      Inside { code, room } | route /= Together code -> R.div
+      Inside { code, room, door } | route /= Together code -> R.div
         { className: "exam-timer together-badge"
         , children:
             [ R.a
@@ -57,6 +57,8 @@ mkTogetherBadge = do
                     [ R.strong_ [ R.text (timeOf room) ]
                     , R.span_
                         [ R.text case Array.last room.talk of
+                            _ | not door.isInside -> words.knocking
+                            _ | Just guest <- Array.head door.guests -> words.wantsIn guest.name
                             _ | not (Array.null (Room.recorders room)) -> words.recordedBy (map _.name (Room.recorders room))
                             Just line | line.kind == Spoken && line.from /= room.self && moment - line.at < 15000.0 -> words.said line.name line.text
                             _ -> words.people (1 + Array.length (Room.present room))
