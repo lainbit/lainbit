@@ -1,5 +1,7 @@
 module Lainbit.Together.Session
-  ( begin
+  ( admit
+  , begin
+  , dismiss
   , enter
   , entitle
   , finish
@@ -7,6 +9,7 @@ module Lainbit.Together.Session
   , leave
   , loadSelf
   , mark
+  , open
   , pick
   , place
   , quit
@@ -38,6 +41,8 @@ import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Together.Cipher (randomCode)
 import Lainbit.Together.Mesh as Mesh
+import Lainbit.Together.Pass (Pass)
+import Lainbit.Together.Pass as Pass
 import Lainbit.Together.Room (Kind(..), Message(..), Pace, Person, Phase, Table(..))
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Rooms as Rooms
@@ -48,7 +53,10 @@ import Web.HTML.Window (sessionStorage)
 import Web.Storage.Storage as Web
 
 enter :: String -> { name :: String, tone :: String } -> Aff Unit
-enter code { name, tone } = do
+enter code who = Pass.recall code >>= flip open who
+
+open :: Pass -> { name :: String, tone :: String } -> Aff Unit
+open pass@{ code } { name, tone } = do
   self <- liftEffect do
     leave
     Storage.write selfKey { name, tone }
@@ -58,10 +66,10 @@ enter code { name, tone } = do
     saved <- Rooms.revisit code
     pulse <- setInterval 1000 tick
     unhook <- onWindow "pagehide" (const leave)
-    Ref.write (Just { session: { code, room: (Room.fresh { self, name, tone, since }) { title = saved >>= _.title }, inReach: false, isBlocked: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, asking: Set.empty }) live
+    Ref.write (Just { session: { code, room: (Room.fresh { self, name, tone, since }) { title = saved >>= _.title }, door: { isInside: Pass.isInside pass, hasHost: false, guests: [] }, inReach: false, isBlocked: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, asking: Set.empty }) live
     tell
     pure self
-  mesh <- Mesh.join { code, self } (handlers self)
+  mesh <- Mesh.join { pass, self, name, tone } (handlers self)
   liftEffect do
     found <- Ref.read live
     case found of
@@ -73,6 +81,12 @@ enter code { name, tone } = do
 handlers :: String -> Mesh.Handlers
 handlers self =
   { refusal: Room.encode Full
+  , onDoor: \told -> mine $ withLive \{ session: before } -> do
+      let door = told { guests = map known told.guests }
+      when (before.door /= door) do
+        moment <- now
+        revise \session -> session { door = door, room = if door.isInside && not before.door.isInside then session.room { since = moment } else session.room }
+        unless (Array.null (Array.difference door.guests before.door.guests)) chime
   , onJoin: \peer -> mine do
       change (Room.meet peer)
       withLive \{ session, mesh } -> do
@@ -88,6 +102,8 @@ handlers self =
   , onText: \peer text -> mine (traverse_ (receive peer) (Room.decode text))
   }
   where
+  known guest = guest { tone = if Array.elem guest.tone Room.tones then guest.tone else "blue" }
+
   mine effect = withLive \{ session } -> when (session.room.self == self) effect
 
 receive :: String -> Message -> Effect Unit
@@ -133,6 +149,12 @@ note :: Kind -> Person -> Effect Unit
 note kind { id, card } = do
   at <- now
   change (Room.say { from: id, name: card.name, tone: card.tone, text: "", kind, at })
+
+admit :: String -> Effect Unit
+admit guest = withLive \{ mesh } -> for_ mesh \found -> found.admit guest
+
+dismiss :: String -> Effect Unit
+dismiss guest = withLive \{ mesh } -> for_ mesh \found -> found.dismiss guest
 
 wave :: Effect Unit
 wave = withLive \{ session, mesh } -> do

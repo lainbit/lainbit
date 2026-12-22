@@ -1,16 +1,19 @@
-module Lainbit.Together.Mesh (Mesh, Handlers, capacity, join) where
+module Lainbit.Together.Mesh (Door, Guest, Handlers, Mesh, capacity, join) where
 
 import Prelude hiding (join)
 
 import Control.Parallel (parTraverse)
 import Data.Array as Array
 import Data.Either (Either(..))
-import Data.Foldable (for_, traverse_)
+import Data.Foldable (all, any, for_, traverse_)
+import Data.FoldableWithIndex (foldMapWithIndex, forWithIndex_)
 import Data.Int (toNumber)
 import Data.Map (Map)
 import Data.Map as Map
-import Data.Maybe (Maybe(..), maybe)
+import Data.Maybe (Maybe(..), isNothing, maybe)
 import Data.Nullable (null)
+import Data.Set (Set)
+import Data.Set as Set
 import Data.String as String
 import Effect (Effect)
 import Effect.Aff (Aff, Milliseconds(..), attempt, delay, joinFiber, launchAff, launchAff_)
@@ -19,6 +22,8 @@ import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Lainbit.Together.Cipher as Cipher
 import Lainbit.Together.Media (Incoming, Outgoing)
+import Lainbit.Together.Pass (Pass, Vow(..))
+import Lainbit.Together.Pass as Pass
 import Lainbit.Together.Relay (Relay)
 import Lainbit.Together.Relay as Relay
 import Lainbit.Together.Socket (Socket)
@@ -32,11 +37,18 @@ type Mesh =
   { send :: String -> String -> Effect Unit
   , broadcast :: String -> Effect Unit
   , feed :: Outgoing -> Effect Unit
+  , admit :: String -> Effect Unit
+  , dismiss :: String -> Effect Unit
   , leave :: Effect Unit
   }
 
+type Guest = { id :: String, name :: String, tone :: String }
+
+type Door = { isInside :: Boolean, hasHost :: Boolean, guests :: Array Guest }
+
 type Handlers =
   { refusal :: String
+  , onDoor :: Door -> Effect Unit
   , onJoin :: String -> Effect Unit
   , onText :: String -> String -> Effect Unit
   , onMedia :: String -> Incoming -> Effect Unit
@@ -45,9 +57,20 @@ type Handlers =
   , onBlocked :: Boolean -> Effect Unit
   }
 
-type Link = { id :: String, wire :: Wire }
+type Queue = Ref { isBusy :: Boolean, acts :: Array (Aff Unit) }
 
-type Attempt = { wire :: Wire, peer :: Ref (Maybe String), isOpen :: Ref Boolean }
+type Attempt =
+  { id :: String
+  , wire :: Wire
+  , peer :: Ref (Maybe String)
+  , isOpen :: Ref Boolean
+  , key :: Ref (Maybe String)
+  , isShown :: Ref Boolean
+  , media :: Ref (Maybe Incoming)
+  , queue :: Queue
+  }
+
+type Link = { attempt :: Attempt, key :: String, name :: String, tone :: String, isMember :: Boolean }
 
 type Line = { tracker :: String, socket :: Socket, isLive :: Ref Boolean }
 
@@ -58,6 +81,10 @@ type Net =
   , isOver :: Ref Boolean
   , waiting :: Ref (Map String Attempt)
   , links :: Ref (Map String Link)
+  , joined :: Ref (Set String)
+  , dismissed :: Ref (Set String)
+  , pass :: Ref Pass
+  , card :: { name :: String, tone :: String }
   , lines :: Ref (Map String Line)
   , outgoing :: Ref Outgoing
   , relays :: Array Relay
@@ -74,33 +101,49 @@ trackers = [ "wss://tracker.openwebtorrent.com", "wss://tracker.webtorrent.dev" 
 finders :: Array String
 finders = [ "stun:stun.cloudflare.com:3478", "stun:stun.l.google.com:19302" ]
 
-join :: { code :: String, self :: String } -> Handlers -> Aff Mesh
-join { code, self } handlers = do
-  swarm <- String.take 20 <$> Cipher.fingerprint ("lainbit:room:" <> code)
-  secret <- Cipher.key ("lainbit:key:" <> code)
+join :: { pass :: Pass, self :: String, name :: String, tone :: String } -> Handlers -> Aff Mesh
+join { pass: first, self, name, tone } handlers = do
+  swarm <- String.take 20 <$> Cipher.fingerprint ("lainbit:room:" <> first.code)
+  secret <- Cipher.key ("lainbit:key:" <> first.code)
   relays <- Relay.relays
   liftEffect do
     isOver <- Ref.new false
     waiting <- Ref.new Map.empty
     links <- Ref.new Map.empty
+    joined <- Ref.new Set.empty
+    dismissed <- Ref.new Set.empty
+    pass <- Ref.new first
     lines <- Ref.new Map.empty
     outgoing <- Ref.new { voice: null, screen: null, camera: null }
     blocked <- Ref.new Map.empty
     isHurrying <- Ref.new false
-    let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, lines, outgoing, relays, blocked, isHurrying }
+    let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, joined, dismissed, pass, card: { name, tone }, lines, outgoing, relays, blocked, isHurrying }
     for_ trackers \tracker -> dial net tracker 0
     pure
-      { send: \peer text -> Ref.read links >>= Map.lookup peer >>> traverse_ (Wire.send text <<< _.wire)
-      , broadcast: \text -> Ref.read links >>= traverse_ (Wire.send text <<< _.wire)
+      { send: \peer text -> Map.lookup peer <$> company net >>= traverse_ (Wire.send text <<< _.attempt.wire)
+      , broadcast: \text -> company net >>= traverse_ (Wire.send text <<< _.attempt.wire)
       , feed: \streams -> do
           Ref.write streams outgoing
-          Ref.read links >>= traverse_ (Wire.feed streams <<< _.wire)
+          company net >>= traverse_ (Wire.feed streams <<< _.attempt.wire)
+      , admit: admit net
+      , dismiss: \peer -> do
+          found <- Map.lookup peer <$> Ref.read links
+          for_ found \{ key } -> Ref.modify_ (Set.insert key) dismissed
+          tellDoor net
       , leave: do
           Ref.write true isOver
           Ref.read lines >>= traverse_ (Socket.close <<< _.socket)
           Ref.read waiting >>= traverse_ (Wire.close <<< _.wire)
-          Ref.read links >>= traverse_ (Wire.close <<< _.wire)
+          Ref.read links >>= traverse_ (Wire.close <<< _.attempt.wire)
       }
+
+company :: Net -> Effect (Map String Link)
+company net = do
+  joined <- Ref.read net.joined
+  Map.filterKeys (flip Set.member joined) <$> Ref.read net.links
+
+isFull :: Net -> Effect Boolean
+isFull net = Ref.read net.joined <#> \joined -> Set.size joined >= capacity - 1
 
 during :: Net -> Effect Unit -> Effect Unit
 during net effect = do
@@ -140,8 +183,8 @@ tellReach net = Ref.read net.lines >>= net.handlers.onReach <<< not <<< Map.isEm
 
 gather :: Net -> Int -> Aff (Array Tracker.Offer)
 gather net amount = do
-  isFull <- liftEffect (Map.size <$> Ref.read net.links) <#> (_ >= capacity - 1)
-  if isFull then pure [] else Array.catMaybes <$> parTraverse (const (prepare net)) (Array.range 1 amount)
+  hasEveryone <- liftEffect (isFull net)
+  if hasEveryone then pure [] else Array.catMaybes <$> parTraverse (const (prepare net)) (Array.range 1 amount)
 
 speak :: Net -> Line -> Boolean -> Array String -> Array Tracker.Offer -> Aff Unit
 speak net line isFirst stale offers = whileLive do
@@ -240,54 +283,203 @@ hurry net = do
 begin :: Net -> String -> Ref (Maybe String) -> Effect Attempt
 begin net id peer = do
   isOpen <- Ref.new false
+  key <- Ref.new Nothing
+  isShown <- Ref.new false
+  media <- Ref.new Nothing
+  queue <- Ref.new { isBusy: false, acts: [] }
   holder <- Ref.new Nothing
   wire <- Wire.create finders net.relays
     { onOpen: do
         Ref.write true isOpen
-        during net $ withBoth holder \wire from -> linked net from { id, wire }
-    , onText: \text -> during net $ withBoth holder \_ from -> do
-        isKnown <- Map.member from <$> Ref.read net.links
-        when (isKnown || text == net.handlers.refusal) (net.handlers.onText from text)
-    , onMedia: \incoming -> during net $ withBoth holder \_ from -> do
-        current <- Map.lookup from <$> Ref.read net.links
-        when (map _.id current == Just id) (net.handlers.onMedia from incoming)
-    , onClose: during net $ withBoth holder \wire from -> do
-        Wire.close wire
-        current <- Map.lookup from <$> Ref.read net.links
-        when (map _.id current == Just id) do
-          Ref.modify_ (Map.delete from) net.links
-          net.handlers.onLeave from
-          hurry net
+        during net $ withBoth holder \attempt from -> do
+          enqueue queue (introduce net attempt)
+          launchAff_ do
+            delay (Milliseconds 15000.0)
+            proven <- liftEffect (Ref.read key)
+            when (isNothing proven) (liftEffect (Wire.close attempt.wire *> lost net attempt from))
+    , onText: \text -> during net $ withBoth holder \attempt from ->
+        enqueue queue (listen net attempt from text)
+    , onMedia: \incoming -> during net $ withBoth holder \attempt from -> do
+        Ref.write (Just incoming) media
+        current <- Map.lookup from <$> company net
+        when (map _.attempt.id current == Just attempt.id) (net.handlers.onMedia from incoming)
+    , onClose: during net $ withBoth holder \attempt from -> do
+        Wire.close attempt.wire
+        lost net attempt from
     }
-  Ref.write (Just wire) holder
-  pure { wire, peer, isOpen }
+  let made = { id, wire, peer, isOpen, key, isShown, media, queue }
+  Ref.write (Just made) holder
+  pure made
   where
   withBoth holder effect = do
-    wire <- Ref.read holder
+    attempt <- Ref.read holder
     from <- Ref.read peer
-    for_ ({ wire: _, from: _ } <$> wire <*> from) \found -> effect found.wire found.from
+    for_ ({ attempt: _, from: _ } <$> attempt <*> from) \found -> effect found.attempt found.from
 
-linked :: Net -> String -> Link -> Effect Unit
-linked net peer link = do
+enqueue :: Queue -> Aff Unit -> Effect Unit
+enqueue queue act = do
+  { isBusy } <- Ref.read queue
+  if isBusy then Ref.modify_ (\now -> now { acts = Array.snoc now.acts act }) queue
+  else do
+    Ref.modify_ _ { isBusy = true } queue
+    launchAff_ (drain act)
+  where
+  drain current = do
+    _ <- attempt current
+    rest <- liftEffect (Array.uncons <<< _.acts <$> Ref.read queue)
+    case rest of
+      Just { head, tail } -> do
+        liftEffect (Ref.modify_ _ { acts = tail } queue)
+        drain head
+      Nothing -> liftEffect (Ref.modify_ _ { isBusy = false } queue)
+
+introduce :: Net -> Attempt -> Aff Unit
+introduce net one = do
+  prints <- liftEffect (Wire.prints one.wire)
+  pass <- liftEffect (Ref.read net.pass)
+  for_ prints \found -> do
+    proof <- Pass.prove found net.card pass
+    liftEffect do
+      Wire.send (Pass.encode (Shown proof)) one.wire
+      Ref.write (Pass.isInside pass) one.isShown
+
+listen :: Net -> Attempt -> String -> String -> Aff Unit
+listen net one from text = case Pass.decode text of
+  Just (Shown proof) -> do
+    before <- liftEffect (Ref.read one.key)
+    when (all (_ == proof.key) before) (examine net one from proof)
+  Just (Granted chain) -> do
+    pass <- liftEffect (Ref.read net.pass)
+    unless (Pass.isInside pass) do
+      Pass.accepted chain pass >>= traverse_ \next -> do
+        liftEffect do
+          Ref.write next net.pass
+          during net (tellDoor net)
+        settle net one from
+        links <- liftEffect (Ref.read net.links)
+        liftEffect $ forWithIndex_ links \peer { attempt: other } ->
+          when (other.id /= one.id) (enqueue other.queue (settle net other peer))
+  Nothing -> liftEffect $ during net do
+    key <- Ref.read one.key
+    current <- Map.lookup from <$> Ref.read net.links
+    hasJoined <- Set.member from <$> Ref.read net.joined
+    for_ current \link -> when (Just link.key == key && link.isMember && (hasJoined || text == net.handlers.refusal))
+      (net.handlers.onText from text)
+
+examine :: Net -> Attempt -> String -> Pass.Proof -> Aff Unit
+examine net one from proof = do
+  { code } <- liftEffect (Ref.read net.pass)
+  prints <- liftEffect (Wire.prints one.wire)
+  isReal <- maybe (pure false) (\found -> Pass.proves code found proof) prints
+  isMember <- if Pass.isGuarded code then Pass.vouches code proof.key proof.chain else pure true
+  if not isReal then liftEffect (Wire.close one.wire)
+  else do
+    liftEffect $ during net do
+      Ref.write (Just proof.key) one.key
+      seat net from { attempt: one, key: proof.key, name: String.take 24 (String.trim proof.name), tone: proof.tone, isMember }
+    settle net one from
+
+seat :: Net -> String -> Link -> Effect Unit
+seat net peer link = do
   links <- Ref.read net.links
+  hasEveryone <- isFull net
   case Map.lookup peer links of
     Just current
-      | current.id < link.id -> Wire.close link.wire
-      | otherwise -> do
-          keep links
-          Wire.close current.wire
+      | current.key == link.key -> do
+          let both = link { isMember = current.isMember || link.isMember }
+          if current.attempt.id <= link.attempt.id then do
+            keep links both { attempt = current.attempt }
+            when (current.attempt.id /= link.attempt.id) (closeSoon link.attempt.wire)
+          else do
+            keep links both
+            hasJoined <- Set.member peer <$> Ref.read net.joined
+            when hasJoined (connect net peer link.attempt)
+            closeSoon current.attempt.wire
+      | link.isMember && not current.isMember -> do
+          keep links link
+          Wire.close current.attempt.wire
+      | otherwise -> Wire.close link.attempt.wire
     Nothing
-      | Map.size links >= capacity - 1 -> do
-          Wire.send net.handlers.refusal link.wire
-          launchAff_ do
-            delay (Milliseconds 1000.0)
-            liftEffect (Wire.close link.wire)
-      | otherwise -> do
-          keep links
-          net.handlers.onJoin peer
+      | hasEveryone -> refuse net link.attempt
+      | not link.isMember && Map.size (Map.filter (not <<< _.isMember) links) >= capacity -> Wire.close link.attempt.wire
+      | otherwise -> keep links link
   where
-  keep links = do
-    Ref.write (Map.insert peer link links) net.links
+  keep links next = do
+    Ref.write (Map.insert peer next links) net.links
     Ref.modify_ (Map.delete peer) net.blocked
     tellBlocked net
-    Ref.read net.outgoing >>= flip Wire.feed link.wire
+    tellDoor net
+
+settle :: Net -> Attempt -> String -> Aff Unit
+settle net one peer = do
+  isInside <- liftEffect (Pass.isInside <$> Ref.read net.pass)
+  isShown <- liftEffect (Ref.read one.isShown)
+  when (isInside && not isShown) (introduce net one)
+  when isInside (liftEffect (during net (welcome net peer)))
+
+welcome :: Net -> String -> Effect Unit
+welcome net peer = do
+  found <- Map.lookup peer <$> Ref.read net.links
+  hasJoined <- Set.member peer <$> Ref.read net.joined
+  hasEveryone <- isFull net
+  for_ found \{ attempt: one, isMember } -> do
+    isShown <- Ref.read one.isShown
+    when (isMember && isShown && not hasJoined)
+      if hasEveryone then do
+        Ref.modify_ (Map.delete peer) net.links
+        refuse net one
+        tellDoor net
+      else do
+        Ref.modify_ (Set.insert peer) net.joined
+        tellDoor net
+        net.handlers.onJoin peer
+        connect net peer one
+
+connect :: Net -> String -> Attempt -> Effect Unit
+connect net peer one = do
+  Ref.read net.outgoing >>= flip Wire.feed one.wire
+  Ref.read one.media >>= traverse_ (net.handlers.onMedia peer)
+
+admit :: Net -> String -> Effect Unit
+admit net peer = do
+  found <- Map.lookup peer <$> Ref.read net.links
+  for_ found \link -> enqueue link.attempt.queue do
+    pass <- liftEffect (Ref.read net.pass)
+    hasEveryone <- liftEffect (isFull net)
+    when (Pass.isInside pass && not hasEveryone) do
+      chain <- Pass.admit link.key pass
+      liftEffect $ during net do
+        Wire.send (Pass.encode (Granted chain)) link.attempt.wire
+        Ref.modify_ (Map.update (\now -> Just (if now.key == link.key then now { isMember = true } else now)) peer) net.links
+        welcome net peer
+
+refuse :: Net -> Attempt -> Effect Unit
+refuse net one = do
+  Wire.send net.handlers.refusal one.wire
+  closeSoon one.wire
+
+closeSoon :: Wire -> Effect Unit
+closeSoon wire = launchAff_ do
+  delay (Milliseconds 2000.0)
+  liftEffect (Wire.close wire)
+
+lost :: Net -> Attempt -> String -> Effect Unit
+lost net one peer = during net do
+  current <- Map.lookup peer <$> Ref.read net.links
+  when (map _.attempt.id current == Just one.id) do
+    hasJoined <- Set.member peer <$> Ref.read net.joined
+    Ref.modify_ (Map.delete peer) net.links
+    Ref.modify_ (Set.delete peer) net.joined
+    when hasJoined (net.handlers.onLeave peer)
+    tellDoor net
+    hurry net
+
+tellDoor :: Net -> Effect Unit
+tellDoor net = do
+  isInside <- Pass.isInside <$> Ref.read net.pass
+  dismissed <- Ref.read net.dismissed
+  links <- Ref.read net.links
+  let
+    outside = Map.filter (\{ key, isMember } -> not isMember && not (Set.member key dismissed)) links
+    guests = foldMapWithIndex (\id { name, tone } -> [ { id, name, tone } ]) outside
+  net.handlers.onDoor { isInside, hasHost: any _.isMember links, guests: if isInside then guests else [] }

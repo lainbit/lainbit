@@ -34,13 +34,14 @@ import Effect.Ref as Ref
 import Effect.Timer (IntervalId)
 import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Together.Media (Incoming, Recorder, Stream)
-import Lainbit.Together.Mesh (Mesh)
+import Lainbit.Together.Mesh (Door, Mesh)
 import Lainbit.Together.Room (Room)
 import Lainbit.Together.Room as Room
 
 type Session =
   { code :: String
   , room :: Room
+  , door :: Door
   , inReach :: Boolean
   , isBlocked :: Boolean
   , pictures :: Map String Stream

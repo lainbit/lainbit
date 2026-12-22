@@ -196,6 +196,22 @@ export const create =
     return wire;
   };
 
+const printOf = (description: RTCSessionDescription | null): string | null => {
+  const lines = description?.sdp.match(/^a=fingerprint:.+$/gim) ?? [];
+  const [only, ...rest] = new Set(lines.map((line) => line.trim().toLowerCase()));
+
+  return only && rest.length === 0 && only.startsWith("a=fingerprint:sha-256 ") ? only : null;
+};
+
+export const printsImpl =
+  ({ connection }: Wire) =>
+  (): { mine: string; theirs: string } | null => {
+    const mine = printOf(connection.currentLocalDescription);
+    const theirs = printOf(connection.currentRemoteDescription);
+
+    return mine && theirs ? { mine, theirs } : null;
+  };
+
 export const offerImpl = (wire: Wire) => async (): Promise<string> => {
   const { connection } = wire;
 
