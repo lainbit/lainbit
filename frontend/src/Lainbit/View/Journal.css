@@ -449,20 +449,19 @@
   overflow: hidden;
   border-radius: 26px;
   background: var(--raised);
-
-  &.tone-purple {
-    --plate: #2b2463;
-  }
 }
 
 .day-panel-head {
   position: relative;
-  display: flex;
-  align-items: flex-end;
-  min-height: 124px;
-  padding: 14px 120px 14px 14px;
-  background: var(--thumb, url(scenery/purple-thumb.webp)) center 60% / cover no-repeat, var(--tone);
-  color: var(--front, #fff8ea);
+  display: block;
+  color: var(--text);
+
+  &::before {
+    display: block;
+    height: 104px;
+    background: var(--thumb, url(scenery/purple-thumb.webp)) center 60% / cover no-repeat, var(--tone);
+    content: "";
+  }
 
   &:hover {
     text-decoration: none;
@@ -470,10 +469,10 @@
 
   & .art {
     position: absolute;
-    right: 12px;
-    bottom: 6px;
-    width: 104px;
-    height: 104px;
+    top: 6px;
+    right: 16px;
+    width: 94px;
+    height: 94px;
     object-fit: contain;
     filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.18));
     transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -488,12 +487,11 @@
   display: grid;
   gap: 2px;
   min-width: 0;
-  padding: 8px 14px 10px;
-  border-radius: 16px;
-  background: var(--plate, #fff8ea);
+  padding: 16px 22px 0;
 
   & small {
     overflow: hidden;
+    color: var(--muted);
     font-size: 13.5px;
     font-weight: 600;
     text-overflow: ellipsis;
@@ -514,7 +512,7 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  padding: 12px 12px 14px;
+  padding: 6px 12px 14px;
 }
 
 .day-panel-caption {

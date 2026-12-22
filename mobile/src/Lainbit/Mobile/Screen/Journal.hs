@@ -342,39 +342,30 @@ panelled :: Panel -> [View Msg] -> View Msg
 panelled shown inside =
   column
     [keyed "panel", margin 0 20 28 20, corner radius.sheet, fill raised]
-    [ stack
-        [keyed "head", wide, height 124, fill shown.hue.tone, onTap shown.target]
-        [ image
-            [keyed "scene", wide, tall, filledAt 0.5 0.6]
-            ("scenery/" <> shown.hue.scene <> "-thumb.webp")
-        , image
-            [keyed "art", width 104, height 104, contain, place End End, margin 0 12 6 0]
-            shown.picture
+    [ column
+        [keyed "head", wide, onTap shown.target]
+        [ stack
+            [keyed "landscape", wide, height 104, fill shown.hue.tone]
+            [ image
+                [keyed "scene", wide, tall, filledAt 0.5 0.6]
+                ("scenery/" <> shown.hue.scene <> "-thumb.webp")
+            , image
+                [keyed "art", width 94, height 94, contain, place End End, margin 0 16 4 0]
+                shown.picture
+            ]
         , column
-            [keyed "title", wide, place Start End, padding 0 120 14 14]
-            [ column
-                [ keyed "plate"
-                , hug
-                , padding 8 14 10 14
-                , corner radius.card
-                , fill (if shown.hue.dark then shown.hue.ground else paper)
-                , gap 2
-                ]
-                [ label
-                    ( [keyed "caption", ink shown.hue.front, single]
-                        <> body 600 13.5
-                        <> [leading 20.9]
-                    )
-                    shown.caption
-                , label
-                    ( [keyed "name", atMost 2, ink shown.hue.front, leading 25.3, tracking (-0.01)]
-                        <> display 650 22
-                    )
-                    shown.title
-                ]
+            [keyed "title", wide, padding 16 24 0 24, gap 2]
+            [ label
+                ([keyed "caption", ink muted, single] <> body 600 13.5 <> [leading 20.9])
+                shown.caption
+            , label
+                ( [keyed "name", atMost 2, ink foreground, leading 25.3, tracking (-0.01)]
+                    <> display 650 22
+                )
+                shown.title
             ]
         ]
-    , column [keyed "body", padding 12 14 14 14, gap 2] inside
+    , column [keyed "body", padding 6 14 14 14, gap 2] inside
     ]
 
 remark :: Text -> View Msg
