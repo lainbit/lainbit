@@ -77,6 +77,7 @@ const stale = (event: Fetching): Promise<Response> => {
 const isFresh = (path: string): boolean =>
   path === "/" ||
   path.endsWith(".html") ||
+  path.startsWith("/anatomy/") ||
   ["/app.js", "/style.css", "/roadmap.json", "/roadmap.en.json"].includes(path);
 
 scope.addEventListener("install", (event) => {
