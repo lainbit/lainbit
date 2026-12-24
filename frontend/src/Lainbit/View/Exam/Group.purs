@@ -95,6 +95,7 @@ mkGroup = do
                   , { corner: Sisu, label: "Sisu", mark: "is-cap" }
                   , { corner: Dates, label: "Datas", mark: "is-alarm" }
                   , { corner: Questions "", label: "Questões", mark: "is-sheet" }
+                  , { corner: Anatomy, label: "Corpo humano", mark: "is-cell" }
                   ]
               )
           , timer unit

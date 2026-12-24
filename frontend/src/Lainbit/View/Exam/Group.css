@@ -143,6 +143,12 @@
     clip-path: inset(0 0 0 4px);
   }
 
+  &.is-cell {
+    background-image: url(art/Biology.webp);
+    background-position: center;
+    background-size: contain;
+  }
+
   &.is-sheet {
     background-image: url(art/sheet.webp);
     background-position: -22px -11.5px;

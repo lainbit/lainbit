@@ -3,6 +3,7 @@ module Lainbit.View.Exam (mkExam) where
 import Prelude
 
 import Lainbit.Route (Corner(..))
+import Lainbit.View.Exam.Anatomy (mkAnatomy)
 import Lainbit.View.Exam.Dates (mkDates)
 import Lainbit.View.Exam.Desk (Desk)
 import Lainbit.View.Exam.Essay (mkEssay)
@@ -32,6 +33,7 @@ mkExam = do
   sisu <- mkSisu
   dates <- mkDates
   timer <- mkTimer
+  anatomy <- mkAnatomy
   pure \corner desk -> case corner of
     Today | desk.plan.ready -> today (timer unit) desk
     Week | desk.plan.ready -> week desk
@@ -41,6 +43,7 @@ mkExam = do
     Mocks -> mocks desk
     Sitting id -> sitting { desk, timer: timer unit, id }
     Sisu -> sisu desk
+    Anatomy -> anatomy unit
     Dates -> dates desk
     Questions topic -> questions { desk, topic }
     _ -> setup desk
