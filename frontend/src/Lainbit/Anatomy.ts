@@ -199,6 +199,10 @@ export const mountImpl =
         roughness: 0.48,
         side: three.DoubleSide,
       });
+      const base = part.id.endsWith("_lung") ? 0.45 : part.id === "skin" ? 0.1 : 1;
+      material.transparent = base < 1;
+      material.opacity = base;
+      material.depthWrite = base >= 1;
       const mesh = new three.Mesh(geometry, material);
       mesh.position.copy(center);
       mesh.name = part.id;
@@ -219,7 +223,7 @@ export const mountImpl =
         mesh,
         points,
         center,
-        opacity: part.id === "skin" ? 0.1 : 1,
+        opacity: base,
       });
     };
 
