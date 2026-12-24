@@ -30,6 +30,12 @@ review what you learned.
   </tr>
 </table>
 
+## Human body
+
+For biology, there is an [interactive human body](https://lainbit.com/app#/vestibular/anatomia) with a muscle map,
+regions, organ systems and a 3D view. The models come from
+<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">BodyParts3D, © The Database Center for Life Science</a>, CC BY 4.0.
+
 ## Run locally
 
 Needs GHC 9.6+, Cabal and Node.

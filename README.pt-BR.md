@@ -43,4 +43,9 @@ seu navegador. O servidor local salva tudo como arquivos Markdown.
   </tr>
 </table>
 
+Para biologia, há um [corpo humano interativo](https://lainbit.com/app#/vestibular/anatomia)
+com mapa dos músculos, regiões, sistemas, órgãos e visão 3D. Os modelos são do
+[BodyParts3D, © The Database Center for Life Science](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html),
+licença CC BY 4.0.
+
 Para rodar, testar e publicar, veja o [README em inglês](README.md#run-locally).
