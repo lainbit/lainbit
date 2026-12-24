@@ -63,6 +63,8 @@ type Marks =
   , muscle :: String
   , lit :: Array String
   , hunting :: Boolean
+  , right :: String
+  , wrong :: String
   , essential :: Array String
   , onArea :: String -> Effect Unit
   , onMuscle :: String -> Effect Unit
@@ -116,12 +118,18 @@ mkFigures = component "BodyMap" \{ chart, marks } -> React.do
       [ zone, path ] -> Svg.path
         { key: "area" <> show index
         , d: path
-        , className: "map-area" <> if marks.area /= zone then "" else if Array.null marks.lit && marks.muscle == "" then " is-lit" else " is-near"
+        , className: "map-area" <> shade zone
         , onClick: handler_ (marks.onArea zone)
         , onMouseMove: over (marks.areaName zone)
         , onMouseLeave: leave
         }
       _ -> empty
+
+    shade zone
+      | marks.right /= "" = if zone == marks.right then " is-right" else if zone == marks.wrong then " is-wrong" else ""
+      | marks.area /= zone = ""
+      | Array.null marks.lit && marks.muscle == "" = " is-lit"
+      | otherwise = " is-near"
 
     muscle index = case _ of
       [ name, _, path ] | kept name -> Svg.path
@@ -135,6 +143,7 @@ mkFigures = component "BodyMap" \{ chart, marks } -> React.do
       _ -> empty
 
     tone name
+      | marks.right /= "" = " is-faint"
       | marks.muscle /= "" = if marks.muscle == name then " is-lit" else " is-dim"
       | Array.null marks.lit = if marks.area == "" then "" else " is-dim"
       | Array.elem name marks.lit = " is-lit"

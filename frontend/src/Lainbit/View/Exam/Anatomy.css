@@ -6,6 +6,9 @@
   --hide-over: light-dark(#cfc3c8, #474056);
   --near: light-dark(#f6cdb9, #5a3b36);
   --glow: light-dark(#f0602a, #ff7a45);
+  --right: light-dark(#17804a, #52d68f);
+  --wrong: light-dark(#cc2f39, #ff7278);
+  --on-verdict: light-dark(#ffffff, #14111b);
 
   display: grid;
   gap: 16px;
@@ -286,6 +289,32 @@
   &.is-near {
     fill: var(--near);
   }
+
+  &.is-right, &.is-wrong {
+    stroke: var(--text);
+    stroke-width: 2;
+    animation: anatomy-blink 600ms ease-in-out 3;
+  }
+
+  &.is-right {
+    fill: var(--right);
+  }
+
+  &.is-wrong {
+    fill: var(--wrong);
+  }
+}
+
+@keyframes anatomy-blink {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-area {
+    animation: none !important;
+  }
 }
 
 .map-muscle {
@@ -303,6 +332,10 @@
 
   &.is-dim {
     opacity: 0.45;
+  }
+
+  &.is-faint {
+    opacity: 0.12;
   }
 
   .anatomy-map.is-hunting & {
@@ -456,19 +489,55 @@
   background: none;
   text-align: left;
 
+  &:disabled:not(.is-right, .is-wrong) {
+    opacity: 0.45;
+  }
+
+  &.is-right, &.is-wrong {
+    justify-content: space-between;
+    gap: 10px;
+    opacity: 1;
+    color: var(--on-verdict);
+    font-weight: 700;
+  }
+
   &.is-right {
-    border-color: var(--tone);
-    background: var(--tone);
-    color: var(--ink);
+    border-color: var(--right);
+    background: var(--right);
+
+    &::after {
+      content: "✓";
+    }
   }
 
   &.is-wrong {
-    border-color: var(--accent);
+    border-color: var(--wrong);
+    background: var(--wrong);
+
+    &::after {
+      content: "✕";
+    }
   }
 }
 
 .anatomy-verdict {
-  font-weight: 700;
+  display: grid;
+  gap: 2px;
+  padding: 14px 16px;
+  border-radius: min(16px, var(--radius));
+  color: var(--on-verdict);
+
+  & strong {
+    font: 700 22px/1.2 var(--display);
+  }
+
+  &.is-right {
+    background: var(--right);
+  }
+
+  &.is-wrong {
+    background: var(--wrong);
+  }
 }
 
 .anatomy-tip {

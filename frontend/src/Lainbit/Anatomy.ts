@@ -54,6 +54,7 @@ export type Viewer = {
   face: (back: boolean) => void;
   parts: Listed[];
   hints: (on: boolean) => void;
+  judge: (right: string[]) => (wrong: string[]) => void;
   show: (systems: string[]) => void;
   select: (organ: string) => void;
   travel: (stage: number) => void;
@@ -105,6 +106,8 @@ const colors: Record<string, number> = {
   ureters: 0xf0cf6a,
   skin: 0xd8b4a0,
 };
+
+const verdicts = { right: 0x1f9d57, wrong: 0xe0393f };
 
 const route = ["mouth", "esophagus", "stomach", "small_intestine", "large_intestine"];
 
@@ -167,6 +170,8 @@ export const mountImpl =
     let marked = new Set<string>();
     let hidden = new Set<string>();
     let only = new Set<string>();
+    let right = new Set<string>();
+    let wrong = new Set<string>();
     let zoning: { of: Uint8Array; names: string[] } | null = null;
     const labels = new Map<string, string>();
     let gone = false;
@@ -294,6 +299,9 @@ export const mountImpl =
 
     const tints = [0xe8c3a8, 0xdcae92, 0xf0d2b8, 0xd3a48c];
 
+    const verdict = (id: string): number | undefined =>
+      right.has(id) ? verdicts.right : wrong.has(id) ? verdicts.wrong : undefined;
+
     const colorZones = (): void => {
       const skin = organs.get("skin");
 
@@ -305,8 +313,9 @@ export const mountImpl =
       const shade = new three.Color();
 
       zoning.of.forEach((zone, index) => {
-        const lit = zoning!.names[zone] === chosen;
-        shade.set(lit ? 0xf0602a : tints[zone % tints.length]!);
+        const area = zoning!.names[zone]!;
+        const lit = right.size === 0 && area === chosen;
+        shade.set(verdict(area) ?? (lit ? 0xf0602a : tints[zone % tints.length]!));
         colors.setXYZ(index, shade.r, shade.g, shade.b);
       });
       colors.needsUpdate = true;
@@ -317,11 +326,18 @@ export const mountImpl =
 
       for (const organ of organs.values()) {
         const material = organ.mesh.material;
-        const lit = only.size === 0 && (marked.has(organ.id) || organ.id === focused);
-        const faded = only.size === 0 && (marked.size > 0 || focused !== "") && !lit;
+        const judged = !mapping && right.size > 0;
+        const answer = judged ? verdict(organ.id) : undefined;
+        const lit =
+          only.size === 0 &&
+          (judged ? answer !== undefined : marked.has(organ.id) || organ.id === focused);
+        const faded = only.size === 0 && (judged || marked.size > 0 || focused !== "") && !lit;
         const opacity = faded
           ? Math.min(0.09, organ.opacity)
-          : organ.opacity * (stage >= 0 ? 0.55 : 1);
+          : answer !== undefined
+            ? Math.max(0.85, organ.opacity)
+            : organ.opacity * (stage >= 0 ? 0.55 : 1);
+        material.color.set(answer ?? colors[organ.kind]);
         const solid = mapping && organ.id === "skin" && marked.size === 0;
 
         organ.mesh.visible =
@@ -335,11 +351,13 @@ export const mountImpl =
           material.color.set(solid ? 0xffffff : colors.skin);
         }
         material.emissive.set(
-          lit
-            ? organ.kind === "bone" || organ.kind === "muscle"
-              ? 0xf0602a
-              : colors[organ.kind]
-            : 0x000000,
+          answer !== undefined
+            ? answer
+            : lit
+              ? organ.kind === "bone" || organ.kind === "muscle"
+                ? 0xf0602a
+                : colors[organ.kind]
+              : 0x000000,
         );
         material.emissiveIntensity =
           lit && (organ.kind === "bone" || organ.kind === "muscle") ? 0.55 : 0.28;
@@ -760,6 +778,14 @@ export const mountImpl =
       }
     };
 
+    const judge =
+      (correct: string[]) =>
+      (mistaken: string[]): void => {
+        right = new Set(correct);
+        wrong = new Set(mistaken);
+        paint();
+      };
+
     const face = (back: boolean): void => {
       turn = back ? Math.PI : 0;
     };
@@ -803,10 +829,27 @@ export const mountImpl =
       tip.remove();
     };
 
-    return { hide, isolate, name, map, mark, face, parts, hints, show, select, travel, dispose };
+    return {
+      hide,
+      isolate,
+      name,
+      map,
+      mark,
+      face,
+      parts,
+      hints,
+      judge,
+      show,
+      select,
+      travel,
+      dispose,
+    };
   };
 
 export const showImpl = (viewer: Viewer) => (systems: string[]) => (): void => viewer.show(systems);
+
+export const judgeImpl = (viewer: Viewer) => (right: string[]) => (wrong: string[]) => (): void =>
+  viewer.judge(right)(wrong);
 
 export const selectImpl = (viewer: Viewer) => (organ: string) => (): void => viewer.select(organ);
 

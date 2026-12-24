@@ -1,4 +1,4 @@
-module Lainbit.Anatomy (Viewer, Part, mount, hide, isolate, map, mark, face, name, parts, hints, show, select, travel, dispose) where
+module Lainbit.Anatomy (Viewer, Part, mount, hide, isolate, map, mark, face, name, parts, hints, judge, show, select, travel, dispose) where
 
 import Prelude
 
@@ -27,6 +27,8 @@ foreign import nameImpl :: Viewer -> String -> String -> Effect Unit
 foreign import partsImpl :: Viewer -> Array Part
 
 foreign import hintsImpl :: Viewer -> Boolean -> Effect Unit
+
+foreign import judgeImpl :: Viewer -> Array String -> Array String -> Effect Unit
 
 foreign import mountImpl :: Element -> (String -> Effect Unit) -> Micro -> Effect (Promise Viewer)
 
@@ -73,6 +75,9 @@ parts = partsImpl
 
 hints :: Viewer -> Boolean -> Effect Unit
 hints = hintsImpl
+
+judge :: Viewer -> Array String -> Array String -> Effect Unit
+judge = judgeImpl
 
 dispose :: Viewer -> Effect Unit
 dispose = disposeImpl

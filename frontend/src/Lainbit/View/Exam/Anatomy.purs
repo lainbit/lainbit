@@ -128,7 +128,14 @@ mkAnatomy = do
 
       alone = if isolating && not (mapping && flat) then map _.id targets else []
 
-    useEffect { ready: maybe false (const true) viewer, visible, glowing, under, alone, mapping, essential, picked, step, asked: map (\q -> q.asked.id <> q.answer) quiz } do
+      named label = map _.id (Array.filter (\part -> bare part.name == label) (foldMap Anatomy.parts viewer))
+
+      judged = case quiz, hunt of
+        Just q, _ | q.answer /= "" -> { right: named (bare q.asked.name), wrong: if q.answer == bare q.asked.name then [] else named q.answer }
+        _, Just h | h.answer /= "" -> { right: [ h.asked ], wrong: if h.answer == h.asked then [] else [ h.answer ] }
+        _, _ -> { right: [], wrong: [] }
+
+    useEffect { ready: maybe false (const true) viewer, visible, glowing, under, alone, mapping, essential, picked, step, asked: map (\q -> q.asked.id <> q.answer) quiz, judged } do
       for_ viewer \found -> do
         for_ regions \item -> Anatomy.name found item.id item.name
         Anatomy.map found mapping glowing
@@ -136,9 +143,11 @@ mkAnatomy = do
         Anatomy.hints found (maybe true (const false) quiz)
         Anatomy.select found case quiz of
           Just q
+            | q.answer /= "" && q.answer /= bare q.asked.name -> ""
             | q.naming || q.answer /= "" -> q.asked.id
             | otherwise -> ""
           Nothing -> picked
+        Anatomy.judge found judged.right judged.wrong
         Anatomy.travel found step
         Anatomy.mark found under
         Anatomy.isolate found alone
@@ -226,7 +235,9 @@ mkAnatomy = do
 
       tappedZone id = case hunt of
         Just h
-          | h.answer == "" -> setHunt (Just h { answer = id, right = if id == h.asked then h.right + 1 else h.right, total = h.total + 1 })
+          | h.answer == "" -> do
+              setHunt (Just h { answer = id, right = if id == h.asked then h.right + 1 else h.right, total = h.total + 1 })
+              for_ (region h.asked) \found -> look found.back
           | otherwise -> pure unit
         Nothing -> do
           setMuscle ""
@@ -257,8 +268,17 @@ mkAnatomy = do
         | option == q.answer = " is-wrong"
         | otherwise = ""
 
+      verdict right title text = R.div
+        { className: "anatomy-verdict " <> if right then "is-right" else "is-wrong"
+        , role: "status"
+        , children: [ R.strong_ [ R.text title ], R.span_ [ R.text text ] ]
+        }
+
       training q = card
         [ R.p { className: "anatomy-count", children: [ R.text ("Acertos: " <> show q.right <> " de " <> show q.total) ] }
+        , if q.answer == "" then empty
+          else if q.answer == bare q.asked.name then verdict true "Certo!" (q.answer <> " está em verde.")
+          else verdict false "Não foi dessa vez" ("O certo é " <> bare q.asked.name <> ", em verde. Em vermelho está " <> q.answer <> ", que você marcou.")
         , R.h2_ [ R.text (if q.naming then "Que parte está acesa?" else "Toque em: " <> bare q.asked.name) ]
         , if q.naming then R.div
             { className: "anatomy-options"
@@ -272,11 +292,6 @@ mkAnatomy = do
                 }
             }
           else empty
-        , if q.answer == "" then empty
-          else R.p
-            { className: "anatomy-verdict"
-            , children: [ R.text if q.answer == bare q.asked.name then "Certo!" else if q.naming then "Era " <> bare q.asked.name <> "." else "Esse é " <> q.answer <> ". O certo está aceso." ]
-            }
         , actions
             [ if q.answer == "" then empty else button "button" "Próxima" (ask q.right q.total)
             , button "quiet" "Encerrar treino" (setQuiz Nothing)
@@ -422,9 +437,11 @@ mkAnatomy = do
       regionPanel = case hunt of
         Just h -> card
           [ R.p { className: "anatomy-count", children: [ R.text ("Acertos: " <> show h.right <> " de " <> show h.total) ] }
+          , if h.answer == "" then empty
+            else if h.answer == h.asked then verdict true "Certo!" (areaName h.asked <> " está em verde.")
+            else verdict false "Não foi dessa vez" ("O certo está em verde. Em vermelho está " <> areaName h.answer <> ", onde você tocou.")
           , R.h2_ [ R.text ("Toque em: " <> areaName h.asked) ]
-          , if h.answer == "" then R.p_ [ R.text "Vale tanto a figura da frente quanto a de costas." ]
-            else R.p { className: "anatomy-verdict", children: [ R.text if h.answer == h.asked then "Certo!" else "Essa é " <> areaName h.answer <> ". O certo está aceso." ] }
+          , if h.answer == "" then R.p_ [ R.text "Vale tanto a figura da frente quanto a de costas." ] else empty
           , actions
               [ if h.answer == "" then empty else button "button" "Próxima" (seek h.right h.total)
               , button "quiet" "Encerrar treino" (setHunt Nothing)
@@ -511,7 +528,7 @@ mkAnatomy = do
                       { className: "anatomy-view" <> if drawn then " is-flat" else ""
                       , children:
                           [ toolbar
-                          , if drawn then maybe empty (\sheet -> bodyMap { chart: sheet, marks: { area: glowingArea, areaName, muscle, essential: if essential then mainMuscles else [], lit: if muscle == "" && hunt == Nothing then maybe [] _.muscles here else [], hunting: hunt /= Nothing, onArea: tappedZone, onMuscle: pickMuscle } }) chart else empty
+                          , if drawn then maybe empty (\sheet -> bodyMap { chart: sheet, marks: { area: glowingArea, areaName, muscle, essential: if essential then mainMuscles else [], lit: if muscle == "" && hunt == Nothing then maybe [] _.muscles here else [], hunting: hunt /= Nothing, right: if hunt == Nothing then "" else fromMaybe "" (Array.head judged.right), wrong: fromMaybe "" (Array.head judged.wrong), onArea: tappedZone, onMuscle: pickMuscle } }) chart else empty
                           , R.div
                               { className: "anatomy-stage"
                               , children:
