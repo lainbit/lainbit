@@ -70,7 +70,7 @@ type Marks =
   , onMuscle :: String -> Effect Unit
   }
 
-type Tip = { label :: String, x :: Number, y :: Number }
+type Tip = { label :: String, x :: Number, y :: Number, flip :: Boolean }
 
 mkFigures :: Component { chart :: Chart, marks :: Marks }
 mkFigures = component "BodyMap" \{ chart, marks } -> React.do
@@ -89,7 +89,7 @@ mkFigures = component "BodyMap" \{ chart, marks } -> React.do
       node <- readRefMaybe frame
       for_ (node >>= Element.fromNode) \element -> do
         edge <- box element
-        setTip (if marks.hunting then Nothing else Just { label, x: at.x - edge.left, y: at.y - edge.top })
+        setTip (if marks.hunting then Nothing else Just { label, x: at.x - edge.left, y: at.y - edge.top, flip: at.x - edge.left > edge.width / 2.0 })
 
     leave = handler_ (setTip Nothing)
 
@@ -165,7 +165,7 @@ mkFigures = component "BodyMap" \{ chart, marks } -> React.do
         , case tip of
             Just found -> R.span
               { className: "anatomy-tip is-floating"
-              , style: R.css { left: show (found.x + 14.0) <> "px", top: show (found.y + 14.0) <> "px" }
+              , style: R.css { left: show (if found.flip then found.x - 14.0 else found.x + 14.0) <> "px", top: show (found.y + 14.0) <> "px", translate: if found.flip then "-100%" else "0" }
               , children: [ R.text found.label ]
               }
             Nothing -> empty
