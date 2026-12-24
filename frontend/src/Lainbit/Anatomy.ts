@@ -320,7 +320,7 @@ export const mountImpl =
         const lit = only.size === 0 && (marked.has(organ.id) || organ.id === focused);
         const faded = only.size === 0 && (marked.size > 0 || focused !== "") && !lit;
         const opacity = faded
-          ? Math.min(0.22, organ.opacity)
+          ? Math.min(0.09, organ.opacity)
           : organ.opacity * (stage >= 0 ? 0.55 : 1);
         const solid = mapping && organ.id === "skin" && marked.size === 0;
 
