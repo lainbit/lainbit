@@ -84,82 +84,99 @@ export const micro = (three: Three): Micro => {
     }
   };
 
-  const finger = (x: number) =>
-    new three.CapsuleGeometry(62, 250, 8, 28).translate(x, 0, 0) as unknown;
+  const cells: any[] = [];
+  const up = at(0, 1, 0);
 
-  const bumps: any[] = [];
+  const cell = (rise: number, level: number, turn: number, width: number): void => {
+    const out = at(
+      Math.cos(rise) * Math.cos(turn),
+      Math.sin(rise),
+      Math.cos(rise) * Math.sin(turn),
+    );
+    const aim = new three.Quaternion().setFromUnitVectors(up, out);
+    const along = new three.Quaternion().setFromAxisAngle(up, -turn);
+    const facing = aim.clone().multiply(rise > 1.5 ? new three.Quaternion() : along);
+    const place = (reach: number) =>
+      out
+        .clone()
+        .multiplyScalar(reach)
+        .add(at(0, level, 0));
+    const body =
+      rise === 0
+        ? new three.BoxGeometry(26, 23, width).applyQuaternion(along)
+        : new three.BoxGeometry(width, 26, width).applyQuaternion(facing);
+    const spot = place(82);
+    cells.push(body.translate(spot.x, spot.y, spot.z));
 
-  for (const x of [-170, 0, 170]) {
-    for (let level = -120; level <= 180; level += 22) {
-      for (let turn = 0; turn < 20; turn++) {
-        const angle = (turn / 20) * Math.PI * 2 + level;
-        const reach = level > 125 ? Math.sqrt(Math.max(0, 62 * 62 - (level - 125) ** 2)) : 62;
-        bumps.push(
-          new three.SphereGeometry(6, 7, 6).translate(
-            x + Math.cos(angle) * reach,
-            level,
-            Math.sin(angle) * reach,
-          ),
-        );
+    const side = at(0, 1, 0).cross(out);
+
+    if (side.lengthSq() < 0.001) {
+      side.set(1, 0, 0);
+    }
+
+    side.normalize();
+    const over = out.clone().cross(side).normalize();
+
+    for (const across of [-7, 0, 7]) {
+      for (const down of [-7, 0, 7]) {
+        const hair = new three.CylinderGeometry(1.7, 1.7, 13, 5).applyQuaternion(aim);
+        const root = place(101)
+          .add(side.clone().multiplyScalar(across))
+          .add(over.clone().multiplyScalar(down));
+        cells.push(hair.translate(root.x, root.y, root.z));
       }
     }
-  }
-
-  add("villus", "epithelium", "Epitélio com microvilosidades", 0xef8f7a, 0.28, [
-    finger(-170),
-    finger(0),
-    finger(170),
-    ...bumps,
-  ]);
-
-  const net = (shift: number, x: number): [number, number, number][] => {
-    const points: [number, number, number][] = [];
-
-    for (let step = 0; step <= 36; step++) {
-      const up = step <= 18 ? step / 18 : (36 - step) / 18;
-      const angle = shift + step * 0.62;
-      points.push([x + Math.cos(angle) * 38, -185 + up * 320, Math.sin(angle) * 38]);
-    }
-
-    return points;
   };
 
-  add(
-    "villus",
-    "capillary",
-    "Capilares sanguíneos",
-    0xd9363e,
-    1,
-    [-170, 0, 170].map((x) => tube(net(0, x), 6)),
-  );
-  add(
-    "villus",
-    "lacteal",
-    "Vaso quilífero",
-    0x9ccf4a,
-    1,
-    [-170, 0, 170].map((x) => new three.CapsuleGeometry(13, 250, 6, 18).translate(x, -20, 0)),
-  );
-  add("villus", "wall", "Parede do intestino", 0xc9736b, 1, [
-    new three.BoxGeometry(520, 46, 180).translate(0, -208, 0),
+  for (let level = -172; level <= 84; level += 25.6) {
+    for (let column = 0; column <= 9; column++) {
+      cell(0, level, Math.PI + (column / 9) * Math.PI, 24);
+    }
+  }
+
+  for (let ring = 1; ring <= 4; ring++) {
+    const rise = (ring / 5) * (Math.PI / 2);
+    const columns = Math.max(2, Math.round(9 * Math.cos(rise)));
+
+    for (let column = 0; column <= columns; column++) {
+      cell(rise, 90, Math.PI + (column / columns) * Math.PI, 23);
+    }
+  }
+
+  cell(Math.PI / 2, 90, 0, 23);
+
+  add("villus", "epithelium", "Epitélio com microvilosidades", 0xf4b59a, 1, cells);
+
+  const net: [number, number, number][] = [];
+
+  for (let step = 0; step <= 36; step++) {
+    const climb = step <= 18 ? step / 18 : (36 - step) / 18;
+    const angle = step * 0.62;
+    net.push([Math.cos(angle) * 45, -185 + climb * 310, Math.sin(angle) * 45]);
+  }
+
+  add("villus", "capillary", "Capilares sanguíneos", 0xd9363e, 1, [tube(net, 7)]);
+  add("villus", "lacteal", "Vaso quilífero", 0x7fbf3f, 1, [
+    new three.CapsuleGeometry(16, 250, 6, 18).translate(0, -40, 0),
+  ]);
+  add("villus", "wall", "Parede do intestino", 0xb45f57, 1, [
+    new three.BoxGeometry(340, 46, 220).translate(0, -208, 0),
   ]);
 
-  for (const x of [-170, 0, 170]) {
-    stream("villus", 0xffd75e, 8, 5, 5200, [
-      [x + 120, 190, 60],
-      [x + 62, 90, 20],
-      [x + 36, 40, 8],
-      [x + 36, -120, 0],
-      [x + 30, -200, 0],
-    ]);
-    stream("villus", 0xffffff, 8, 4, 6800, [
-      [x - 110, 220, 40],
-      [x - 62, 120, 15],
-      [x, 70, 0],
-      [x, -110, 0],
-      [x, -200, 0],
-    ]);
-  }
+  stream("villus", 0xffc62e, 8, 6, 5200, [
+    [185, 190, 60],
+    [105, 90, 30],
+    [45, 40, 10],
+    [45, -120, 0],
+    [36, -200, 0],
+  ]);
+  stream("villus", 0xfff6e0, 8, 5, 6800, [
+    [-180, 220, 40],
+    [-100, 120, 25],
+    [0, 80, 18],
+    [0, -110, 18],
+    [0, -200, 18],
+  ]);
 
   const sacs: [number, number, number, number][] = [
     [0, -40, 0, 92],

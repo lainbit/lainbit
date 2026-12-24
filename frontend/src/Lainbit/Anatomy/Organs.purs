@@ -21,7 +21,7 @@ layers =
 
 insides :: Array { id :: String, label :: String, title :: String, text :: String }
 insides =
-  [ { id: "villus", label: "Vilosidade", title: "Vilosidade intestinal", text: "Dobras minúsculas que multiplicam a área de absorção. As bolinhas amarelas são glicose e aminoácidos indo para o sangue. As brancas são gorduras indo para o vaso quilífero, que é linfático." }
+  [ { id: "villus", label: "Vilosidade", title: "Vilosidade intestinal", text: "Dobras minúsculas que multiplicam a área de absorção, aqui cortada ao meio. As bolinhas amarelas são glicose e aminoácidos indo para o sangue. As brancas são gorduras indo para o vaso quilífero, que é linfático." }
   , { id: "alveolus", label: "Alvéolo", title: "Troca de gases no alvéolo", text: "O oxigênio, em azul claro, passa do ar para o sangue. O gás carbônico, em cinza, faz o caminho contrário. Os dois atravessam a parede fina por difusão, sem gastar energia." }
   , { id: "nephron", label: "Néfron", title: "Néfron, a unidade do rim", text: "O sangue é filtrado no glomérulo. No túbulo proximal voltam ao sangue a glicose e boa parte da água. A alça de Henle e o ducto coletor concentram a urina." }
   ]

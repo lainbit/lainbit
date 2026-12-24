@@ -654,6 +654,7 @@ export const mountImpl =
     sizes.observe(element);
 
     const ray = new three.Raycaster();
+    const within = new Set(made.pieces.map((piece) => piece.id));
     let pressed: [number, number] | null = null;
 
     renderer.domElement.addEventListener("pointerdown", (event: PointerEvent) => {
@@ -686,7 +687,11 @@ export const mountImpl =
       const meshes = [...organs.values()]
         .filter((organ) => (mapping || organ.id !== "skin") && organ.mesh.visible)
         .map((organ) => organ.mesh);
-      const hit = ray.intersectObjects(meshes, false)[0];
+      const hits = ray.intersectObjects(meshes, false);
+      const behind = hits.find(
+        (next: any) => within.has(next.object.name) && organs.get(next.object.name)!.opacity >= 0.5,
+      );
+      const hit = behind ?? hits[0];
       const found = hit ? organs.get(hit.object.name) : undefined;
 
       if (found?.id === "skin" && zoning) {
