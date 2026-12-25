@@ -10,13 +10,16 @@ module Lainbit.Completion
   , pageLink
   ) where
 
+import Control.Applicative ((<|>))
+import Control.Monad (guard)
 import Data.List (partition)
 import Data.Text (Text)
 import Data.Text qualified as T
+import Lainbit.Emoji (Emoji (..), emojis)
 import Lainbit.Format (Kind (..), codeBlock, turnInto)
 import Lainbit.Search (finds, simplify)
 
-data Trigger = Command | Link
+data Trigger = Command | Link | Mention | Symbol
   deriving stock (Show, Eq)
 
 data Match = Match
@@ -52,17 +55,24 @@ data Item = Item
   deriving stock (Show, Eq)
 
 detect :: Text -> Int -> Maybe Match
-detect source caret
-  | not (T.null upToLink) && not (T.any (`elem` ("]\n" :: String)) linkQuery) =
-      Just (Match Link linkQuery (T.length upToLink - 2) caret)
-  | not (T.null upToCommand) && opensWord && not (T.any (`elem` (" \n" :: String)) commandQuery) =
-      Just (Match Command commandQuery (T.length upToCommand - 1) caret)
-  | otherwise = Nothing
+detect source caret = link <|> command <|> mention <|> symbol
   where
     before = T.take caret source
-    (upToLink, linkQuery) = T.breakOnEnd "[[" before
-    (upToCommand, commandQuery) = T.breakOnEnd "/" before
-    opensWord = T.takeEnd 1 (T.dropEnd 1 upToCommand) `elem` ["", " ", "\n"]
+    link = do
+      (upTo, query) <- opened "[["
+      guard (not (T.any (== ']') query))
+      pure (Match Link query (T.length upTo - 2) caret)
+    command = word "/" Command (not . T.any (== ' '))
+    mention = word "@" Mention (\query -> not (" " `T.isPrefixOf` query) && T.length query < 40)
+    symbol = word ":" Symbol (\query -> T.length query > 1 && not (T.any (== ' ') query))
+    word mark trigger accepts = do
+      (upTo, query) <- opened mark
+      guard (T.takeEnd 1 (T.dropEnd 1 upTo) `elem` ["", " ", "\n"] && accepts query)
+      pure (Match trigger query (T.length upTo - 1) caret)
+    opened mark = do
+      let (upTo, query) = T.breakOnEnd mark before
+      guard (not (T.null upTo) && not (T.any (== '\n') query))
+      pure (upTo, query)
 
 items :: Text -> [Text] -> Match -> [Item]
 items today pages match = case match.trigger of
@@ -70,7 +80,30 @@ items today pages match = case match.trigger of
     | T.null wanted -> map (.item) (commands today)
     | otherwise -> map (ungrouped . (.item)) (opening <> filter mentioned others)
   Link -> take 7 [link "" page | page <- pages, matches page] <> [link "Criar página" wanted | isNew]
+  Mention ->
+    [ Item {label = "Hoje", hint = "diário", group = "", insertion = mentioning today}
+    | matches "hoje today"
+    ]
+      <> take
+        7
+        [ Item {label = page, hint = "", group = "", insertion = mentioning page}
+        | page <- pages
+        , matches page
+        ]
+  Symbol ->
+    take
+      8
+      [ Item
+          { label = emoji.symbol <> "  " <> emoji.name
+          , hint = ""
+          , group = ""
+          , insertion = Insert (emoji.symbol <> " ") 0
+          }
+      | emoji <- emojis
+      , matches (emoji.name <> " " <> emoji.aliases)
+      ]
   where
+    mentioning page = Insert ("[[" <> page <> "]] ") 0
     matches = finds match.query
     wanted = T.strip match.query
     isNew = not (T.null wanted) && all ((/= T.toLower wanted) . T.toLower) pages
@@ -148,7 +181,7 @@ colors = ["azul", "amarelo", "roxo", "coral", "verde", "laranja", "rosa", "lima"
 
 accept :: Match -> Insertion -> Text -> (Text, Int)
 accept match insertion source = case insertion of
-  Insert new caretBack -> (before <> new <> after, match.from + T.length new - caretBack)
+  Insert new caretBack -> (before <> new <> remaining, match.from + T.length new - caretBack)
   TurnInto kind ->
     let turned = turnInto kind (before <> after)
      in (turned, T.length turned - T.length after)
@@ -156,3 +189,7 @@ accept match insertion source = case insertion of
   where
     before = T.take match.from source
     after = T.drop match.to source
+    remaining = case (match.trigger, T.breakOn "]]" after) of
+      (Link, (inside, closing))
+        | not (T.null closing || "[[" `T.isInfixOf` inside || "\n" `T.isInfixOf` inside) -> T.drop 2 closing
+      _ -> after

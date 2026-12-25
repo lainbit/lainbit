@@ -1,8 +1,11 @@
 module TextSpec (spec) where
 
 import Data.Functor.Identity (Identity (Identity, runIdentity))
+import Data.Maybe (listToMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
+import Lainbit.Completion (Item (..))
+import Lainbit.Completion qualified as Completion
 import Lainbit.Editor (Range (Range))
 import Lainbit.Entry (Entry (..), Motion (..))
 import Lainbit.Entry qualified as Entry
@@ -14,6 +17,31 @@ import Test.QuickCheck (Gen, choose, elements, forAll, listOf)
 
 spec :: Spec
 spec = do
+  describe "suggestions while typing" $ do
+    let offered text pages =
+          maybe
+            []
+            (map (.label) . Completion.items "2026-07-01" pages)
+            (Completion.detect text (T.length text))
+        chosen text pages = do
+          found <- Completion.detect text (T.length text)
+          item <- listToMaybe (Completion.items "2026-07-01" pages found)
+          pure (Completion.accept found item.insertion text)
+    it "mention a page or today" $ do
+      offered "ver @bio" ["Biologia", "Física"] `shouldBe` ["Biologia"]
+      chosen "ver @bio" ["Biologia"] `shouldBe` Just ("ver [[Biologia]] ", 17)
+      chosen "@hoj" [] `shouldBe` Just ("[[2026-07-01]] ", 15)
+    it "leave addresses and hours alone" $
+      map (`offered` ["Biologia"]) ["ana@bio", "às 10:30", "a: b", "@ bio"] `shouldBe` [[], [], [], []]
+    it "find a symbol by its name in either language" $ do
+      chosen "boa :foguete" [] `shouldBe` Just ("boa 🚀 ", 6)
+      chosen "boa :rocket" [] `shouldBe` Just ("boa 🚀 ", 6)
+    it "swallow the end of a link that was already there" $
+      fmap
+        (\found -> Completion.accept found (Completion.pageLink "Bio") "[[Bi]] fim")
+        (Completion.detect "[[Bi]] fim" 4)
+        `shouldBe` Just ("[[Bio]] fim", 7)
+
   describe "Entry" $ do
     it "inserts over the selection" $
       Entry.insert "oi" (Entry "abcd" 3 1) `shouldBe` Entry "aoid" 3 3
