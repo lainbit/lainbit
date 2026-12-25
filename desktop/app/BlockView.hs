@@ -149,6 +149,7 @@ blockView width tone line writing = do
         Code _ source -> ([(base, source)], 0)
         Figure _ -> ([(base, line.source)], 0)
         Voice _ -> ([(base, line.source)], 0)
+        Grid _ _ -> ([(base, line.source)], 0)
         Divider -> ([], 0)
 
     layout runs = do

@@ -56,6 +56,7 @@ import Lainbit.Moment qualified as Moment
 import Lainbit.Outline (Block (Block))
 import Lainbit.Properties (Properties)
 import Lainbit.Properties qualified as Properties
+import Lainbit.Table qualified as Table
 
 data Row = Row
   { rowId :: Int
@@ -362,12 +363,16 @@ paste key blocks doc = do
     )
 
 fromPlain :: Text -> [Block]
-fromPlain source = reverse (snd (foldl' step (False, []) (T.splitOn "\n" source)))
+fromPlain source = concatMap apart (reverse (snd (foldl' step (False, []) (T.splitOn "\n" source))))
   where
     step :: (Bool, [Block]) -> Text -> (Bool, [Block])
     step (fenced, done) raw
       | fenced = (T.strip raw /= "```", continue raw done)
       | T.null (T.strip raw) = (False, done)
+      | Table.isLine raw
+      , Block _ body : _ <- done
+      , all Table.isLine (T.lines body) =
+          (False, continue (T.strip raw) done)
       | otherwise =
           let content = T.dropWhile (`elem` (" \t" :: String)) raw
               level = (T.length raw - T.length content) `div` 2
@@ -378,6 +383,13 @@ fromPlain source = reverse (snd (foldl' step (False, []) (T.splitOn "\n" source)
     continue raw = \case
       Block level body : done -> Block level (body <> "\n" <> raw) : done
       [] -> []
+
+    apart :: Block -> [Block]
+    apart block@(Block level body)
+      | all Table.isLine pieces && not (Table.isTable body) = map (Block level) pieces
+      | otherwise = [block]
+      where
+        pieces = T.splitOn "\n" body
 
 toPlain :: [Row] -> Text
 toPlain chosen = T.intercalate "\n" [T.replicate (r.indent - top) "  " <> r.text | r <- chosen]

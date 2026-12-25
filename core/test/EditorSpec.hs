@@ -23,6 +23,7 @@ import Lainbit.Format (Kind (..), Style (Blank, Bold), body, kindOf, prefix, sty
 import Lainbit.Formula (blockOf, readable)
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
+import Lainbit.MindMap qualified as MindMap
 import Lainbit.Moment (Moment (..))
 import Lainbit.Moment qualified as Moment
 import Lainbit.Numbered (shownAt)
@@ -32,6 +33,7 @@ import Lainbit.Picture qualified as Picture
 import Lainbit.Rich qualified as Rich
 import Lainbit.Search (finds)
 import Lainbit.Sound qualified as Sound
+import Lainbit.Table (Cell (..))
 import Lainbit.Table qualified as Table
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
@@ -49,10 +51,10 @@ spec = do
       Document.toBlocks (Document.fromBlocks blocks) `shouldBe` blocks
 
   describe "Editor" $ do
-    prop "no command sequence breaks the tree or loses the focus" $
+    prop "no command sequence breaks the tree or loses the focus" $ \hasGrids ->
       forAll someBlocks $ \blocks ->
         forAll (listOf someMsg) $ \msgs ->
-          let model = run msgs blocks
+          let model = (if hasGrids then gridded else run) msgs blocks
               doc = Editor.document model
            in conjoin
                 [ normalize (Document.toBlocks doc) === Document.toBlocks doc
@@ -295,10 +297,63 @@ spec = do
   describe "Table" $ do
     it "reads the heading, fills short rows and keeps escaped bars" $
       Table.fromText "| a | b |\n| --- | :-- |\n| 1 \\| 2 |\n| x | y |"
-        `shouldBe` Just (Table.Table ["a", "b"] [["1 | 2", ""], ["x", "y"]])
+        `shouldBe` Just (Table.Table ["a", "b"] ["---", ":--"] [["1 | 2", ""], ["x", "y"]])
 
     it "needs the line of dashes" $
       map Table.fromText ["| a |", "| a |\n| b |", "texto"] `shouldBe` [Nothing, Nothing, Nothing]
+
+    it "is written as it was read" $ do
+      let source = "| a | 1 \\| 2 |\n| --- | :-: |\n| x |  |"
+      fmap Table.toText (Table.fromText source) `shouldBe` Just source
+
+    it "is written one cell at a time, with the spaces being typed" $ do
+      let model = gridded [EnterCell 0 (Cell 1 1) 0, Type "bom dia " 8] [Block 0 small]
+      contents model `shouldBe` [Block 0 "| a | b |\n| --- | --- |\n| c | bom dia  |"]
+      fieldAt model `shouldBe` Just ("bom dia ", 8)
+
+    it "goes down with a break, grows at the end and leaves an empty last row" $ do
+      let down = Break (Range 0 0)
+      contents (gridded [EnterCell 0 (Cell 0 1) 0, down, Type "x" 1] [Block 0 small])
+        `shouldBe` [Block 0 "| a | b |\n| --- | --- |\n| c | x |"]
+      contents (gridded [EnterCell 0 (Cell 1 0) 0, down] [Block 0 small])
+        `shouldBe` [Block 0 "| a | b |\n| --- | --- |\n| c | d |\n|  |  |"]
+      contents (gridded [EnterCell 0 (Cell 1 0) 0, down, down, Type "fim" 3] [Block 0 small])
+        `shouldBe` [Block 0 small, Block 0 "fim"]
+
+    it "gains and loses rows and columns, and goes away with the last" $ do
+      let shaped change cell =
+            [text | Block _ text <- contents (gridded [EnterCell 0 cell 0, Reshape 0 change] [Block 0 small])]
+      shaped Table.AddColumn (Cell 0 0) `shouldBe` ["| a |  | b |\n| --- | --- | --- |\n| c |  | d |"]
+      shaped Table.DropRow (Cell 0 0) `shouldBe` ["| c | d |\n| --- | --- |"]
+      shaped Table.DropColumn (Cell 1 1) `shouldBe` ["| a |\n| --- |\n| c |"]
+      contents
+        ( gridded
+            [EnterCell 0 (Cell 0 0) 0, Reshape 0 Table.DropColumn, Reshape 0 Table.DropColumn]
+            [Block 0 small]
+        )
+        `shouldBe` [Block 0 ""]
+
+    it "comes from the command and from a pasted text" $ do
+      contents (gridded [WriteAtEnd, Type "/tabela" 7, Choose 0] [])
+        `shouldBe` [Block 0 (Table.toText Table.blank)]
+      contents (gridded [WriteAtEnd, Paste ("| solta |\na\n" <> small)] [])
+        `shouldBe` [Block 0 "| solta |", Block 0 "a", Block 0 small]
+
+    it "stays as plain text where tables cannot be drawn" $
+      fieldAt (run [Focus 0 0] [Block 0 small]) `shouldBe` Just (small, 0)
+
+  describe "MindMap" $
+    it "hangs the lines inside as branches" $ do
+      let blocks = [Block 0 "## Célula #map", Block 1 "- Núcleo", Block 2 "DNA", Block 1 "Membrana", Block 0 "fora"]
+          node key text = MindMap.Node {MindMap.key = key, MindMap.text = text, MindMap.kids = []}
+      map (.mapped) (Editor.screen (run [] blocks)).body
+        `shouldBe` [ Just [(node 1 "Núcleo") {MindMap.kids = [node 2 "DNA"]}, node 3 "Membrana"]
+                   , Nothing
+                   , Nothing
+                   , Nothing
+                   , Nothing
+                   ]
+      MindMap.titleOf "## Célula #map" `shouldBe` "Célula"
 
   describe "Numbered" $ do
     it "renumbers the items after a removed one" $
@@ -325,6 +380,16 @@ spec = do
     it "ignores accents and case" $
       finds "calculo" "Cálculo I" `shouldBe` True
 
+small :: Text
+small = "| a | b |\n| --- | --- |\n| c | d |"
+
+gridded :: [Msg] -> [Block] -> Model
+gridded msgs blocks =
+  foldl
+    (\model msg -> fst (update msg model))
+    (open "2026-12-13" [] blocks) {Editor.grids = True}
+    msgs
+
 run :: [Msg] -> [Block] -> Model
 run msgs blocks = foldl (\model msg -> fst (update msg model)) (open "2026-12-13" ["Álgebra"] blocks) msgs
 
@@ -343,7 +408,7 @@ plainKey :: Key -> KeyPress
 plainKey pressed = KeyPress pressed False False False (Range 0 0) False
 
 someBlocks :: Gen [Block]
-someBlocks = normalize <$> listOf (Block <$> choose (0, 3) <*> someText)
+someBlocks = normalize <$> listOf (Block <$> choose (0, 3) <*> frequency [(6, someText), (1, pure small)])
 
 someText :: Gen Text
 someText = T.pack <$> listOf (elements "ab -\n#[]/é")
@@ -366,6 +431,8 @@ someMsg =
     , Attach <$> oneof [pure Nothing, Just <$> someKey] <*> pure snapshot
     , Caption <$> someKey <*> someText
     , Clear <$> someKey
+    , EnterCell <$> someKey <*> (Cell <$> choose (0, 3) <*> choose (0, 3)) <*> choose (0, 4)
+    , Reshape <$> someKey <*> elements [minBound .. maxBound]
     , elements
         [JoinAbove, Unstyle, GoUp, GoDown, WriteAtEnd, SelectAll, Duplicate, Cut, Erase, Undo, Redo]
     ]

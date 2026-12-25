@@ -42,6 +42,7 @@ library
                       Lainbit.Keymap
                       Lainbit.Lessons
                       Lainbit.Markup
+                      Lainbit.MindMap
                       Lainbit.Mock
                       Lainbit.Moment
                       Lainbit.Notes

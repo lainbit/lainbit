@@ -29,7 +29,7 @@ data Match = Match
 data Lens = Album | Camera
   deriving stock (Show, Eq, Enum, Bounded)
 
-data Insertion = Insert Text Int | TurnInto Kind | NewPage | Quiz | Shoot Lens | Speak
+data Insertion = Insert Text Int | TurnInto Kind | NewPage | NewTable | Quiz | Shoot Lens | Speak
   deriving stock (Show, Eq)
 
 data Item = Item
@@ -79,9 +79,11 @@ commands today =
   , Item "Link" "ligar a outra página" (Insert "[[" 0)
   , Item "Fórmula" "LaTeX na linha" (Insert "$$" 1)
   , Item "Fórmula em destaque" "LaTeX em bloco" (Insert "$$$$" 2)
+  , Item "Tabela" "linhas e colunas" NewTable
   , Item "Imagem" "foto do celular" (Shoot Album)
   , Item "Foto do caderno" "abre a câmera" (Shoot Camera)
   , Item "Áudio" "explique falando" Speak
+  , Item "Mapa mental" "a lista abaixo vira mapa" (Insert " #map" 5)
   , Item "Divisória" "---" (Insert "---" 0)
   , Item "Hoje" "link para o diário" (pageLink today)
   , code "Haskell" "haskell"
@@ -102,6 +104,7 @@ accept match insertion source = case insertion of
     let turned = turnInto kind (before <> after)
      in (turned, T.length turned - T.length after)
   NewPage -> (before <> after, match.from)
+  NewTable -> (before <> after, match.from)
   Quiz -> (before <> after, match.from)
   Shoot _ -> (before <> after, match.from)
   Speak -> (before <> after, match.from)
