@@ -23,12 +23,14 @@ module Lainbit.Mobile.Session
   ) where
 
 import Data.List (nub)
-import Data.Maybe (listToMaybe)
+import Data.Maybe (listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Time.Calendar (Day)
+import Lainbit.Body (Region (..), regionNamed)
 import Lainbit.Exam (Kept)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Flashcard (Option (..))
+import Lainbit.Hunt (Book, dueIn)
 import Lainbit.Notes (Card (..), Page, PageName)
 import Lainbit.Progress (Progress)
 import Lainbit.Roadmap (Slug, Topic (..), Track)
@@ -44,7 +46,7 @@ data Session = Session
   , only :: Maybe Subject
   }
 
-data Prompt = Flash Card | Recollect Topic
+data Prompt = Flash Card | Recollect Topic | Locate Region
 
 data Subject = OfTrack Track | OfPage PageName
   deriving stock (Show, Eq)
@@ -55,16 +57,17 @@ data Answered = Answered
   , revert :: Revert
   }
 
-data Revert = Relearn Day Text (Maybe CardState) | Restore Slug Kept
+data Revert = Relearn Day Text (Maybe CardState) | Restore Slug Kept | Relocate Book
 
 begin :: [Prompt] -> Session
 begin queue = Session {queue, past = [], revealed = False, chosen = Nothing, only = Nothing}
 
-awaiting :: Day -> Progress -> Exam.Plan -> [Page] -> Session
-awaiting today progress exam pages =
+awaiting :: Day -> Progress -> Exam.Plan -> Book -> [Page] -> Session
+awaiting today progress exam book pages =
   begin
     ( map Recollect (Exam.dueTopics today progress exam)
         <> map Flash (Study.planFor today progress pages).queue
+        <> map Locate (mapMaybe regionNamed (dueIn today book))
     )
 
 facing :: Session -> Maybe Prompt
@@ -85,14 +88,17 @@ pageOf, promptKey :: Prompt -> Text
 pageOf = \case
   Flash card -> card.page
   Recollect topic -> topic.title
+  Locate _ -> "Corpo humano"
 promptKey = \case
   Flash card -> card.cardId
   Recollect topic -> "topic/" <> topic.slug
+  Locate region -> "body/" <> region.key
 
 optionsOf :: Prompt -> Maybe [Option]
 optionsOf = \case
   Flash card -> card.options
   Recollect _ -> Nothing
+  Locate _ -> Nothing
 
 trackOf :: Prompt -> Maybe Track
 trackOf prompt = (.track) <$> topicNamed (pageOf prompt)
@@ -124,8 +130,8 @@ graded grade revert session = case facing session of
   Just prompt ->
     session
       { queue = case prompt of
-          Flash _ -> requeue grade (prompt : others prompt)
           Recollect _ -> others prompt
+          _ -> requeue grade (prompt : others prompt)
       , past = Answered {prompt, grade, revert} : session.past
       , revealed = False
       , chosen = Nothing

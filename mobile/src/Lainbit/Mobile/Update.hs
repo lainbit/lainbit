@@ -11,6 +11,8 @@ import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Clock (getCurrentTime)
+import Data.Time.Clock.POSIX (utcTimeToPOSIXSeconds)
+import Lainbit.Body (Region (key))
 import Lainbit.Calendar (nameOf)
 import Lainbit.Completion (Lens (..))
 import Lainbit.Drills (Stream (picked))
@@ -19,6 +21,8 @@ import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (..))
 import Lainbit.Essay qualified as Essay
 import Lainbit.Exam qualified as Exam
+import Lainbit.Hunt (Book, Hunt (total))
+import Lainbit.Hunt qualified as Hunt
 import Lainbit.Mobile.Admission (applied, decided, relisted)
 import Lainbit.Mobile.Album (Shot (..), sourceAt)
 import Lainbit.Mobile.Atlas (chart)
@@ -29,6 +33,7 @@ import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Examiner (preparing, rehearse)
+import Lainbit.Mobile.Exploring (Exploring (..), Step (Area), explored)
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Keeper (copying, landed)
 import Lainbit.Mobile.Lessons
@@ -113,11 +118,17 @@ update device msg model = case msg of
             (Exam.recall grade today topic.slug)
             model {session = graded grade (Restore topic.slug kept) model.session}
         revise recalled (Progress.recordNote today)
+    Just (Locate region) -> do
+      (today, _) <- moment
+      let book = model.exploring.book
+      kept <- keepExploring (withBook (Hunt.recalled today region.key grade book) model)
+      revise kept {session = graded grade (Relocate book) model.session} (Progress.recordNote today)
   Undo -> case undone model.session of
     Nothing -> pure model
     Just (answer, session) -> case answer.revert of
       Relearn day card before -> revise model {session} (Progress.undoReview day card before)
       Restore slug kept -> replanning (Exam.restore slug kept) model {session}
+      Relocate book -> keepExploring (withBook book model {session})
   LearnMore -> do
     (today, _) <- moment
     revise model (Study.learnMore today) >>= freshen
@@ -188,6 +199,16 @@ update device msg model = case msg of
     keepReckoning model {reckoning = Reckoning.stepped now today step model.reckoning}
   Copy step -> settled model >>= copying device step
   Landed path isWhole -> landed device path isWhole model
+  Explore step -> do
+    (today, _) <- moment
+    seed <- floor . (* 1000) . utcTimeToPOSIXSeconds <$> getCurrentTime
+    moved <- keepExploring model {exploring = explored seed today step model.exploring}
+    if fmap (.total) moved.exploring.hunt > fmap (.total) model.exploring.hunt
+      && isJust model.exploring.hunt
+      then revise moved (Progress.recordNote today)
+      else pure moved
+  Locating region ->
+    update device (Explore (Area (Just region))) model >>= update device (Go (Vestibular Anatomy))
   Propose content
     | "\n" `T.isInfixOf` content
     , Just theme <- Essay.ownTheme [] proposal ->
@@ -345,7 +366,7 @@ update device msg model = case msg of
     pure
       named
         { notebook = Notebook.rest named.notebook
-        , session = awaiting named.today named.progress named.exam named.pages
+        , session = awaiting named.today named.progress named.exam named.exploring.book named.pages
         }
   TurnMonth back -> pure model {monthsBack = max 0 back}
   ShowEarlier -> pure model {earlier = model.earlier + 10}
@@ -475,6 +496,7 @@ update device msg model = case msg of
     entering arrived =
       attending arrived >>= \now -> case now.screens of
         Vestibular Questions : _ -> practising device now {practice = unfocused now.practice}
+        Vestibular Anatomy : _ -> embodied device now
         Drills _ : _ ->
           drilled
             device
@@ -663,3 +685,6 @@ record model name blocks = case model.store of
           let pages = page : now.pages
            in now {pages, notebook = Notebook.knowing pages now.notebook}
     replacing page = map (\other -> if sameName other.name page.name then page else other)
+
+withBook :: Book -> Model -> Model
+withBook book model = model {exploring = model.exploring {book}}

@@ -7,6 +7,7 @@ import Data.Function (on)
 import Data.List (nubBy)
 import Data.Map.Strict qualified as Map
 import Data.Time.Calendar (addDays)
+import Lainbit.Body (Region (name))
 import Lainbit.Calendar (titleOf)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Exam qualified as Exam
@@ -145,7 +146,7 @@ missedList prompts =
           , gap 8
           , fill panel
           ]
-            <> visiting (pageOf prompt)
+            <> visiting prompt
         )
         [ rich
             ([keyed "front", ink foreground] <> copyText)
@@ -159,6 +160,7 @@ missedList prompts =
     frontOf = \case
       Flash card -> card.front
       Recollect topic -> topic.title
+      Locate region -> "Onde fica: " <> region.name
 
 recipes :: Bool -> View Msg
 recipes isFirst =

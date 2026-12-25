@@ -160,6 +160,7 @@ strip here =
             , (Questions, "Questões")
             , (Sisu, "Sisu")
             , (Dates, "Datas")
+            , (Anatomy, "Corpo humano")
             ]
         )
     )

@@ -16,6 +16,8 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (addDays, fromGregorian)
 import Data.Time.Clock (UTCTime (..), addUTCTime)
+import Lainbit.Body (Region (key))
+import Lainbit.Body qualified as Body
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Dates qualified as Dates
 import Lainbit.Drills qualified as Drills
@@ -26,6 +28,7 @@ import Lainbit.Exam (Board (Fuvest, Inep))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Facts (answerOf)
 import Lainbit.Format qualified as Format
+import Lainbit.Hunt (Hunt (..))
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Mobile.Admission (Admission (..))
 import Lainbit.Mobile.Admission qualified as Admission
@@ -36,6 +39,8 @@ import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Drilling qualified as Drilling
+import Lainbit.Mobile.Exploring (Exploring (..))
+import Lainbit.Mobile.Exploring qualified as Exploring
 import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
 import Lainbit.Mobile.Lessons
@@ -142,6 +147,7 @@ import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Sound qualified as Sound
 import Lainbit.Srs (Grade (..))
+import Lainbit.Srs qualified as Srs
 import Lainbit.Study qualified as Study
 import Lainbit.Table qualified as Table
 import Lainbit.Training (Focus (..), Pick (question), Subject (..))
@@ -249,6 +255,7 @@ frontOf :: Prompt -> Text
 frontOf = \case
   Flash card -> card.front
   Recollect topic -> topic.title
+  Locate region -> region.key
 
 deviceOn :: FilePath -> Window -> Device
 deviceOn folder window =
@@ -638,7 +645,7 @@ main = hspec $ do
           ( named "Receitas"
               <> [ Tab Journal
                  , Choose Menu
-                 , Choose (PageOptions "Receitas" (Contact 0 0 0))
+                 , Choose (PageOptions "Receitas" (Contact 0 0 0 0 0))
                  , Naming "Receitas" "Receitas"
                  , Naming "Receitas" "Bolos\n"
                  ]
@@ -955,7 +962,7 @@ main = hspec $ do
           learnt = Exam.wake today progress Exam.blank
           back =
             (open window Nothing ahead progress)
-              { session = awaiting ahead progress learnt [page' "P"]
+              { session = awaiting ahead progress learnt Map.empty [page' "P"]
               , exam = learnt
               , screens = [Review]
               }
@@ -1011,8 +1018,37 @@ main = hspec $ do
       ready.screens `shouldBe` [Vestibular Today]
       offers ["exam-today", "exam-Today", "strip"] ready `shouldBe` True
       ready.exam.started `shouldSatisfy` isJust
+    it "finds a region of the body and remembers what was missed" $ do
+      let square = [0, 0, 100, 0, 100, 100, 0, 100]
+          side = Body.Figure {areas = [("chest", square)], muscles = [("Deltoide", square)]}
+          within model = model {Model.exploring = model.exploring {Exploring.shapes = Just (Body.Shapes side side)}}
+          touch = Explore (Exploring.Touch Body.Front (50, 50))
+      opened <- within <$> steps [Tab (Vestibular Anatomy)]
+      offers ["exam-Anatomy", "figures", "search"] opened `shouldBe` True
+      picked <- app.update touch opened
+      (picked.exploring.muscle, picked.exploring.area) `shouldBe` (Just "Deltoide", Just "shoulder")
+      hunting <- app.update (Explore Exploring.Seek) picked
+      offers ["asking", "leave"] hunting `shouldBe` True
+      answered <- app.update touch hunting
+      let asked = fmap (.asked) hunting.exploring.hunt
+      fmap (.answer) answered.exploring.hunt `shouldBe` Just (Just "chest")
+      Map.keys answered.exploring.book `shouldBe` [key | Just key <- [asked], key /= "chest"]
+      offers ["verdict", "next"] answered `shouldBe` True
+    it "brings a missed region back in the review" $ do
+      let missed' = Map.fromList [("hand", Srs.review today Again Nothing)]
+          today = fromGregorian 2026 7 1
+          session = awaiting today emptyProgress Exam.blank missed' []
+      map promptKey session.queue `shouldBe` ["body/hand"]
+      ready <- steps []
+      let model = ready {Model.session = session, Model.exploring = ready.exploring {Exploring.book = missed'}}
+      told <- app.update (Answer Good) model
+      null told.session.queue `shouldBe` True
+      told.exploring.book `shouldNotBe` missed'
+      undone' <- app.update Undo told
+      undone'.exploring.book `shouldBe` missed'
+      map promptKey undone'.session.queue `shouldBe` ["body/hand"]
     it "chooses the time of a day from the week" $ do
-      opened <- steps [Tab (Vestibular Setup), Choose (ExamMenu (Hours 0) (Contact 0 300 400))]
+      opened <- steps [Tab (Vestibular Setup), Choose (ExamMenu (Hours 0) (Contact 0 300 400 0 0))]
       offers ["menu"] opened `shouldBe` True
       chosen <- app.update (Replan (Exam.Spend 0 180)) opened
       offers ["menu"] chosen `shouldBe` False
@@ -1246,7 +1282,7 @@ main = hspec $ do
             keysIn
               ( stack
                   []
-                  (Menu.menu ready {Model.query = query} Start 300 (Contact 0 0 0) (map choiceOf [1 .. 30 :: Int]))
+                  (Menu.menu ready {Model.query = query} Start 300 (Contact 0 0 0 0 0) (map choiceOf [1 .. 30 :: Int]))
               )
           choiceOf index = Menu.Entry (entry index) (entry index) Nothing False Close
       listing "" `shouldContain` ["Prova 7"]
@@ -1421,7 +1457,7 @@ main = hspec $ do
       chosen <- continue (map Mocking [Rehearsal.OnYear 2024, Choosing [Numeracy]]) model
       fmap (.label) (offerOf chosen.rehearsal (offersOf Inep 2024 chosen.practice.shelves))
         `shouldBe` Just "Matemática"
-      let menu = Choose (ExamMenu (AboutPaper ByBoard) (Contact 0 0 0))
+      let menu = Choose (ExamMenu (AboutPaper ByBoard) (Contact 0 0 0 0 0))
       other <- continue [menu, Mocking (Rehearsal.OnBoard Exam.Other)] chosen
       keysIn (app.view other) `shouldContain` ["missing"]
       keysIn (app.view other) `shouldNotContain` ["start"]

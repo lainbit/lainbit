@@ -19,6 +19,8 @@ module Lainbit.Mobile.Footsteps
   , keepPlaces
   , keepSounds
   , keepCopying
+  , keepExploring
+  , embodied
   ) where
 
 import Control.Exception (IOException, try)
@@ -41,6 +43,7 @@ import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Copying (keptOf, recalling, uncopied)
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Drilling qualified as Drilling
+import Lainbit.Mobile.Exploring (Exploring (..), unexplored)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
@@ -103,6 +106,7 @@ load device = do
       (sums folder)
   hasTip <- recalled True (hint folder)
   studies <- greeted store folder progress
+  (onlyEssential, book) <- recalled (True, Map.empty) (hunts folder)
   (today, _) <- moment
   copies <- recalling <$> recalled (keptOf (uncopied today)) (copyNotes folder)
   stored (copyNotes folder) (keptOf copies)
@@ -123,6 +127,7 @@ load device = do
       , screens = [if isJust studies then beginning settings.start else Welcome]
       , studies
       , copies
+      , exploring = unexplored {onlyEssential, book}
       , folder
       , pace
       , teachers = Map.fromList teachers
@@ -251,7 +256,7 @@ freshen model = do
     replanning
       (Exam.wake today model.progress)
       model {today, hour, pages, notebook = Notebook.gather (nameOf today) pages}
-  pure woken {session = awaiting today woken.progress woken.exam pages}
+  pure woken {session = awaiting today woken.progress woken.exam woken.exploring.book pages}
 
 fresh :: Saved
 fresh = Saved 5 [] []
@@ -270,6 +275,7 @@ saved
   , counter
   , sums
   , copyNotes
+  , hunts
     :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
@@ -285,6 +291,7 @@ recordingTimes folder = folder <> "/sounds.txt"
 counter folder = folder <> "/careers.txt"
 sums folder = folder <> "/facts.txt"
 copyNotes folder = folder <> "/copy.txt"
+hunts folder = folder <> "/body.txt"
 
 remember :: Model -> IO Model
 remember model = do
@@ -326,6 +333,19 @@ keepSounds model = do
   when (isJust model.store) $
     stored (recordingTimes model.folder) (Map.map (.seconds) model.tape.sounds)
   pure model
+
+keepExploring :: Model -> IO Model
+keepExploring model = do
+  when (isJust model.store) $
+    stored (hunts model.folder) (model.exploring.onlyEssential, model.exploring.book)
+  pure model
+
+embodied :: Device -> Model -> IO Model
+embodied device model
+  | isJust model.exploring.shapes = pure model
+  | otherwise = do
+      shapes <- bundled device "body/shapes.json"
+      pure model {exploring = model.exploring {shapes}}
 
 keepCopying :: Model -> IO Model
 keepCopying model = do

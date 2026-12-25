@@ -312,11 +312,18 @@ slack = 0.05
 signal :: Env -> Session -> Int32 -> Signal -> IO ()
 signal env session viewId = dispatch session.runtime (platform session.stage env) (nodeOf viewId)
 
-tapped :: Env -> Session -> Int32 -> Int32 -> Float -> Float -> IO ()
-tapped env session viewId offset x y = do
+tapped :: Env -> Session -> Int32 -> Int32 -> (Float, Float) -> (Float, Float) -> IO ()
+tapped env session viewId offset (x, y) (inwardX, inwardY) = do
   bars <- readIORef session.stage.bars
   let points position edge = (realToFrac position - fromIntegral edge) / session.stage.scale
-      contact = Contact {offset = fromIntegral offset, across = points x bars.left, down = points y bars.above}
+      contact =
+        Contact
+          { offset = fromIntegral offset
+          , across = points x bars.left
+          , down = points y bars.above
+          , fromLeft = points inwardX 0
+          , fromTop = points inwardY 0
+          }
   signal env session viewId (Tapped contact)
 
 typed :: Env -> Session -> Int32 -> JString -> Int32 -> IO ()

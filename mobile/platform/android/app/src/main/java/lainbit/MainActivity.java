@@ -61,7 +61,8 @@ public final class MainActivity
     private float touchX;
     private float touchY;
 
-    native void tap(long session, int view, int offset, float across, float down);
+    native void tap(long session, int view, int offset, float across, float down,
+            float inwardAcross, float inwardDown);
 
     native void typed(long session, int view, String text, int caret);
 
@@ -135,8 +136,10 @@ public final class MainActivity
 
     @Override
     public void onClick(View view) {
+        int[] corner = new int[2];
+        view.getLocationOnScreen(corner);
         tap(session, view.getId(), view instanceof TextView words ? touched(words) : 0, touchX,
-                touchY);
+                touchY, touchX - corner[0], touchY - corner[1]);
     }
 
     @Override

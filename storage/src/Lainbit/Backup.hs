@@ -186,7 +186,8 @@ bringKeep store own name content
     lists = ["sounds.txt"]
     known =
       lists
-        <> [ "careers.txt"
+        <> [ "body.txt"
+           , "careers.txt"
            , "facts.txt"
            , "language.txt"
            , "lectures.txt"

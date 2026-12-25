@@ -130,6 +130,13 @@ drawer model =
           , spot "exam-mocks" "Simulados" (isRehearsing here) (Tab (Vestibular Mocks)) []
           , spot "exam-sisu" "Sisu" (here == Just (Vestibular Sisu)) (Tab (Vestibular Sisu)) []
           , spot "exam-dates" "Datas" (here == Just (Vestibular Dates)) (Tab (Vestibular Dates)) []
+          , place'
+              "exam-anatomy"
+              "art/Biology.webp"
+              "Corpo humano"
+              (here == Just (Vestibular Anatomy))
+              (Tab (Vestibular Anatomy))
+              []
           , spot
               "exam-questions"
               "Questões"

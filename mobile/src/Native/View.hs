@@ -395,6 +395,8 @@ data Contact = Contact
   { offset :: Int
   , across :: Double
   , down :: Double
+  , fromLeft :: Double
+  , fromTop :: Double
   }
   deriving stock (Show, Eq)
 

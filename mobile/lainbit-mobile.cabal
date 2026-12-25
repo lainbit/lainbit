@@ -28,6 +28,7 @@ library
                       Lainbit.Mobile.Drilling
                       Lainbit.Mobile.Copying
                       Lainbit.Mobile.Dress
+                      Lainbit.Mobile.Exploring
                       Lainbit.Mobile.Finder
                       Lainbit.Mobile.Examiner
                       Lainbit.Mobile.Footsteps
@@ -54,6 +55,7 @@ library
                       Lainbit.Mobile.Screen.Drawer
                       Lainbit.Mobile.Screen.Exam
                       Lainbit.Mobile.Screen.Exam.AnswerCard
+                      Lainbit.Mobile.Screen.Exam.Anatomy
                       Lainbit.Mobile.Screen.Exam.Calendar
                       Lainbit.Mobile.Screen.Exam.Charts
                       Lainbit.Mobile.Screen.Exam.Dates

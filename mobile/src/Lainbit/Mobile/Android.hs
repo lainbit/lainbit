@@ -28,7 +28,8 @@ foreign export ccall "Java_lainbit_MainActivity_stop"
   stop :: Env -> JObject -> Handle -> IO ()
 
 foreign export ccall "Java_lainbit_MainActivity_tap"
-  tap :: Env -> JObject -> Handle -> Int32 -> Int32 -> Float -> Float -> IO ()
+  tap
+    :: Env -> JObject -> Handle -> Int32 -> Int32 -> Float -> Float -> Float -> Float -> IO ()
 
 foreign export ccall "Java_lainbit_MainActivity_typed"
   typed :: Env -> JObject -> Handle -> Int32 -> JString -> Int32 -> IO ()
@@ -81,9 +82,10 @@ stop env _ handle = do
   during () handle (Android.close env)
   freeStablePtr handle
 
-tap :: Env -> JObject -> Handle -> Int32 -> Int32 -> Float -> Float -> IO ()
-tap env _ handle view offset x y =
-  during () handle $ \session -> Android.tapped env session view offset x y
+tap
+  :: Env -> JObject -> Handle -> Int32 -> Int32 -> Float -> Float -> Float -> Float -> IO ()
+tap env _ handle view offset x y inwardX inwardY =
+  during () handle $ \session -> Android.tapped env session view offset (x, y) (inwardX, inwardY)
 
 typed :: Env -> JObject -> Handle -> Int32 -> JString -> Int32 -> IO ()
 typed env _ handle view content caret =

@@ -38,6 +38,8 @@ import Lainbit.Mobile.Copying qualified as Copying
 import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
 import Lainbit.Mobile.Drilling (Drilling)
 import Lainbit.Mobile.Drilling qualified as Drilling
+import Lainbit.Mobile.Exploring (Exploring, unexplored)
+import Lainbit.Mobile.Exploring qualified as Exploring
 import Lainbit.Mobile.Milestones (Milestones, unopened)
 import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Notebook (Notebook (..))
@@ -103,6 +105,7 @@ data Corner
   | Questions
   | Sisu
   | Dates
+  | Anatomy
   | Setup
   deriving stock (Show, Read, Eq)
 
@@ -191,6 +194,7 @@ data Model = Model
   , syllabus :: Syllabus
   , studies :: Maybe Studies
   , copies :: Copying
+  , exploring :: Exploring
   , clock :: Maybe (Clock Destination)
   }
 
@@ -212,6 +216,8 @@ data Msg
   | Drill Drilling.Step
   | Reckon Reckoning.Step
   | Copy Copying.Step
+  | Explore Exploring.Step
+  | Locating Text
   | Landed FilePath Bool
   | Propose Text
   | BeginEssay Theme
@@ -319,6 +325,7 @@ open window store today progress =
     , syllabus = untouched
     , studies = Just former
     , copies = uncopied today
+    , exploring = unexplored
     , clock = Nothing
     }
 

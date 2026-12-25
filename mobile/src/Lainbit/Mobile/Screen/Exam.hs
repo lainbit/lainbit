@@ -6,6 +6,7 @@ module Lainbit.Mobile.Screen.Exam
 import Data.Maybe (isNothing)
 import Lainbit.Exam (Plan (..))
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Screen.Exam.Anatomy (anatomy)
 import Lainbit.Mobile.Screen.Exam.Dates (dates)
 import Lainbit.Mobile.Screen.Exam.Essay (composing)
 import Lainbit.Mobile.Screen.Exam.Essays (essays)
@@ -31,6 +32,7 @@ exam model corner' = case shownAt model corner' of
   Questions -> questions model
   Sisu -> sisu model
   Dates -> dates model
+  Anatomy -> anatomy model
   Today -> todayPlan model
   Week -> weekPlan model
   Setup -> setup model

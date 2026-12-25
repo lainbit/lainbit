@@ -11,8 +11,9 @@ import Data.Text qualified as T
 import Lainbit.Flashcard (hidden)
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Session (Prompt (..), pageOf)
 import Lainbit.Mobile.Tokens
-import Lainbit.Notes (Card (..), PageName)
+import Lainbit.Notes (Card (..))
 import Lainbit.Outline (Block (..))
 import Native.View
 
@@ -62,8 +63,8 @@ flashcard hue picture compact content =
       | compact = (120, [width 116, height 96, margin 12 24 0 0], [padding 118 22 22 22])
       | otherwise = (210, [width 190, height 164, margin 20 24 0 0], [padding 216 24 26 24])
 
-source :: PageName -> Text -> View Msg
-source page name =
+source :: Prompt -> Text -> View Msg
+source prompt name =
   row
     ( [ keyed "source"
       , hug
@@ -72,11 +73,13 @@ source page name =
       , gap 6
       , fill (faded paper 0.12)
       ]
-        <> visiting page
+        <> visiting prompt
     )
     [ icon "page" 16 (faded paper 0.85) [keyed "icon"]
     , label ([keyed "name", ink (faded paper 0.85), single] <> captionText) name
     ]
 
-visiting :: PageName -> [Attr Msg]
-visiting page = [onTap (Open page)]
+visiting :: Prompt -> [Attr Msg]
+visiting = \case
+  Locate _ -> [onTap (Go (Vestibular Anatomy))]
+  prompt -> [onTap (Open (pageOf prompt))]

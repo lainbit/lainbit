@@ -5,6 +5,7 @@ module Lainbit.Mobile.Screen.Review
 import Data.List (nub)
 import Data.Maybe (isJust)
 import Data.Text qualified as T
+import Lainbit.Body (Region (..))
 import Lainbit.Calendar (titleOf)
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Look
@@ -48,7 +49,9 @@ asking model prompt =
     undoable = not (null model.session.past)
     shown = model.session.revealed
     options = optionsOf prompt
-    (hue, picture) = lookOf model (pageOf prompt)
+    (hue, picture) = case prompt of
+      Locate _ -> (lime, Just "art/Biology.webp")
+      _ -> lookOf model (pageOf prompt)
     floorSpace = column [keyed "end", height 112] []
     showAnswer =
       button
@@ -65,20 +68,21 @@ asking model prompt =
         ( case prompt of
             Flash _ -> "Mostrar resposta"
             Recollect _ -> "Já tentei, conferir"
+            Locate _ -> "Mostrar resposta"
         )
 
 asked :: Tone -> Bool -> Prompt -> [View Msg]
-asked hue shown = \case
+asked hue shown prompt = case prompt of
   Flash card ->
     let front = Format.body (if shown then maybe card.front (.text) (filledFront card) else card.front)
         isLong = T.length (plainly front) > 90
-     in [ source card.page (titleOf card.page)
+     in [ source prompt (titleOf card.page)
         , rich
             ([keyed "front", balance, ink paper, margin 10 0 0 0] <> if isLong then small else large)
             (frontRuns hue.tone front)
         ]
   Recollect topic ->
-    [ source topic.title "Assunto terminado"
+    [ source prompt "Assunto terminado"
     , label ([keyed "front", balance, ink paper, margin 10 0 0 0] <> large) topic.title
     , label
         ([keyed "aloud", ink paper] <> body 400 18 <> [leading 27.9])
@@ -86,6 +90,13 @@ asked hue shown = \case
     , column
         [keyed "goals", margin 18 0 0 0, padding 0 0 0 20, gap 6]
         [label ([keyed goal, ink paper] <> body 600 18 <> [leading 25.2]) goal | goal <- topic.goals]
+    ]
+  Locate region ->
+    [ source prompt "Corpo humano"
+    , label
+        ([keyed "front", balance, ink paper, margin 10 0 0 0] <> large)
+        ("Onde fica: " <> region.name <> "?")
+    , label ([keyed "aloud", ink paper] <> body 400 18 <> [leading 27.9]) "Aponte no seu próprio corpo."
     ]
   where
     large = [leading 30.8, tracking (-0.025)] <> display 700 28
