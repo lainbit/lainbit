@@ -18,7 +18,8 @@ common shared
 library
     import:           shared
     hs-source-dirs:   src
-    exposed-modules:  Lainbit.Preferences
+    exposed-modules:  Lainbit.Backup
+                      Lainbit.Preferences
                       Lainbit.Records
                       Lainbit.Store
     build-depends:    base >=4.18 && <5

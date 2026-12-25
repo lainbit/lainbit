@@ -19,6 +19,9 @@ module Lainbit.Store
   , mediaNames
   , mediaPath
   , isSaved
+  , keepsakes
+  , loadKeepsake
+  , saveKeepsake
   ) where
 
 import Control.Concurrent.MVar (MVar, newMVar, withMVar)
@@ -186,6 +189,15 @@ extensionOf :: Media -> String
 extensionOf = \case
   Pictures -> "webp"
   Sounds -> "m4a"
+
+keepsakes :: Store -> IO [FilePath]
+keepsakes store = filter ((== ".txt") . takeExtension) <$> listDirectory store.root
+
+loadKeepsake :: Store -> FilePath -> IO Text
+loadKeepsake store name = decodeUtf8With lenientDecode <$> BS.readFile (store.root </> name)
+
+saveKeepsake :: Store -> FilePath -> Text -> IO ()
+saveKeepsake store name = writeAtomically (store.root </> name) . encodeUtf8
 
 isSaved :: FilePath -> IO Bool
 isSaved path = do
