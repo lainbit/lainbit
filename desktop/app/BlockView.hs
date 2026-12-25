@@ -10,7 +10,7 @@ import Control.Monad (forM_, unless, when)
 import Data.List (find)
 import Data.Maybe (isJust, isNothing)
 import Data.Text qualified as T
-import Lainbit.Editor (Content (..), Fold (..), Line (..), Msg (..), Range (..))
+import Lainbit.Editor (Chapter (..), Content (..), Fold (..), Line (..), Msg (..), Range (..))
 import Lainbit.Entry (Entry (..), Motion (At))
 import Lainbit.Entry qualified as Entry
 import Lainbit.Format (Kind (..))
@@ -151,6 +151,7 @@ blockView width tone line writing = do
         Voice _ -> ([(base, line.source)], 0)
         Grid _ _ -> ([(base, line.source)], 0)
         Divider -> ([], 0)
+        Contents chapters -> ([(base, T.intercalate "\n" (map (.title) chapters))], 0)
 
     layout runs = do
       found <- Wrap.wrap Prose.measure textWidth runs

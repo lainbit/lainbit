@@ -21,6 +21,7 @@ module Lainbit.Editor
   , Screen (..)
   , Line (..)
   , Content (..)
+  , Chapter (..)
   , Field (..)
   , Fold (..)
   , screen
@@ -33,12 +34,22 @@ import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Completion (Insertion (NewPage, NewTable, Shoot, Speak), Item (..), Lens, Match)
+import Lainbit.Completion
+  ( Insertion (Discard, NewPage, NewTable, Repeat, Shoot, Speak, Tinted)
+  , Item (..)
+  , Lens
+  , Match
+  )
 import Lainbit.Completion qualified as Completion
 import Lainbit.Document (Caret (..), Doc (..), Edit (..), Place, Row (..), Span)
 import Lainbit.Document qualified as Document
 import Lainbit.Flashcard (Flashcard, flashcardsAt)
-import Lainbit.Format (Continuation (..), Frame (..), Kind (Toggle), Style)
+import Lainbit.Format
+  ( Continuation (..)
+  , Frame (..)
+  , Kind (Heading, Subtitle, Title, Toggle)
+  , Style
+  )
 import Lainbit.Format qualified as Format
 import Lainbit.History (History (..))
 import Lainbit.History qualified as History
@@ -492,7 +503,15 @@ update msg model = case msg of
         NewTable -> tabled (fst (Completion.accept shown.match item.insertion r.text)) r
         Shoot lens -> (<> [Capture lens r.rowId]) <$> accepted shown.match item.insertion r
         Speak -> (<> [Dictate r.rowId]) <$> accepted shown.match item.insertion r
+        Repeat -> followed Duplicate (accepted shown.match item.insertion r)
+        Discard -> followed Erase (accepted shown.match item.insertion r)
+        Tinted color -> followed (Paint color) (accepted shown.match item.insertion r)
         insertion -> accepted shown.match insertion r
+
+    followed :: Msg -> Step -> Step
+    followed after (now, effects) =
+      let (later, more) = update after now
+       in (later, if null more then effects else more)
 
     tabled :: Text -> Row -> Step
     tabled rest r
@@ -641,6 +660,14 @@ data Content
   | Voice Picture
   | Grid Table (Maybe Cell)
   | Divider
+  | Contents [Chapter]
+  deriving stock (Show, Eq)
+
+data Chapter = Chapter
+  { key :: Int
+  , level :: Int
+  , title :: Text
+  }
   deriving stock (Show, Eq)
 
 data Field = Field
@@ -709,7 +736,22 @@ screen model =
       | Just sound <- Sound.fromText source = Voice sound
       | Just picture <- Picture.fromText source = Figure picture
       | source == "---" = Divider
+      | source == "[TOC]" = Contents chapters
       | otherwise = Prose (tokenize (Format.body source))
+
+    chapters :: [Chapter]
+    chapters =
+      [ Chapter {key = r.rowId, level, title = Format.body r.text}
+      | r <- doc.rows
+      , Just level <- [depthOf (Format.kindOf r.text)]
+      ]
+
+    depthOf :: Kind -> Maybe Int
+    depthOf = \case
+      Title -> Just 0
+      Subtitle -> Just 1
+      Heading -> Just 2
+      _ -> Nothing
 
     foldOf :: Row -> Fold
     foldOf r

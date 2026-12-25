@@ -4,7 +4,7 @@ import Data.Foldable (forM_)
 import Data.Maybe (isJust, listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
-import Lainbit.Completion (Lens (Camera))
+import Lainbit.Completion (Item (..), Lens (Camera))
 import Lainbit.Document (Caret (..), Doc, Place (..))
 import Lainbit.Document qualified as Document
 import Lainbit.Editor
@@ -109,11 +109,30 @@ spec = do
       let typed = Type "/foto" 5
           capable = (open "hoje" [] []) {captures = True}
           asking = foldl' (\model msg -> fst (update msg model)) capable [Focus 0 0, typed]
-          (shot, effects) = update (Choose 1) asking
+          (shot, effects) = update (Choose 0) asking
       length (Editor.choices (run [Focus 0 0, typed] [Block 0 ""])) `shouldBe` 0
       length (Editor.choices asking) `shouldBe` 2
       effects `shouldBe` [Save [Block 0 ""], Capture Camera 0]
       contents shot `shouldBe` [Block 0 ""]
+
+    it "commands repeat, discard and paint the line they are on" $ do
+      let chosen name = run [Focus 0 4, Type ("tema /" <> name) (6 + T.length name), Choose 0] [Block 0 "tema"]
+      contents (chosen "duplicar") `shouldBe` [Block 0 "tema ", Block 0 "tema "]
+      contents (chosen "excluir") `shouldBe` [Block 0 ""]
+      contents (chosen "azul") `shouldBe` [Block 0 "tema \ncor:: azul"]
+
+    it "finds commands by what they start with, then by other names" $ do
+      let found name =
+            map (.label) (Editor.choices (run [Focus 0 0, Type ("/" <> name) (1 + T.length name)] [Block 0 ""]))
+      take 2 (found "li") `shouldBe` ["Lista", "Lista numerada"]
+      found "h3" `shouldBe` ["Tópico"]
+      found "callout" `shouldBe` ["Destaque"]
+      contents (run [Focus 0 0, Type "/numerada" 9, Choose 0] [Block 0 ""]) `shouldBe` [Block 0 "1. "]
+
+    it "the contents list every heading of the page" $ do
+      let page = [Block 0 "[TOC]", Block 0 "# Um", Block 0 "texto", Block 1 "### Dois"]
+      take 1 (map (.content) (Editor.screen (run [] page)).body)
+        `shouldBe` [Editor.Contents [Editor.Chapter 1 0 "Um", Editor.Chapter 3 2 "Dois"]]
 
     it "a command asks to record on the line of the command" $ do
       let asking =
