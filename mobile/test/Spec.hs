@@ -16,10 +16,11 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (addDays, fromGregorian)
 import Data.Time.Clock (UTCTime (..), addUTCTime)
-import Lainbit.Body (Region (key))
 import Lainbit.Body qualified as Body
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Dates qualified as Dates
+import Lainbit.Dissection (Dissection (trial))
+import Lainbit.Dissection qualified as Dissection
 import Lainbit.Drills qualified as Drills
 import Lainbit.Editor (Field (cursor))
 import Lainbit.Editor qualified as Editor
@@ -122,6 +123,8 @@ import Lainbit.Mock (Mock (..), Part (area), Sitting (..), Taken (..), averageOf
 import Lainbit.Moment (Moment (..))
 import Lainbit.Moment qualified as Moment
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
+import Lainbit.Organs (Spot (key))
+import Lainbit.Organs qualified as Organs
 import Lainbit.Outline (Block (..))
 import Lainbit.Picture (Picture (..))
 import Lainbit.Picture qualified as Picture
@@ -255,7 +258,7 @@ frontOf :: Prompt -> Text
 frontOf = \case
   Flash card -> card.front
   Recollect topic -> topic.title
-  Locate region -> region.key
+  Locate spot -> spot.key
 
 deviceOn :: FilePath -> Window -> Device
 deviceOn folder window =
@@ -1034,6 +1037,34 @@ main = hspec $ do
       fmap (.answer) answered.exploring.hunt `shouldBe` Just (Just "chest")
       Map.keys answered.exploring.book `shouldBe` [key | Just key <- [asked], key /= "chest"]
       offers ["verdict", "next"] answered `shouldBe` True
+    it "names the parts of the systems and lights what was touched" $ do
+      let part name =
+            Organs.Part
+              { Organs.id = name
+              , Organs.kind = name
+              , Organs.name = name
+              , Organs.quiz = True
+              , Organs.low = (0, 0, 0)
+              , Organs.step = (1, 1, 1)
+              , Organs.positions = 0
+              , Organs.vertices = 0
+              , Organs.indices = 0
+              , Organs.triangles = 0
+              }
+          manifest = Map.fromList [("digestive", map part ["mouth", "stomach", "liver", "pancreas"])]
+          within model =
+            model
+              { Model.exploring =
+                  model.exploring {Exploring.dissection = Dissection.untouched {Dissection.manifest = manifest}}
+              }
+          doing = Explore . Exploring.Dissect
+      opened <- within <$> steps [Tab (Vestibular Anatomy)]
+      touched' <- app.update (doing (Dissection.Point "liver")) opened
+      offers ["exhibit", "alone", "digestive"] touched' `shouldBe` True
+      asked <- app.update (doing Dissection.Ask) touched'
+      offers ["asking", "leave"] asked `shouldBe` True
+      regions <- app.update (Explore (Exploring.Atlas True)) asked
+      (regions.exploring.isAtlas, regions.exploring.dissection.trial) `shouldBe` (True, Nothing)
     it "brings a missed region back in the review" $ do
       let missed' = Map.fromList [("hand", Srs.review today Again Nothing)]
           today = fromGregorian 2026 7 1

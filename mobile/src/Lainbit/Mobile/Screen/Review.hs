@@ -5,7 +5,6 @@ module Lainbit.Mobile.Screen.Review
 import Data.List (nub)
 import Data.Maybe (isJust)
 import Data.Text qualified as T
-import Lainbit.Body (Region (..))
 import Lainbit.Calendar (titleOf)
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Look
@@ -20,6 +19,7 @@ import Lainbit.Mobile.Screen.Review.Options (optionList)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (Card (..))
+import Lainbit.Organs (Spot (nudge, question))
 import Lainbit.Outline (Block (..))
 import Lainbit.Roadmap (Topic (..))
 import Native.View
@@ -91,13 +91,13 @@ asked hue shown prompt = case prompt of
         [keyed "goals", margin 18 0 0 0, padding 0 0 0 20, gap 6]
         [label ([keyed goal, ink paper] <> body 600 18 <> [leading 25.2]) goal | goal <- topic.goals]
     ]
-  Locate region ->
+  Locate spot ->
     [ source prompt "Corpo humano"
-    , label
-        ([keyed "front", balance, ink paper, margin 10 0 0 0] <> large)
-        ("Onde fica: " <> region.name <> "?")
-    , label ([keyed "aloud", ink paper] <> body 400 18 <> [leading 27.9]) "Aponte no seu próprio corpo."
+    , label ([keyed "front", balance, ink paper, margin 10 0 0 0] <> large) spot.question
     ]
+      <> [ label ([keyed "aloud", ink paper] <> body 400 18 <> [leading 27.9]) nudge
+         | Just nudge <- [spot.nudge]
+         ]
   where
     large = [leading 30.8, tracking (-0.025)] <> display 700 28
     small = [leading 27.5, tracking (-0.01)] <> display 700 22

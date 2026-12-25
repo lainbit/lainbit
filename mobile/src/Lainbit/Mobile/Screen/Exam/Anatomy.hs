@@ -3,53 +3,22 @@ module Lainbit.Mobile.Screen.Exam.Anatomy
   ) where
 
 import Data.Char (isAsciiLower)
-import Data.Maybe (isJust, isNothing, mapMaybe, maybeToList)
+import Data.Maybe (isJust, isNothing, maybeToList)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Body
 import Lainbit.Hunt
-import Lainbit.Mobile.Dress (isLight)
 import Lainbit.Mobile.Exploring
 import Lainbit.Mobile.Look
-import Lainbit.Mobile.Model hiding (Back)
+import Lainbit.Mobile.Model hiding (Atlas, Back)
 import Lainbit.Mobile.Pieces (gridOf)
+import Lainbit.Mobile.Screen.Exam.Anatomy.Pieces
+import Lainbit.Mobile.Screen.Exam.Anatomy.Systems (systems)
 import Lainbit.Mobile.Screen.Exam.Desk hiding (counted)
-import Lainbit.Mobile.Settings (Settings (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Search (simplify)
 import Native.Runtime (Window (..))
 import Native.View hiding (Place)
-
-data Paints = Paints
-  { hide :: Color
-  , flesh :: Color
-  , near :: Color
-  , glow :: Color
-  , certain :: Color
-  , mistaken :: Color
-  , onVerdict :: Color
-  }
-
-paintsOf :: Model -> Paints
-paintsOf model
-  | isLight model.settings.theme =
-      Paints
-        (rgb 0xddd5d8)
-        (rgb 0xb58f96)
-        (rgb 0xf6cdb9)
-        (rgb 0xf0602a)
-        (rgb 0x17804a)
-        (rgb 0xcc2f39)
-        (rgb 0xffffff)
-  | otherwise =
-      Paints
-        (rgb 0x393347)
-        (rgb 0x75677f)
-        (rgb 0x5a3b36)
-        (rgb 0xff7a45)
-        (rgb 0x52d68f)
-        (rgb 0xff7278)
-        (rgb 0x17151f)
 
 anatomy :: Model -> View Msg
 anatomy model =
@@ -65,50 +34,75 @@ anatomy model =
     , strip Anatomy
     , column
         [keyed "sheet", margin 0 gutter 0 gutter, gap 14]
-        [ figures model paints
-        , card (panelOf now paints)
-        , row
-            [ keyed "essential"
-            , padding 12 16 12 18
-            , gap 12
-            , corner radius.bar
-            , fill panel
-            , onTap (Explore Essential)
-            ]
-            [ label ([keyed "text", grow, ink foreground] <> body 600 14) "Só o essencial para o vestibular"
-            , stack
-                [ keyed "track"
-                , width 46
-                , height 28
-                , corner radius.block
-                , fill (if now.onlyEssential then accent else raised)
-                ]
-                [ column
-                    ( circle 20
-                        <> [ keyed "knob"
-                           , place Start Middle
-                           , margin 0 0 0 (if now.onlyEssential then 22 else 4)
-                           , fill (if now.onlyEssential then darkInk else muted)
-                           ]
-                    )
-                    []
-                ]
-            ]
-        , label
-            ( [ keyed "credit"
-              , ink muted
-              , onTap (Visit "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html")
-              ]
-                <> body 400 12
-                <> [leading 17]
-            )
-            "Modelos de BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0, simplificados."
-        ]
+        ( segments now.isAtlas
+            : (if now.isAtlas then [figures model paints, card (panelOf now paints)] else systems model paints)
+              <> [essential, credit]
+        )
     ]
   where
     now = model.exploring
     paints = paintsOf model
     card = column [keyed "card", padding 20 20 20 20, gap 14, corner 24, fill panel]
+    essential =
+      row
+        [ keyed "essential"
+        , padding 12 16 12 18
+        , gap 12
+        , corner radius.bar
+        , fill panel
+        , onTap (Explore Essential)
+        ]
+        [ label ([keyed "text", grow, ink foreground] <> body 600 14) "Só o essencial para o vestibular"
+        , stack
+            [ keyed "track"
+            , width 46
+            , height 28
+            , corner radius.block
+            , fill (if now.onlyEssential then accent else raised)
+            ]
+            [ column
+                ( circle 20
+                    <> [ keyed "knob"
+                       , place Start Middle
+                       , margin 0 0 0 (if now.onlyEssential then 22 else 4)
+                       , fill (if now.onlyEssential then darkInk else muted)
+                       ]
+                )
+                []
+            ]
+        ]
+    credit =
+      label
+        ( [ keyed "credit"
+          , ink muted
+          , onTap (Visit "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html")
+          ]
+            <> body 400 12
+            <> [leading 17]
+        )
+        "Modelos de BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0, simplificados."
+
+segments :: Bool -> View Msg
+segments isAtlas =
+  row
+    [keyed "segments", padding 4 4 4 4, gap 4, corner radius.card, fill panel]
+    [segment True "Regiões", segment False "Sistemas e órgãos"]
+  where
+    segment wanted name =
+      label
+        ( [ keyed name
+          , grow
+          , centered
+          , single
+          , padding 10 8 10 8
+          , corner radius.control
+          , ink (if wanted == isAtlas then foreground else muted)
+          , onTap (Explore (Atlas wanted))
+          ]
+            <> [fill raised | wanted == isAtlas]
+            <> body 600 15
+        )
+        name
 
 figures :: Model -> Paints -> View Msg
 figures model paints =
@@ -200,7 +194,12 @@ slug = T.intercalate "-" . T.words . T.map (\c -> if isAsciiLower c then c else 
 panelOf :: Exploring -> Paints -> [View Msg]
 panelOf now paints
   | Just hunt <- now.hunt = hunting hunt paints
-  | Just done <- now.summary = recap done
+  | Just done <- now.summary =
+      recap
+        done
+        [(region.name, Explore (Area (Just key))) | key <- done.missed, Just region <- [regionNamed key]]
+        (Explore Seek)
+        (Explore Leave)
   | Just region <- now.area >>= regionNamed = regionCard now paints region
   | Just muscle <- now.muscle = [back', heading muscle]
   | otherwise = browsing now paints
@@ -210,12 +209,6 @@ back' =
   label
     ([keyed "back", hug, ink muted, padding 4 0 4 0, onTap (Explore (Area Nothing))] <> body 600 14)
     "Todas as regiões"
-
-heading, told, counted :: Text -> View Msg
-heading =
-  label ([keyed "heading", balance, ink foreground, tracking (-0.01), leading 30] <> display 700 26)
-told content = label ([keyed content, ink foreground] <> body 400 16 <> [leading 24.8]) content
-counted = label ([keyed "count", ink muted] <> body 400 14)
 
 regionCard :: Exploring -> Paints -> Region -> [View Msg]
 regionCard now paints region =
@@ -253,12 +246,6 @@ listing name tags =
     [ label ([keyed "name", ink muted] <> body 600 14) name
     , flow [keyed "tags", margin 0 (-6) (-6) 0, gap 6] tags
     ]
-
-tag :: Text -> [Attr Msg] -> Color -> [Attr Msg] -> View Msg
-tag name attrs color look =
-  label
-    ([keyed name, hug, padding 6 11 6 11, corner 16, ink color] <> attrs <> look <> body 500 14)
-    name
 
 thumb :: Text -> Maybe Text -> Paints -> Double -> Double -> View Msg
 thumb base lit paints across down =
@@ -340,63 +327,15 @@ groupPicture = \case
 
 hunting :: Hunt -> Paints -> [View Msg]
 hunting hunt paints =
-  [ counted
-      ("Acertos: " <> number hunt.right <> " de " <> number hunt.total <> ", rodada de " <> number rounds)
-  ]
-    <> [verdict answer | Just answer <- [hunt.answer]]
+  [scored hunt]
+    <> [ verdict paints (answer == hunt.asked) $
+           if answer == hunt.asked
+             then nameOf hunt.asked <> " está em verde."
+             else "O certo está em verde. Em vermelho está " <> nameOf answer <> ", onde você tocou."
+       | Just answer <- [hunt.answer]
+       ]
     <> [told "Vale tanto a figura da frente quanto a de costas." | isNothing hunt.answer]
     <> [pressable "leave" "Encerrar treino" raised foreground (Explore Leave)]
-  where
-    verdict answer =
-      let isRight = answer == hunt.asked
-       in column
-            [ keyed "verdict"
-            , padding 14 16 14 16
-            , gap 2
-            , corner radius.card
-            , fill (if isRight then paints.certain else paints.mistaken)
-            ]
-            [ label
-                ([keyed "title", ink paints.onVerdict] <> display 700 22)
-                (if isRight then "Certo!" else "Não foi dessa vez")
-            , label
-                ([keyed "why", ink paints.onVerdict] <> body 500 15 <> [leading 22])
-                ( if isRight
-                    then nameOf hunt.asked <> " está em verde."
-                    else "O certo está em verde. Em vermelho está " <> nameOf answer <> ", onde você tocou."
-                )
-            ]
-
-recap :: Hunt -> [View Msg]
-recap done =
-  [ counted "Fim da rodada"
-  , heading (number done.right <> " de " <> number done.total <> " certas")
-  ]
-    <> ( if null done.missed
-           then [told "Nenhum erro. Boa!"]
-           else
-             [ told "Toque para rever na figura. O que você errou volta mais vezes no treino e entra no Revisar."
-             , flow
-                 [keyed "missed", margin 0 (-6) (-6) 0, gap 6]
-                 [ tag region.name [onTap (Explore (Area (Just region.key)))] foreground [stroke 2 line]
-                 | region <- mapMaybe regionNamed done.missed
-                 ]
-             ]
-       )
-    <> [ row
-           [keyed "actions", gap 8]
-           [ pressable "again" "Outra rodada" accent darkInk (Explore Seek)
-           , pressable "close" "Fechar" raised foreground (Explore Leave)
-           ]
-       ]
 
 nameOf :: Text -> Text
 nameOf key = maybe key (.name) (regionNamed key)
-
-pressable :: Text -> Text -> Color -> Color -> Msg -> View Msg
-pressable name content ground front msg =
-  button
-    ( [keyed name, hug, padding 11 18 11 18, corner radius.card, fill ground, ink front, onTap msg]
-        <> actionText
-    )
-    content

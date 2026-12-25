@@ -4,6 +4,7 @@ module Lainbit.Mobile.Exploring
   , unexplored
   , explored
   , figureSize
+  , judgedIn
   ) where
 
 import Data.Map.Strict qualified as Map
@@ -20,6 +21,8 @@ import Lainbit.Body
   , placeAt
   , regionWith
   )
+import Lainbit.Dissection (Dissection (..), Quiz (..), dissected, untouched)
+import Lainbit.Dissection qualified as Dissection
 import Lainbit.Hunt (Book, Hunt (..), begun, guessed, next)
 
 data Exploring = Exploring
@@ -32,6 +35,8 @@ data Exploring = Exploring
   , hunt :: Maybe Hunt
   , summary :: Maybe Hunt
   , book :: Book
+  , isAtlas :: Bool
+  , dissection :: Dissection
   }
   deriving stock (Show, Eq)
 
@@ -46,6 +51,8 @@ data Step
   | Another
   | Summarize
   | Leave
+  | Atlas Bool
+  | Dissect Dissection.Step
   deriving stock (Show, Eq)
 
 unexplored :: Exploring
@@ -60,10 +67,16 @@ unexplored =
     , hunt = Nothing
     , summary = Nothing
     , book = Map.empty
+    , isAtlas = True
+    , dissection = untouched
     }
 
 figureSize :: (Double, Double)
 figureSize = (420, 1050)
+
+judgedIn :: Exploring -> Int
+judgedIn now =
+  length (now.hunt >>= (.answer)) + length (now.dissection.trial >>= (.chase.answer))
 
 explored :: Int -> Day -> Step -> Exploring -> Exploring
 explored seed today step now = case step of
@@ -81,12 +94,22 @@ explored seed today step now = case step of
     Nothing -> now
   Look query -> now {query = T.filter (/= '\n') query}
   Among group -> now {group}
-  Essential -> now {onlyEssential = not now.onlyEssential, muscle = Nothing}
+  Essential ->
+    now
+      { onlyEssential = not now.onlyEssential
+      , muscle = Nothing
+      , dissection = fst (cut Dissection.Leave)
+      }
   Seek -> calm {area = Nothing, hunt = begun seed today now.book keys}
   Another -> now {hunt = next seed today now.book keys <$> now.hunt}
   Summarize -> calm {area = Nothing, summary = now.hunt}
   Leave -> calm {area = Nothing}
+  Atlas isAtlas -> calm {area = Nothing, isAtlas, dissection = fst (cut Dissection.Leave)}
+  Dissect inner ->
+    let (dissection, book) = cut inner
+     in now {isAtlas = False, dissection, book}
   where
+    cut inner = dissected seed today now.onlyEssential inner (now.dissection, now.book)
     calm = now {muscle = Nothing, query = "", hunt = Nothing, summary = Nothing}
     keys = map (.key) (offered now.onlyEssential)
     place side at = do

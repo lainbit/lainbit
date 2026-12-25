@@ -30,6 +30,7 @@ dress settings = go
       Ink color -> Ink (dyed color)
       Fill color -> Fill (dyed color)
       Tint color -> Tint (dyed color)
+      Display exhibit -> Display exhibit {backdrop = dyed exhibit.backdrop}
       Stroke thickness color -> Stroke thickness (dyed color)
       Dashed thickness color -> Dashed thickness (dyed color)
       Sweep done rest share -> Sweep (dyed done) (dyed rest) share

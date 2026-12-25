@@ -12,16 +12,17 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Clock (getCurrentTime)
 import Data.Time.Clock.POSIX (utcTimeToPOSIXSeconds)
-import Lainbit.Body (Region (key))
+import Lainbit.Body (regionNamed)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Completion (Lens (..))
+import Lainbit.Dissection (Step (Find))
 import Lainbit.Drills (Stream (picked))
 import Lainbit.Drills qualified as Drills
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (..))
 import Lainbit.Essay qualified as Essay
 import Lainbit.Exam qualified as Exam
-import Lainbit.Hunt (Book, Hunt (total))
+import Lainbit.Hunt (Book)
 import Lainbit.Hunt qualified as Hunt
 import Lainbit.Mobile.Admission (applied, decided, relisted)
 import Lainbit.Mobile.Album (Shot (..), sourceAt)
@@ -33,7 +34,7 @@ import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Examiner (preparing, rehearse)
-import Lainbit.Mobile.Exploring (Exploring (..), Step (Area), explored)
+import Lainbit.Mobile.Exploring (Exploring (..), Step (Area, Dissect), explored, judgedIn)
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Keeper (copying, landed)
 import Lainbit.Mobile.Lessons
@@ -71,6 +72,7 @@ import Lainbit.Notes
   , relink
   , sameName
   )
+import Lainbit.Organs (Spot (key))
 import Lainbit.Outline (Block (..))
 import Lainbit.Picture (Picture (..))
 import Lainbit.Picture qualified as Picture
@@ -118,10 +120,10 @@ update device msg model = case msg of
             (Exam.recall grade today topic.slug)
             model {session = graded grade (Restore topic.slug kept) model.session}
         revise recalled (Progress.recordNote today)
-    Just (Locate region) -> do
+    Just (Locate spot) -> do
       (today, _) <- moment
       let book = model.exploring.book
-      kept <- keepExploring (withBook (Hunt.recalled today region.key grade book) model)
+      kept <- keepExploring (withBook (Hunt.recalled today spot.key grade book) model)
       revise kept {session = graded grade (Relocate book) model.session} (Progress.recordNote today)
   Undo -> case undone model.session of
     Nothing -> pure model
@@ -203,12 +205,12 @@ update device msg model = case msg of
     (today, _) <- moment
     seed <- floor . (* 1000) . utcTimeToPOSIXSeconds <$> getCurrentTime
     moved <- keepExploring model {exploring = explored seed today step model.exploring}
-    if fmap (.total) moved.exploring.hunt > fmap (.total) model.exploring.hunt
-      && isJust model.exploring.hunt
+    if judgedIn moved.exploring > judgedIn model.exploring
       then revise moved (Progress.recordNote today)
       else pure moved
-  Locating region ->
-    update device (Explore (Area (Just region))) model >>= update device (Go (Vestibular Anatomy))
+  Locating key ->
+    update device (Go (Vestibular Anatomy)) model
+      >>= update device (Explore (if isJust (regionNamed key) then Area (Just key) else Dissect (Find key)))
   Propose content
     | "\n" `T.isInfixOf` content
     , Just theme <- Essay.ownTheme [] proposal ->

@@ -5,7 +5,6 @@ module Lainbit.Mobile.Screen.Review.Answer
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isNothing)
 import Data.Time.Calendar (diffDays)
-import Lainbit.Body (Region (..))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Exploring (Exploring (..))
 import Lainbit.Mobile.Lessons (itemPage)
@@ -21,6 +20,7 @@ import Lainbit.Mobile.Writing (isWritten, reading)
 import Lainbit.Mobile.Writing.Figure (sheet)
 import Lainbit.Mobile.Writing.Voice (playback)
 import Lainbit.Notes (Card (..))
+import Lainbit.Organs (Spot (..))
 import Lainbit.Outline (Block (..))
 import Lainbit.Picture qualified as Picture
 import Lainbit.Progress (Progress (..))
@@ -28,7 +28,7 @@ import Lainbit.Roadmap (Topic (..))
 import Lainbit.Sound qualified as Sound
 import Lainbit.Srs (CardState (..), Grade (..))
 import Lainbit.Srs qualified as Srs
-import Native.View
+import Native.View hiding (Spot)
 
 bottomRoom :: Double
 bottomRoom = 112
@@ -51,7 +51,7 @@ answer model prompt =
     (told, waitAfter) = case prompt of
       Flash card -> (solved model card, cardWait model card)
       Recollect topic -> (recollected model topic, topicWait model topic)
-      Locate region -> (located region, regionWait model region)
+      Locate spot -> (located spot, spotWait model spot)
     grades above
       | missed model.session = askAgain above
       | otherwise =
@@ -73,16 +73,16 @@ topicWait model topic grade =
     1
     (Exam.waitFor model.today topic.slug (Exam.recall grade model.today topic.slug model.exam))
 
-regionWait :: Model -> Region -> Grade -> Int
-regionWait model region grade = fromIntegral (diffDays (Srs.review model.today grade state).due model.today)
+spotWait :: Model -> Spot -> Grade -> Int
+spotWait model spot grade = fromIntegral (diffDays (Srs.review model.today grade state).due model.today)
   where
-    state = Map.lookup region.key model.exploring.book
+    state = Map.lookup spot.key model.exploring.book
 
-located :: Region -> [View Msg]
-located region =
-  [ label ([keyed "place", ink foreground] <> body 400 20 <> [leading 32]) region.place
+located :: Spot -> [View Msg]
+located spot =
+  [ label ([keyed "place", ink foreground] <> body 400 20 <> [leading 32]) spot.told
   , label
-      ( [keyed "figure", hug, margin 12 0 0 0, ink (legible lime.tone), onTap (Locating region.key)]
+      ( [keyed "figure", hug, margin 12 0 0 0, ink (legible lime.tone), onTap (Locating spot.key)]
           <> actionText
       )
       "Ver na figura"

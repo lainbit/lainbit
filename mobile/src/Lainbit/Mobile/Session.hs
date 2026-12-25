@@ -26,12 +26,12 @@ import Data.List (nub)
 import Data.Maybe (listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Time.Calendar (Day)
-import Lainbit.Body (Region (..), regionNamed)
 import Lainbit.Exam (Kept)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Flashcard (Option (..))
 import Lainbit.Hunt (Book, dueIn)
 import Lainbit.Notes (Card (..), Page, PageName)
+import Lainbit.Organs (Spot (..), spotOf)
 import Lainbit.Progress (Progress)
 import Lainbit.Roadmap (Slug, Topic (..), Track)
 import Lainbit.Srs (CardState, Grade (..))
@@ -46,7 +46,7 @@ data Session = Session
   , only :: Maybe Subject
   }
 
-data Prompt = Flash Card | Recollect Topic | Locate Region
+data Prompt = Flash Card | Recollect Topic | Locate Spot
 
 data Subject = OfTrack Track | OfPage PageName
   deriving stock (Show, Eq)
@@ -67,7 +67,7 @@ awaiting today progress exam book pages =
   begin
     ( map Recollect (Exam.dueTopics today progress exam)
         <> map Flash (Study.planFor today progress pages).queue
-        <> map Locate (mapMaybe regionNamed (dueIn today book))
+        <> map Locate (mapMaybe spotOf (dueIn today book))
     )
 
 facing :: Session -> Maybe Prompt
@@ -92,7 +92,7 @@ pageOf = \case
 promptKey = \case
   Flash card -> card.cardId
   Recollect topic -> "topic/" <> topic.slug
-  Locate region -> "body/" <> region.key
+  Locate spot -> "body/" <> spot.key
 
 optionsOf :: Prompt -> Maybe [Option]
 optionsOf = \case

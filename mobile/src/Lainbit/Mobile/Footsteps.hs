@@ -36,6 +36,7 @@ import Data.Text.IO qualified as TIO
 import Data.Time.Calendar (Day)
 import Data.Time.LocalTime (LocalTime (..), TimeOfDay (..), getZonedTime, zonedTimeToLocalTime)
 import Lainbit.Calendar (nameOf)
+import Lainbit.Dissection (Dissection (manifest))
 import Lainbit.Drills (Booklet (file), originOf)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Album (gathered)
@@ -345,7 +346,9 @@ embodied device model
   | isJust model.exploring.shapes = pure model
   | otherwise = do
       shapes <- bundled device "body/shapes.json"
-      pure model {exploring = model.exploring {shapes}}
+      manifest <- fromMaybe Map.empty <$> bundled device "anatomy/manifest.json"
+      let dissection = model.exploring.dissection {manifest}
+      pure model {exploring = model.exploring {shapes, dissection}}
 
 keepCopying :: Model -> IO Model
 keepCopying model = do

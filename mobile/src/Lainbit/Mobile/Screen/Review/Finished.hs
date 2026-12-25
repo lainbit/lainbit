@@ -7,7 +7,6 @@ import Data.Function (on)
 import Data.List (nubBy)
 import Data.Map.Strict qualified as Map
 import Data.Time.Calendar (addDays)
-import Lainbit.Body (Region (name))
 import Lainbit.Calendar (titleOf)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Exam qualified as Exam
@@ -21,6 +20,7 @@ import Lainbit.Mobile.Screen.Review.Grade (GradeLook (..), gradeLook)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (Card (..), allCards)
+import Lainbit.Organs (Spot (question))
 import Lainbit.Progress (Progress (..))
 import Lainbit.Roadmap (Topic (..))
 import Lainbit.Srs (CardState (..), Grade (..))
@@ -160,7 +160,7 @@ missedList prompts =
     frontOf = \case
       Flash card -> card.front
       Recollect topic -> topic.title
-      Locate region -> "Onde fica: " <> region.name
+      Locate spot -> spot.question
 
 recipes :: Bool -> View Msg
 recipes isFirst =
