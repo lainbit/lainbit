@@ -3,7 +3,8 @@ set -eux
 
 VERSION=9.10.3
 API=28
-TARGET=x86_64-linux-android
+TARGET=${ARCH:-x86_64}-linux-android
+PREFIX=${PREFIX:-/opt/ghc-android}
 TOOLS=/ndk/toolchains/llvm/prebuilt/linux-x86_64/bin
 
 if ! command -v python3 >/dev/null; then
@@ -38,7 +39,7 @@ if ! grep -q "^python *= */" hadrian/cfg/system.config 2>/dev/null; then
         LD_STAGE0=ld
 fi
 
-hadrian/build -j"$(nproc)" \
+hadrian/build -j"${JOBS:-$(nproc)}" \
     --flavour=quick+native_bignum \
     --docs=none \
     "stage1.*.ghc.hs.opts += -fPIC" \
@@ -47,5 +48,5 @@ hadrian/build -j"$(nproc)" \
     "stage1.*.cc.c.opts += -fPIC" \
     binary-dist-dir
 
-rm -rf /opt/ghc-android
-cp -a _build/bindist/ghc-$VERSION-$TARGET /opt/ghc-android
+rm -rf "$PREFIX"
+cp -a _build/bindist/ghc-$VERSION-$TARGET "$PREFIX"

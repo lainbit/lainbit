@@ -1,11 +1,12 @@
 #!/bin/sh
 set -eux
 
-TARGET=x86_64-linux-android
-GHC=/opt/ghc-android/bin/$TARGET-ghc
-PKG=/opt/ghc-android/bin/$TARGET-ghc-pkg
+TARGET=${ARCH:-x86_64}-linux-android
+PREFIX=${PREFIX:-/opt/ghc-android}
+GHC=$PREFIX/bin/$TARGET-ghc
+PKG=$PREFIX/bin/$TARGET-ghc-pkg
 OUT=/out
-WORK=/work/app
+WORK=${WORK:-/work/app}
 
 cd /src/mobile/platform/android
 cabal build lainbit-core lainbit-storage \
@@ -14,12 +15,10 @@ cabal build lainbit-core lainbit-storage \
     --builddir=$WORK/dist \
     --write-ghc-environment-files=always
 
-ENV=$(ls -t .ghc.environment.* | head -1)
+ENV=$(ls -t .ghc.environment.${ARCH:-x86_64}-* | head -1)
 mkdir -p $WORK/objects $OUT
 cd /src/mobile
 $GHC -package-env /src/mobile/platform/android/$ENV \
-    -package base -package aeson -package bytestring -package containers -package text -package time -package transformers \
-    -package lainbit-core -package lainbit-storage \
     -XGHC2021 -XDeriveAnyClass -XDerivingStrategies -XDuplicateRecordFields -XLambdaCase \
     -XNoFieldSelectors -XOverloadedRecordDot -XOverloadedStrings \
     -O1 -fPIC -shared -flink-rts -threaded \
@@ -31,3 +30,5 @@ $GHC -package-env /src/mobile/platform/android/$ENV \
     -o $OUT/liblainbit.so
 
 /ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded $OUT/liblainbit.so
+rm -f /src/mobile/platform/android/$ENV
+[ -z "${OWNER:-}" ] || chown -R "$OWNER" $OUT

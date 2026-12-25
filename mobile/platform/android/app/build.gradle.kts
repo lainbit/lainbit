@@ -1,8 +1,13 @@
 import groovy.json.JsonOutput
 import groovy.json.JsonSlurper
+import java.util.Properties
 
 plugins {
     id("com.android.application")
+}
+
+val signing = Properties().apply {
+    rootDir.resolve("local.properties").takeIf(File::exists)?.reader()?.use(::load)
 }
 
 android {
@@ -15,6 +20,26 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "0.1.0"
+    }
+
+    signingConfigs {
+        create("release") {
+            val store = signing.getProperty("signing.store")
+            storeFile = store?.let(::file) ?: getByName("debug").storeFile
+            storePassword = signing.getProperty("signing.password") ?: getByName("debug").storePassword
+            keyAlias = signing.getProperty("signing.alias") ?: getByName("debug").keyAlias
+            keyPassword = signing.getProperty("signing.password") ?: getByName("debug").keyPassword
+        }
+    }
+
+    buildTypes {
+        debug {
+            ndk { abiFilters += "x86_64" }
+        }
+        release {
+            signingConfig = signingConfigs["release"]
+            ndk { abiFilters += "arm64-v8a" }
+        }
     }
 
     compileOptions {
