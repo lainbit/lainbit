@@ -15,6 +15,7 @@ import Native.Android.Motion
 import Native.Android.Nodes
 import Native.Android.Paint
 import Native.Android.Picture
+import Native.Android.Scene (sceneOf)
 import Native.Android.State
 import Native.Java
 import Native.Jni (Chars (..), Jni, call, constant, new, nil, static, upcast)
@@ -113,6 +114,7 @@ assign stage prop live = case prop of
   Level position total | live.kind == Slider -> do
     call (seekBar live) setMax (fromIntegral total)
     call (seekBar live) setProgress (fromIntegral position)
+  Display exhibit | live.kind == Sculpture -> call (figureOf live) showScene (sceneOf exhibit)
   Awake -> call live.view setKeepScreenOn True
   Daylight -> call stage.activity setDaylight True
   Film video start | live.kind == Player -> do

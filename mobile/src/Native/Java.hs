@@ -12,6 +12,7 @@ data Activity
 data MainActivity
 data Entry
 data Player
+data Figure
 data WebView
 data ValueCallback
 data Resources
@@ -137,6 +138,9 @@ instance Java WebView where
 instance Java Player where
   type Super Player = WebView
   className = "lainbit/Player"
+instance Java Figure where
+  type Super Figure = View
+  className = "lainbit/Sculpture"
 instance Java ValueCallback where className = "android/webkit/ValueCallback"
 instance Java ImageView where
   type Super ImageView = View
@@ -254,6 +258,12 @@ entry = New
 
 theater :: New Player (Ref MainActivity -> Jni (Ref Player))
 theater = New
+
+figure :: New Figure (Ref MainActivity -> Jni (Ref Figure))
+figure = New
+
+showScene :: Method Figure (Text -> Jni ())
+showScene = Method "show"
 
 loadPage :: Method WebView (Text -> Text -> Text -> Text -> Text -> Jni ())
 loadPage = Method "loadDataWithBaseURL"

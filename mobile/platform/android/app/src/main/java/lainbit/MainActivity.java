@@ -78,6 +78,8 @@ public final class MainActivity
 
     native void followed(long session, int view, int seconds, int phase);
 
+    native void pointed(long session, int view, String name);
+
     native void chosen(long session, String address);
 
     native void permitted(long session, boolean isAllowed);
@@ -164,6 +166,10 @@ public final class MainActivity
 
     void follow(int view, int seconds, int phase) {
         followed(session, view, seconds, phase);
+    }
+
+    void point(int view, String name) {
+        pointed(session, view, name);
     }
 
     void pickPicture() {

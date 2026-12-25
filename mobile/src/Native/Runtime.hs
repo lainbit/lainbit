@@ -121,6 +121,7 @@ answering signal handler = case (signal, handler) of
   (Erased, OnErase msg) -> Just msg
   (Followed seconds phase, OnFollow toMsg) -> Just (toMsg seconds phase)
   (Dragged position, OnDrag toMsg) -> Just (toMsg position)
+  (Pointed name, OnPoint toMsg) -> Just (toMsg name)
   _ -> Nothing
 
 retreat :: Runtime -> Platform -> IO Bool

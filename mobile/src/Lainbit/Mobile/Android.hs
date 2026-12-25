@@ -61,6 +61,9 @@ foreign export ccall "Java_lainbit_MainActivity_permitted"
 foreign export ccall "Java_lainbit_MainActivity_dragged"
   dragged :: Env -> JObject -> Handle -> Int32 -> Int32 -> IO ()
 
+foreign export ccall "Java_lainbit_MainActivity_pointed"
+  pointed :: Env -> JObject -> Handle -> Int32 -> JString -> IO ()
+
 foreign export ccall "Java_lainbit_MainActivity_hidden"
   hidden :: Env -> JObject -> Handle -> IO ()
 
@@ -123,6 +126,10 @@ permitted env _ handle isAllowed =
 dragged :: Env -> JObject -> Handle -> Int32 -> Int32 -> IO ()
 dragged env _ handle view position =
   during () handle $ \session -> Android.dragged env session view position
+
+pointed :: Env -> JObject -> Handle -> Int32 -> JString -> IO ()
+pointed env _ handle view name =
+  during () handle $ \session -> Android.pointed env session view name
 
 hidden :: Env -> JObject -> Handle -> IO ()
 hidden env _ handle = during () handle (Android.hidden env)

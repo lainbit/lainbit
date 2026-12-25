@@ -13,6 +13,7 @@ module Native.Android
   , chosen
   , permitted
   , dragged
+  , pointed
   , hidden
   , back
   , barsChanged
@@ -357,6 +358,11 @@ permitted env session isAllowed = allow isAllowed session.runtime (platform sess
 
 dragged :: Env -> Session -> Int32 -> Int32 -> IO ()
 dragged env session viewId position = signal env session viewId (Dragged (fromIntegral position))
+
+pointed :: Env -> Session -> Int32 -> JString -> IO ()
+pointed env session viewId payload = do
+  name <- onStage session.stage env (fromJava (Ref payload))
+  signal env session viewId (Pointed name)
 
 hidden :: Env -> Session -> IO ()
 hidden env session = vanish session.runtime (platform session.stage env)

@@ -16,6 +16,7 @@ module Native.Android.State
   , linear
   , label
   , entryOf
+  , figureOf
   , imageView
   , webView
   , seekBar
@@ -172,6 +173,9 @@ seekBar live = assume live.view
 
 webView :: Live -> Ref WebView
 webView live = assume live.view
+
+figureOf :: Live -> Ref Figure
+figureOf live = assume live.view
 
 imageView :: Live -> Ref ImageView
 imageView live = assume live.view

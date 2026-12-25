@@ -43,6 +43,9 @@ module Native.View
   , sketch
   , player
   , slider
+  , sculpture
+  , Mesh (..)
+  , Exhibit (..)
   , hint
   , size
   , bold
@@ -103,6 +106,7 @@ module Native.View
   , onErase
   , onFollow
   , onDrag
+  , onPoint
   , settle
   ) where
 
@@ -126,6 +130,7 @@ data Widget
   | Supple
   | Player
   | Slider
+  | Sculpture
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Color
@@ -233,6 +238,25 @@ data Framing
 data Keeping = Kept | Passing
   deriving stock (Show, Eq)
 
+data Mesh = Mesh
+  { title :: Text
+  , source :: (Text, Int, Int, Int, Int)
+  , lowest :: (Double, Double, Double)
+  , grain :: (Double, Double, Double)
+  , paint :: Color
+  , glow :: Color
+  , isTouchable :: Bool
+  }
+  deriving stock (Show, Eq)
+
+data Exhibit = Exhibit
+  { meshes :: [Mesh]
+  , facing :: (Double, Double, Double)
+  , away :: Double
+  , backdrop :: Color
+  }
+  deriving stock (Show, Eq)
+
 data Prop
   = Text Text
   | Hint Text
@@ -283,6 +307,7 @@ data Prop
   | Film Text Int
   | Level Int Int
   | Awake
+  | Display Exhibit
   deriving stock (Show, Eq)
 
 data PropKey
@@ -334,6 +359,7 @@ data PropKey
   | KFilm
   | KLevel
   | KAwake
+  | KDisplay
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 propKey :: Prop -> PropKey
@@ -387,8 +413,9 @@ propKey = \case
   Film _ _ -> KFilm
   Level _ _ -> KLevel
   Awake -> KAwake
+  Display _ -> KDisplay
 
-data Event = Tap | Change | Select | Erase | Follow | Drag
+data Event = Tap | Change | Select | Erase | Follow | Drag | Probe
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Contact = Contact
@@ -410,6 +437,7 @@ data Signal
   | Erased
   | Followed Int Playback
   | Dragged Int
+  | Pointed Text
   deriving stock (Show, Eq)
 
 raisedBy :: Signal -> Event
@@ -420,6 +448,7 @@ raisedBy = \case
   Erased -> Erase
   Followed _ _ -> Follow
   Dragged _ -> Drag
+  Pointed _ -> Probe
 
 data Handler msg
   = OnTap msg
@@ -429,6 +458,7 @@ data Handler msg
   | OnErase msg
   | OnFollow (Int -> Playback -> msg)
   | OnDrag (Int -> msg)
+  | OnPoint (Text -> msg)
   deriving stock (Functor)
 
 eventOf :: Handler msg -> Event
@@ -440,6 +470,7 @@ eventOf = \case
   OnErase _ -> Erase
   OnFollow _ -> Follow
   OnDrag _ -> Drag
+  OnPoint _ -> Probe
 
 data View msg = View
   { widget :: Widget
@@ -488,6 +519,9 @@ slider attrs position total = build Slider (AProp (Level position total) : attrs
 
 rich :: [Attr msg] -> [Run] -> View msg
 rich attrs runs = build Label (AProp (Runs runs) : attrs) []
+
+sculpture :: [Attr msg] -> Exhibit -> View msg
+sculpture attrs exhibit = build Sculpture (AProp (Display exhibit) : attrs) []
 
 hint :: Text -> Attr msg
 hint = AProp . Hint
@@ -623,6 +657,9 @@ onFollow = AOn . OnFollow
 
 onDrag :: (Int -> msg) -> Attr msg
 onDrag = AOn . OnDrag
+
+onPoint :: (Text -> msg) -> Attr msg
+onPoint = AOn . OnPoint
 
 settle :: View msg -> View msg
 settle = go []

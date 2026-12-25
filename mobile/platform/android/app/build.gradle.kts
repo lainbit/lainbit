@@ -93,6 +93,10 @@ val siteAssets by tasks.registering(Sync::class) {
         include("concurso/**")
     }
     from(site.resolve("sisu")) { into("sisu") }
+    from(site.resolve("anatomy")) {
+        into("anatomy")
+        include("*.bin", "manifest.json")
+    }
     from(site.resolve("props")) { into("props") }
     into(shelf)
     inputs.files(bank.resolve("index.json"), bookletNames, careerNames)

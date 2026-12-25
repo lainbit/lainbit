@@ -93,6 +93,7 @@ widget stage = \case
     pure (upcast input)
   Slider -> upcast <$> make @SeekBar
   Player -> upcast <$> new theater stage.activity
+  Sculpture -> upcast <$> new figure stage.activity
   Button -> do
     wording <- make @TextView
     call wording setIncludeFontPadding False
