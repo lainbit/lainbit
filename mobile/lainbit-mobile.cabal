@@ -36,10 +36,12 @@ library
                       Lainbit.Mobile.Milestones
                       Lainbit.Mobile.Model
                       Lainbit.Mobile.Notebook
+                      Lainbit.Mobile.Petals
                       Lainbit.Mobile.Pieces
                       Lainbit.Mobile.Planning
                       Lainbit.Mobile.Practice
                       Lainbit.Mobile.Recorder
+                      Lainbit.Mobile.Reckoning
                       Lainbit.Mobile.Rehearsal
                       Lainbit.Mobile.Rich
                       Lainbit.Mobile.Screen.Areas
@@ -66,6 +68,10 @@ library
                       Lainbit.Mobile.Screen.Exam.Timer
                       Lainbit.Mobile.Screen.Exam.Today
                       Lainbit.Mobile.Screen.Exam.Week
+                      Lainbit.Mobile.Screen.Facts
+                      Lainbit.Mobile.Screen.Facts.Board
+                      Lainbit.Mobile.Screen.Facts.Play
+                      Lainbit.Mobile.Screen.Facts.Setup
                       Lainbit.Mobile.Screen.Finder
                       Lainbit.Mobile.Screen.Finish
                       Lainbit.Mobile.Screen.Journal

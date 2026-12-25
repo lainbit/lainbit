@@ -14,7 +14,9 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Petals (shower)
 import Lainbit.Mobile.Pieces (covering, tally)
+import Lainbit.Mobile.Reckoning (Reckoning (..), Stage (..))
 import Lainbit.Mobile.Screen.Areas (areas)
 import Lainbit.Mobile.Screen.Careers (careersOf, teacherMenu)
 import Lainbit.Mobile.Screen.Course (course)
@@ -28,6 +30,7 @@ import Lainbit.Mobile.Screen.Exam.Desk (examMenu)
 import Lainbit.Mobile.Screen.Exam.Essay (gradeMenu)
 import Lainbit.Mobile.Screen.Exam.Mocks (paperMenu)
 import Lainbit.Mobile.Screen.Exam.Questions (topicMenu)
+import Lainbit.Mobile.Screen.Facts (facts)
 import Lainbit.Mobile.Screen.Finder (finder)
 import Lainbit.Mobile.Screen.Finish (finish)
 import Lainbit.Mobile.Screen.Journal (journal)
@@ -47,6 +50,7 @@ import Lainbit.Mobile.Update (retreating, update)
 import Lainbit.Mobile.Writing.Figure (enlarged)
 import Lainbit.Mobile.Writing.Toolbar (suggestions, toolbar)
 import Lainbit.Roadmap (Course (CivilService, Computing, Enem))
+import Lainbit.Round (Round (..), combo)
 import Lainbit.Study qualified as Study
 import Native.Runtime (App (..), Device, Window (..))
 import Native.View
@@ -68,6 +72,7 @@ trail device =
 beating :: Model -> Maybe (Double, Msg)
 beating model
   | isRolling model.tape = Just (0.25, Beat)
+  | Answering round' <- model.reckoning.stage, not round'.fixing = Just (0.1, Beat)
   | otherwise = (1, Beat) <$ find isRunning model.clock
 
 view :: Model -> View Msg
@@ -147,7 +152,12 @@ view model =
           customizer model name
       | not (null writing) = writing
       | isJust model.naming || current == Welcome = []
-      | otherwise = tabs model current : [finish model topic | Just topic <- [model.concluded]]
+      | Answering round' <- model.reckoning.stage =
+          let run = combo round'.results in [shower (number run) | run > 0, run `mod` 5 == 0]
+      | otherwise =
+          tabs model current
+            : [finish model topic | Just topic <- [model.concluded]]
+              <> [shower "done" | Finished _ _ <- [model.reckoning.stage]]
     writing = case model.notebook.front of
       Nothing -> []
       Just name -> toolbar model.notebook name : suggestions (Notebook.sheet name model.notebook) name
@@ -164,6 +174,7 @@ view model =
       Projects -> projects model
       Review -> review model
       Overview -> overview model
+      Facts -> facts model
       Careers track -> careersOf model track
       Drills deal -> drills model deal
       Vestibular corner' -> exam model corner'
@@ -180,6 +191,7 @@ view model =
       Projects -> "projects"
       Review -> "review"
       Overview -> "overview"
+      Facts -> "facts"
       Careers track -> "careers-" <> trackKey track
       Drills deal -> "drills-" <> T.pack (show deal)
       Vestibular corner' -> "exam-" <> T.pack (show (shownAt model corner'))

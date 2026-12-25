@@ -17,6 +17,7 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Reckoning qualified as Reckoning
 import Lainbit.Mobile.Screen.Exam.Timer (timer)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Studies (Studies (..), offered)
@@ -93,8 +94,16 @@ drawer model =
             (here == Just Review)
             (Tab Review)
             [tally (length model.session.queue) | not (null model.session.queue)]
+        , place'
+            "facts"
+            "props/Mathematics.webp"
+            "Contas"
+            (here == Just Facts)
+            (Tab Facts)
+            [tally sums | sums > 0]
         , place' "overview" "props/Intelligence.webp" "Panorama" (here == Just Overview) (Tab Overview) []
         ]
+    sums = Reckoning.leftOn model.today model.reckoning
     examPlaces =
       column
         [keyed "exam", gap 1, margin 0 0 22 0]

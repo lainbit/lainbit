@@ -43,6 +43,8 @@ import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Planning (Planning, unplanned)
 import Lainbit.Mobile.Planning qualified as Planning
 import Lainbit.Mobile.Practice (Practice, Training, idle)
+import Lainbit.Mobile.Reckoning (Reckoning)
+import Lainbit.Mobile.Reckoning qualified as Reckoning
 import Lainbit.Mobile.Rehearsal (Rehearsal, Step, unrehearsed)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), standard)
@@ -78,6 +80,7 @@ data Screen
   | Projects
   | Review
   | Overview
+  | Facts
   | Careers Track
   | Drills (Maybe Deal)
   | Vestibular Corner
@@ -176,6 +179,7 @@ data Model = Model
   , exam :: Exam.Plan
   , practice :: Practice
   , drilling :: Drilling
+  , reckoning :: Reckoning
   , drafting :: Drafting
   , rehearsal :: Rehearsal
   , admission :: Admission
@@ -202,6 +206,7 @@ data Msg
   | Train Training
   | Practise Focus
   | Drill Drilling.Step
+  | Reckon Reckoning.Step
   | Propose Text
   | BeginEssay Theme
   | Edit Int Edit
@@ -299,6 +304,7 @@ open window store today progress =
     , exam = Exam.blank
     , practice = idle
     , drilling = Drilling.unopened
+    , reckoning = Reckoning.unpracticed
     , drafting = undrafted
     , rehearsal = unrehearsed
     , admission = unlisted

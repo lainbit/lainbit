@@ -24,6 +24,7 @@ import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
 import Lainbit.Exam (Board (Fuvest, Inep))
 import Lainbit.Exam qualified as Exam
+import Lainbit.Facts (answerOf)
 import Lainbit.Format qualified as Format
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Mobile.Admission (Admission (..))
@@ -73,6 +74,8 @@ import Lainbit.Mobile.Practice
   , idle
   )
 import Lainbit.Mobile.Practice qualified as Practice
+import Lainbit.Mobile.Reckoning (Reckoning (..))
+import Lainbit.Mobile.Reckoning qualified as Reckoning
 import Lainbit.Mobile.Rehearsal
   ( Ask (..)
   , Rehearsal (sheet)
@@ -127,6 +130,7 @@ import Lainbit.Questions
   )
 import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Course (Computing, Enem), Lesson (..), Topic (..), Track (..))
+import Lainbit.Round (Round (..))
 import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Sound qualified as Sound
@@ -1047,6 +1051,25 @@ main = hspec $ do
       forM_ ["Sua memória", "Questões"] $ \key -> keysIn (app.view start) `shouldNotContain` [key]
       later <- onBank [Practise (OnTopic "seres-vivos"), Train (Practice.Reply 0), Tab Overview]
       keysIn (app.view later) `shouldContain` ["Questões"]
+  describe "sums" $ do
+    let playing = foldl (\now msg -> now >>= app.update msg) . pure
+        solving model = case model.reckoning.stage of
+          Reckoning.Answering now ->
+            playing model [Reckon (Reckoning.Enter (T.pack (show (answerOf now.fact))))] >>= solving
+          _ -> pure model
+    it "practises a round, corrects a miss and counts the day" $ do
+      lobby <- steps [Tab Facts]
+      forM_ ["today", "setup", "tips", "board"] $ \key -> keysIn (app.view lobby) `shouldContain` [key]
+      asking <- playing lobby [Reckon Reckoning.BeginToday]
+      keysIn (app.view asking) `shouldContain` ["card"]
+      wrong <- playing asking [Reckon (Reckoning.Enter "9999")]
+      keysIn (app.view wrong) `shouldContain` ["correction"]
+      done <- solving wrong
+      forM_ ["done", "today"] $ \key -> keysIn (app.view done) `shouldContain` [key]
+      Set.toList done.reckoning.days `shouldBe` [done.today]
+      Map.size done.reckoning.progress `shouldBe` 10
+      left <- playing done [Tab Journal, Tab Facts]
+      keysIn (app.view left) `shouldContain` ["setup"]
   describe "public exams" $ do
     let papers =
           [ Drills.Booklet

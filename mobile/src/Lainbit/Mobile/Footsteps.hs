@@ -10,6 +10,7 @@ module Lainbit.Mobile.Footsteps
   , practising
   , drilled
   , keepDrilling
+  , keepReckoning
   , keepAnswers
   , keepPractice
   , keepClock
@@ -41,6 +42,8 @@ import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
+import Lainbit.Mobile.Reckoning (Reckoning (..))
+import Lainbit.Mobile.Reckoning qualified as Reckoning
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
 import Lainbit.Mobile.Studies (Studies, former)
@@ -92,6 +95,10 @@ load device = do
   settings <- recalled standard (preferences folder)
   places <- recalled Map.empty (whereabouts folder)
   (filters, career) <- recalled (Drilling.unopened.filters, Drilling.unopened.career) (counter folder)
+  (progress', operation, rows, days) <-
+    recalled
+      (Reckoning.unpracticed.progress, Reckoning.unpracticed.operation, Map.empty, Set.empty)
+      (sums folder)
   hasTip <- recalled True (hint folder)
   studies <- greeted store folder progress
   (today, _) <- moment
@@ -103,6 +110,7 @@ load device = do
       , tape = silent (Map.intersectionWith Sound recordings lengths)
       , practice = idle {shelves, answers, language, board, subject}
       , drilling = Drilling.unopened {Drilling.filters = filters, Drilling.career = career}
+      , reckoning = Reckoning.unpracticed {Reckoning.progress = progress', operation, rows, days}
       , clock
       , opened = Set.fromList opened
       , folded
@@ -185,6 +193,14 @@ keepDrilling model = do
     stored (counter model.folder) (model.drilling.filters, model.drilling.career)
   pure model
 
+keepReckoning :: Model -> IO Model
+keepReckoning model = do
+  when (isJust model.store) $
+    stored (sums model.folder) (kept.progress, kept.operation, kept.rows, kept.days)
+  pure model
+  where
+    kept = model.reckoning
+
 batchesOf :: Int -> [a] -> [[a]]
 batchesOf amount = takeWhile (not . null) . unfoldr (Just . splitAt amount)
 
@@ -247,6 +263,7 @@ saved
   , whereabouts
   , recordingTimes
   , counter
+  , sums
     :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
@@ -260,6 +277,7 @@ enrolment folder = folder <> "/studies.txt"
 whereabouts folder = folder <> "/lectures.txt"
 recordingTimes folder = folder <> "/sounds.txt"
 counter folder = folder <> "/careers.txt"
+sums folder = folder <> "/facts.txt"
 
 remember :: Model -> IO Model
 remember model = do

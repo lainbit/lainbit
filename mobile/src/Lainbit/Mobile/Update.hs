@@ -43,6 +43,7 @@ import Lainbit.Mobile.Practice
   , unfocused
   )
 import Lainbit.Mobile.Practice qualified as Practice
+import Lainbit.Mobile.Reckoning qualified as Reckoning
 import Lainbit.Mobile.Recorder (ceased, hushed, listened, operate, rolling)
 import Lainbit.Mobile.Rehearsal (rested)
 import Lainbit.Mobile.Session
@@ -179,6 +180,10 @@ update device msg model = case msg of
             | otherwise -> pure model
           _ -> keepDrilling moved >>= drilled device
     | otherwise -> pure model
+  Reckon step -> do
+    (today, _) <- moment
+    now <- getCurrentTime
+    keepReckoning model {reckoning = Reckoning.stepped now today step model.reckoning}
   Propose content
     | "\n" `T.isInfixOf` content
     , Just theme <- Essay.ownTheme [] proposal ->
@@ -249,7 +254,7 @@ update device msg model = case msg of
     let clock = Clock.ticked now <$> model.clock
     if any Clock.isRunning model.clock && any Clock.isOver clock
       then device.play "chime.wav" *> keepClock clock model {tape}
-      else pure model {clock, tape}
+      else pure model {clock, tape, reckoning = Reckoning.ticked now model.reckoning}
   Train step -> training step model
   Back ->
     leave model >>= \left ->
@@ -501,6 +506,7 @@ update device msg model = case msg of
           , notebook = Notebook.rest named.notebook
           , drafting = undrafted
           , rehearsal = rested named.rehearsal
+          , reckoning = Reckoning.stopped named.reckoning
           , admission = relisted named.admission
           , milestones = unopened named.today
           , planning = unplanned named.today

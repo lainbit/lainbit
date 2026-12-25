@@ -295,6 +295,14 @@ public final class MainActivity
         }
 
         @Override
+        public void onEditorAction(int action) {
+            if (action == EditorInfo.IME_ACTION_DONE) {
+                activity.typed(activity.session, getId(), getText() + "\n", points(getText().length()));
+            }
+            super.onEditorAction(action);
+        }
+
+        @Override
         public InputConnection onCreateInputConnection(EditorInfo info) {
             return new InputConnectionWrapper(super.onCreateInputConnection(info), true) {
                 @Override
