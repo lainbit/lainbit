@@ -95,7 +95,7 @@ kindMark block = case block.line.kind of
     numeral shown =
       label
         ( [ keyed "number"
-          , hug
+          , width reach
           , height high
           , single
           , ink (written block.paint)
@@ -110,7 +110,7 @@ kindMark block = case block.line.kind of
         )
         shown
       where
-        reach = textSize settings * 0.55 * fromIntegral (T.length shown)
+        reach = textSize settings * 0.5 * fromIntegral (T.length shown)
 
 dot :: Block -> View msg
 dot block = case block.line.nest `mod` 3 of
