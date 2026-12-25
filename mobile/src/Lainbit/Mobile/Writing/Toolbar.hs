@@ -3,6 +3,8 @@ module Lainbit.Mobile.Writing.Toolbar
   , suggestions
   ) where
 
+import Data.Text (Text)
+import Data.Text qualified as T
 import Lainbit.Completion (Item (..))
 import Lainbit.Editor (Msg (Apply, Choose, InsertCode, Nest, Redo, Reshape, Undo))
 import Lainbit.Editor qualified as Editor
@@ -73,16 +75,31 @@ suggestions model name =
       , place Start End
       , margin 0 0 66 24
       , width 320
-      , height (min 248 (itemHeight * fromIntegral (length offered) + 8))
+      , height
+          ( min
+              248
+              ( itemHeight * fromIntegral (length offered)
+                  + (if all (T.null . (.group)) offered then 8 else 38)
+              )
+          )
       , corner 10
       , fill raised
       ]
-      (column [keyed "items", pad 4] (zipWith item [0 ..] offered))
+      (column [keyed "items", pad 4] (concat (zipWith3 section [0 ..] offered ("" : map (.group) offered))))
   | not (null offered)
   ]
   where
     offered = Editor.choices model
     itemHeight = 40
+    section :: Int -> Item -> Text -> [View Model.Msg]
+    section index choice before =
+      [ label
+          ([keyed ("group-" <> choice.group), ink muted, padding 10 8 4 8] <> body 600 12 <> [leading 16])
+          choice.group
+      | choice.group /= before
+      , not (T.null choice.group)
+      ]
+        <> [item index choice]
     item :: Int -> Item -> View Model.Msg
     item index choice =
       row

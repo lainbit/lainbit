@@ -93,21 +93,24 @@ kindMark block = case block.line.kind of
         , onTap (write block [ToggleTask block.line.key])
         ]
     numeral shown =
-      beside
-        "number"
-        (max markWidth (textSize settings * 0.6 * fromIntegral (T.length shown)))
-        []
-        [ label
-            ( [ keyed "digits"
-              , single
-              , ink (written block.paint)
-              , place (if hanging then End else Middle) Start
-              , margin 0 2 0 0
-              ]
-                <> lettering
-            )
-            shown
-        ]
+      label
+        ( [ keyed "number"
+          , hug
+          , height high
+          , single
+          , ink (written block.paint)
+          , place Start Start
+          , margin
+              0
+              markGap
+              0
+              (if hanging then negate (min 16 (reach + markGap)) else max 0 (markWidth - reach))
+          ]
+            <> lettering
+        )
+        shown
+      where
+        reach = textSize settings * 0.55 * fromIntegral (T.length shown)
 
 dot :: Block -> View msg
 dot block = case block.line.nest `mod` 3 of

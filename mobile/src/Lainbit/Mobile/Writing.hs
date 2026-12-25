@@ -6,7 +6,15 @@ module Lainbit.Mobile.Writing
 
 import Data.Maybe (isJust)
 import Data.Text qualified as T
-import Lainbit.Editor (Content (..), Field (..), Fold (Collapsed), Line (..), Msg (..), Screen (..))
+import Lainbit.Editor
+  ( Chapter (..)
+  , Content (..)
+  , Field (..)
+  , Fold (Collapsed)
+  , Line (..)
+  , Msg (..)
+  , Screen (..)
+  )
 import Lainbit.Editor qualified as Editor
 import Lainbit.Format (Kind (..), isItem)
 import Lainbit.Formula (blockOf)
@@ -167,6 +175,26 @@ content block placing = case (line.content, line.field) of
           ]
           []
       ]
+  (Contents chapters, _) ->
+    column
+      (attrs <> [padding 6 0 6 0, focusing block])
+      ( [ label
+            ([keyed "empty", ink muted] <> body 400 (textSize settings))
+            "Os títulos desta página vão aparecer aqui."
+        | null chapters
+        ]
+          <> [ rich
+                 ( [ keyed (number chapter.key)
+                   , ink muted
+                   , padding 3 8 3 (22 * fromIntegral chapter.level)
+                   , onTap (write block [Focus chapter.key (T.length chapter.title)])
+                   ]
+                     <> body 400 (textSize settings)
+                 )
+                 (runs "body" muted chapter.title)
+             | chapter <- chapters
+             ]
+      )
   (Prose _, _) -> phrase block placing
   where
     attrs = keyed "text" : placing

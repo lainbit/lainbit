@@ -1051,6 +1051,14 @@ main = hspec $ do
       forM_ ["Sua memória", "Questões"] $ \key -> keysIn (app.view start) `shouldNotContain` [key]
       later <- onBank [Practise (OnTopic "seres-vivos"), Train (Practice.Reply 0), Tab Overview]
       keysIn (app.view later) `shouldContain` ["Questões"]
+  describe "commands" $ do
+    it "groups the menu and lists the headings of the page" $ do
+      let day = "2026-01-01"
+          key text = Write day [Editor.Type text (T.length text)]
+      offered <- steps [Write day [Editor.WriteAtEnd], key "/"]
+      forM_ ["group-Básico", "group-Cor"] $ \name -> keysIn (app.view offered) `shouldContain` [name]
+      listed <- steps [Write day [Editor.WriteAtEnd], key "/ndice", Write day [Editor.Choose 0]]
+      keysIn (app.view listed) `shouldNotContain` ["suggestions"]
   describe "sums" $ do
     let playing = foldl (\now msg -> now >>= app.update msg) . pure
         solving model = case model.reckoning.stage of
@@ -1498,7 +1506,7 @@ main = hspec $ do
       withStore $ \go begun asked -> do
         let name = "Ideias"
             offered = [CreateNamed name, Write name [Editor.WriteAtEnd], Typing name "/foto" 5]
-        chosen <- foldl' go (pure begun) (offered <> [Write name [Editor.Choose 1]])
+        chosen <- foldl' go (pure begun) (offered <> [Write name [Editor.Choose 0]])
         blocksOf name chosen `shouldBe` [Block 0 ""]
         [(how, path)] <- asked
         how `shouldBe` "camera"
