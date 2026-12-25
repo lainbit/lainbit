@@ -1039,6 +1039,14 @@ main = hspec $ do
       forgotten <- app.update (Know topic) learned
       finished forgotten `shouldBe` False
       forgotten.exam.kept `shouldSatisfy` null
+  describe "overview" $ do
+    it "starts simple and grows with what was studied" $ do
+      start <- steps [Tab Overview]
+      forM_ ["overview", "Para hoje", "Esta semana", "calendar"] $ \key ->
+        keysIn (app.view start) `shouldContain` [key]
+      forM_ ["Sua memória", "Questões"] $ \key -> keysIn (app.view start) `shouldNotContain` [key]
+      later <- onBank [Practise (OnTopic "seres-vivos"), Train (Practice.Reply 0), Tab Overview]
+      keysIn (app.view later) `shouldContain` ["Questões"]
   describe "public exams" $ do
     let papers =
           [ Drills.Booklet

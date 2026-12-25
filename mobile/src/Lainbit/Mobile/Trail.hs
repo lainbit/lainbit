@@ -33,6 +33,7 @@ import Lainbit.Mobile.Screen.Finish (finish)
 import Lainbit.Mobile.Screen.Journal (journal)
 import Lainbit.Mobile.Screen.Library (atlas, library)
 import Lainbit.Mobile.Screen.Note (customizer, note)
+import Lainbit.Mobile.Screen.Overview (overview)
 import Lainbit.Mobile.Screen.Projects (projects)
 import Lainbit.Mobile.Screen.Review (review)
 import Lainbit.Mobile.Screen.Review.Deck (deckOptions)
@@ -162,6 +163,7 @@ view model =
       Room _ _ -> maybe (course model) (uncurry (room model)) lecture
       Projects -> projects model
       Review -> review model
+      Overview -> overview model
       Careers track -> careersOf model track
       Drills deal -> drills model deal
       Vestibular corner' -> exam model corner'
@@ -177,6 +179,7 @@ view model =
       Room _ address -> "room-" <> address
       Projects -> "projects"
       Review -> "review"
+      Overview -> "overview"
       Careers track -> "careers-" <> trackKey track
       Drills deal -> "drills-" <> T.pack (show deal)
       Vestibular corner' -> "exam-" <> T.pack (show (shownAt model corner'))

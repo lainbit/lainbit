@@ -93,6 +93,7 @@ drawer model =
             (here == Just Review)
             (Tab Review)
             [tally (length model.session.queue) | not (null model.session.queue)]
+        , place' "overview" "props/Intelligence.webp" "Panorama" (here == Just Overview) (Tab Overview) []
         ]
     examPlaces =
       column
