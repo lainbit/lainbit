@@ -12,6 +12,7 @@ module Lainbit.Body
   , matching
   , brief
   , isEssential
+  , isMainBone
   , regionWith
   , Place (..)
   , placeAt
@@ -82,6 +83,9 @@ brief = T.takeWhile (/= ',')
 isEssential :: Text -> Bool
 isEssential = (`elem` mainMuscles) . brief
 
+isMainBone :: Text -> Bool
+isMainBone = (`elem` mainBones)
+
 regionNamed :: Text -> Maybe Region
 regionNamed wanted = find ((== wanted) . (.key)) regions
 
@@ -95,7 +99,7 @@ musclesOf, bonesOf :: Bool -> Region -> [Text]
 musclesOf onlyEssential region
   | onlyEssential = nub (filter isEssential (map brief region.muscles))
   | otherwise = region.muscles
-bonesOf onlyEssential region = [bone | bone <- region.bones, not onlyEssential || bone `elem` mainBones]
+bonesOf onlyEssential region = [bone | bone <- region.bones, not onlyEssential || isMainBone bone]
 
 matching :: Text -> Region -> Bool
 matching query region = any (finds query) (region.name : region.muscles)

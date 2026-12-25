@@ -28,6 +28,7 @@ library
                       Lainbit.Curriculum
                       Lainbit.Document
                       Lainbit.Dates
+                      Lainbit.Dissection
                       Lainbit.Drills
                       Lainbit.Editor
                       Lainbit.Emoji
@@ -54,6 +55,7 @@ library
                       Lainbit.Moment
                       Lainbit.Notes
                       Lainbit.Numbered
+                      Lainbit.Organs
                       Lainbit.Outline
                       Lainbit.Paper
                       Lainbit.Parts

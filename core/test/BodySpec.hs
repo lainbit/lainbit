@@ -4,7 +4,19 @@ import Data.List (nub)
 import Data.Map.Strict qualified as Map
 import Data.Time.Calendar (Day, fromGregorian)
 import Lainbit.Body
+import Lainbit.Dissection
+  ( Dissection (..)
+  , Look (..)
+  , Quiz (..)
+  , Sight (..)
+  , dissected
+  , sightOf
+  , untouched
+  )
+import Lainbit.Dissection qualified as Dissection
 import Lainbit.Hunt
+import Lainbit.Organs (Part (..), partKey, spotOf)
+import Lainbit.Organs qualified as Organs
 import Lainbit.Srs (Grade (Good))
 import Test.Hspec
 
@@ -50,3 +62,50 @@ spec = do
       length (filter (== Just "a") asks) `shouldBe` 6
       dueIn today book `shouldBe` ["a"]
       dueIn today (recalled today "a" Good book) `shouldBe` []
+
+  describe "the systems" $ do
+    let part kind name quiz =
+          Part
+            { Organs.id = name
+            , Organs.kind = kind
+            , Organs.name = name
+            , quiz
+            , low = (0, 0, 0)
+            , step = (1, 1, 1)
+            , positions = 0
+            , vertices = 0
+            , indices = 0
+            , triangles = 0
+            }
+        organs = [part name name True | name <- ["stomach", "liver", "pancreas", "mouth", "esophagus"]]
+        bones = [part "bone" "Fêmur direito" True, part "bone" "Osso nasal" True]
+        opened = untouched {manifest = Map.fromList [("digestive", organs), ("skeletal", bones)]}
+        through = foldl (flip (dissected 0 today True)) (opened, Map.empty)
+        looks now = [(seen.id, look) | (_, seen, look) <- (sightOf True 1 now).parts]
+    it "takes both sides of the body for one name" $
+      map partKey bones `shouldBe` ["part:bone:Fêmur", "part:bone:Osso nasal"]
+    it "shows only the bones that matter" $
+      map fst (looks (fst (through [Dissection.Toggle "digestive", Dissection.Toggle "skeletal"])))
+        `shouldBe` ["Fêmur direito"]
+    it "lights what was touched and fades the rest" $
+      lookup "liver" (looks (fst (through [Dissection.Point "liver"]))) `shouldBe` Just Lit
+    it "shows a part alone" $
+      looks (fst (through [Dissection.Point "liver", Dissection.Alone])) `shouldBe` [("liver", Plain)]
+    it "asks with four different names, one of them right" $ do
+      let asking seed = (fst (dissected seed today True Dissection.Ask (opened, Map.empty))).trial
+      sequence_
+        [ do
+            length (nub quiz.options) `shouldBe` 4
+            fmap (.name) (spotOf quiz.chase.asked) `shouldSatisfy` maybe False (`elem` quiz.options)
+        | seed <- [0 .. 60]
+        , Just quiz <- [asking seed]
+        ]
+    it "keeps a wrong name to be reviewed" $ do
+      let (asked, _) = through [Dissection.Ask]
+          wanted = [quiz.chase.asked | Just quiz <- [asked.trial]]
+          known = [fmap (.name) (spotOf key) | key <- wanted]
+          wrong = [name | Just quiz <- [asked.trial], name <- quiz.options, Just name `notElem` known]
+          (judged, book) = dissected 0 today True (Dissection.Reply (head' wrong)) (asked, Map.empty)
+          head' = foldr const ""
+      dueIn today book `shouldBe` wanted
+      length (filter ((== Wrong) . snd) (looks judged)) `shouldBe` 1
