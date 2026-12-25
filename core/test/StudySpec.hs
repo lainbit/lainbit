@@ -7,9 +7,10 @@ import Data.Maybe (mapMaybe)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
-import Data.Time.Calendar (Day, DayOfWeek (Monday), dayOfWeek, fromGregorian)
+import Data.Time.Calendar (Day, DayOfWeek (Monday), addDays, dayOfWeek, fromGregorian)
 import Lainbit.Calendar (Sky (..), lastDays, nameOf, shortWeekdayOf, skyAt, titleOf)
-import Lainbit.Notes (Card (..), Page (Page), PageInfo (..), isJournal)
+import Lainbit.Memory (Deck (..), deckOf)
+import Lainbit.Notes (Card (..), Page (Page), PageInfo (..), allCards, isJournal)
 import Lainbit.Outline (Block (Block))
 import Lainbit.Progress
   ( Mark (..)
@@ -168,6 +169,16 @@ spec = do
           twice = recordReview today "p::a" Again once
       undoReview today "p::a" Nothing once `shouldBe` emptyProgress
       undoReview today "p::a" (Map.lookup "p::a" once.cards) twice `shouldBe` once
+
+    it "sums up what the memory holds" $ do
+      let deck = [Page "P" (concat [[Block 0 (name <> " #card"), Block 1 "x"] | name <- ["a", "b", "c"]])]
+          reviewed = take 2 (allCards deck)
+          once = foldr (\card -> recordReview today card.cardId Good) emptyProgress reviewed
+          held = deckOf (addDays 1 today) once deck
+      deckOf today emptyProgress [] `shouldBe` Deck 0 0 0 0 Nothing 0 (replicate 14 0)
+      (held.total, held.unseen, held.young, held.mature) `shouldBe` (3, 1, 2, 0)
+      sum held.forecast `shouldBe` 2
+      held.retention `shouldSatisfy` maybe False (\percent -> percent > 50 && percent < 100)
 
     it "starts the heatmap on a Monday and ends it today" $ do
       let days = Study.heatmapDays today

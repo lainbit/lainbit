@@ -4,6 +4,7 @@ module Lainbit.Srs
   , review
   , isDue
   , overdue
+  , chanceOn
   ) where
 
 import Control.Applicative ((<|>))
@@ -72,6 +73,9 @@ isDue today card = card.due <= today
 
 overdue :: Day -> CardState -> Double
 overdue today card = fromIntegral (elapsedBy today card) / card.stability
+
+chanceOn :: Day -> CardState -> Maybe Double
+chanceOn today card = recall (max 0 (elapsedBy today card)) card.stability <$ card.seen
 
 elapsedBy :: Day -> CardState -> Int
 elapsedBy today card = maybe 0 (fromIntegral . diffDays today) card.seen
