@@ -39,6 +39,7 @@ finished model =
   flashcard green (Just picture) idle (heading : if idle then resting else [score, tally, actions])
     : [missedList forgotten | not (null forgotten)]
       <> [reviewReminder model]
+      <> [recipes (null (allCards model.pages)) | idle, null model.session.queue, waiting == 0]
       <> [column [keyed "end", height 112] []]
   where
     past = model.session.past
@@ -158,3 +159,83 @@ missedList prompts =
     frontOf = \case
       Flash card -> card.front
       Recollect topic -> topic.title
+
+recipes :: Bool -> View Msg
+recipes isFirst =
+  column
+    [keyed "recipes", margin 44 0 0 0, gap 12]
+    [ label
+        ([keyed "heading", ink foreground, margin 0 0 4 0] <> headingText)
+        (if isFirst then "Crie seu primeiro cartão" else "Crie mais cartões")
+    , recipe
+        yellow
+        "card"
+        "Pergunta"
+        "/cartão"
+        "A resposta vai dentro, na linha de baixo."
+        [said "O que é um gene?"]
+    , recipe
+        green
+        "blank"
+        "Lacuna"
+        "/lacuna"
+        "Depois selecione a palavra e toque em Lacuna."
+        [ said "A"
+        , label
+            ( [ keyed "hole"
+              , hug
+              , padding 2 12 2 12
+              , corner radius.tag
+              , fill (faded green.tone 0.4)
+              , ink foreground
+              ]
+                <> display 700 19
+            )
+            "?"
+        , said "respira"
+        ]
+    , recipe
+        pink
+        "check"
+        "Questão"
+        "/questão"
+        "Alternativas, com uma certa."
+        [ stack
+            (circle 28 <> [keyed "right", fill pink.tone])
+            [icon "check-bold" 16 darkInk [keyed "check", place Middle Middle]]
+        , said "Caatinga"
+        ]
+    , row
+        [ keyed "journal"
+        , hug
+        , margin 8 0 0 0
+        , padding 11 18 11 16
+        , gap 8
+        , corner radius.card
+        , fill raised
+        , onTap (Tab Journal)
+        ]
+        [ icon "pencil" 18 foreground [keyed "pencil"]
+        , label ([keyed "text", ink foreground] <> actionText) "Escrever no diário"
+        ]
+    ]
+  where
+    said content = label ([keyed content, hug, ink foreground] <> display 700 19 <> [leading 24.7]) content
+    recipe hue shape name command how example =
+      column
+        [keyed name, padding 12 12 18 12, corner 24, fill panel]
+        [ stack
+            [keyed "example", height 92, corner radius.card, fill (mix hue.tone bg 0.22)]
+            [row [keyed "inside", hug, place Middle Middle, gap 10] example]
+        , row
+            [keyed "name", margin 16 8 6 8, gap 8]
+            [ icon shape 20 hue.tone [keyed "icon"]
+            , label ([keyed "title", ink foreground] <> display 700 19) name
+            ]
+        , rich
+            ([keyed "how", margin 0 8 0 8, ink muted] <> body 400 16 <> [leading 24])
+            [ bare "Digite "
+            , (bare command) {color = Just foreground, typeface = Just ("mono", 400)}
+            , bare (". " <> how)
+            ]
+        ]
