@@ -21,7 +21,8 @@ asked number topic =
     , year = 2023
     , booklet = "azul"
     , number
-    , area = Nature
+    , origin = Nothing
+    , area = Just Nature
     , topics = [topic]
     , language = Nothing
     , support = []

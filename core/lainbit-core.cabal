@@ -26,6 +26,7 @@ library
                       Lainbit.Curriculum
                       Lainbit.Document
                       Lainbit.Dates
+                      Lainbit.Drills
                       Lainbit.Editor
                       Lainbit.English.Books
                       Lainbit.English.Curriculum
@@ -79,6 +80,7 @@ test-suite spec
     hs-source-dirs:   test
     main-is:          Spec.hs
     other-modules:    DatesSpec
+                      DrillsSpec
                       EditorSpec
                       EssaySpec
                       ExamSpec

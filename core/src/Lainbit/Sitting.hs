@@ -96,7 +96,7 @@ ordered :: Taken -> [Question] -> [Question]
 ordered paper questions =
   [ question
   | area <- paper.areas
-  , question <- sortOn (.number) (filter ((== area) . (.area)) questions)
+  , question <- sortOn (.number) (filter ((== Just area) . (.area)) questions)
   , isNothing paper.language || isNothing question.language || question.language == paper.language
   ]
 
@@ -114,7 +114,7 @@ responsesIn area paper questions =
       , right = Map.lookup question.code paper.chosen == Just question.answer
       }
   | question <- questions
-  , question.area == area
+  , question.area == Just area
   ]
 
 estimated :: Items -> Taken -> [Question] -> Map Area Int

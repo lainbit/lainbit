@@ -20,19 +20,25 @@ module Lainbit.Questions
   , topicsOn
   , missedFrom
   , holds
+  , Origin (..)
   , sourceName
+  , placeOf
+  , isJudgement
+  , shownLetter
+  , answerLabel
   , cardOf
   , isCarded
   , hasDrawnOptions
   ) where
 
+import Control.Applicative (optional)
 import Data.Aeson (FromJSON (..), ToJSON, Value, withObject, (.!=), (.:), (.:?))
 import Data.Aeson.Types (Parser)
 import Data.Char (chr, ord)
 import Data.List (elemIndex, find, sortBy)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust, mapMaybe, maybeToList)
+import Data.Maybe (fromMaybe, isJust, mapMaybe, maybeToList)
 import Data.Ord (Down (..), comparing)
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -107,6 +113,13 @@ data Option = Option
   }
   deriving stock (Show, Eq)
 
+data Origin = Origin
+  { name :: Text
+  , banca :: Text
+  }
+  deriving stock (Show, Eq, Generic)
+  deriving anyclass (FromJSON)
+
 data Question = Question
   { code :: Text
   , exam :: Board
@@ -114,7 +127,8 @@ data Question = Question
   , year :: Int
   , booklet :: Text
   , number :: Int
-  , area :: Area
+  , origin :: Maybe Origin
+  , area :: Maybe Area
   , topics :: [Slug]
   , language :: Maybe Language
   , support :: [Piece]
@@ -138,12 +152,13 @@ instance FromJSON Question where
         (elemIndex letter (map letterOf [0 .. length contents - 1]))
     Question
       <$> question .: "id"
-      <*> (question .: "exam" >>= boardOf)
+      <*> (fromMaybe Other <$> optional (question .: "exam" >>= boardOf))
       <*> question .:? "edition"
       <*> question .: "year"
       <*> question .: "booklet"
       <*> question .: "number"
-      <*> question .: "area"
+      <*> pure Nothing
+      <*> optional (question .: "area")
       <*> question .: "topics"
       <*> question .:? "language"
       <*> question .:? "support" .!= []
@@ -243,10 +258,42 @@ holds codes shelf = any (edition `T.isPrefixOf`) codes
           <> maybeToList shelf.edition
 
 sourceName :: Question -> Text
-sourceName question = examName question.exam <> maybe "" ((" " <>) . T.toUpper) question.edition
+sourceName question =
+  maybe (examName question.exam) (.name) question.origin
+    <> maybe "" ((" " <>) . T.toUpper) question.edition
 
-keyOwner :: Board -> Text
-keyOwner = \case
+placeOf :: Question -> Text
+placeOf question =
+  sourceName question
+    <> " "
+    <> shown question.year
+    <> (if isJudgement question then ", item " else ", questão ")
+    <> shown question.number
+  where
+    shown = T.pack . show
+
+isJudgement :: Question -> Bool
+isJudgement question = map (.content) question.options == ["Certo", "Errado"]
+
+shownLetter :: Question -> Int -> Text
+shownLetter question index
+  | isJudgement question = if index == 0 then "C" else "E"
+  | otherwise = letterOf index
+
+answerLabel :: Question -> Text
+answerLabel question
+  | isJudgement question = if question.answer == 0 then "Certo" else "Errado"
+  | otherwise = letterOf question.answer
+
+keyOwner :: Question -> Text
+keyOwner question = maybe (boardOwner question.exam) (ownerOf . (.banca)) question.origin
+  where
+    ownerOf banca
+      | banca `elem` ["Cebraspe", "IBADE", "Igeduc", "Selecon"] = "do " <> banca
+      | otherwise = "da " <> banca
+
+boardOwner :: Board -> Text
+boardOwner = \case
   Inep -> "do Inep"
   Unicamp -> "da Comvest"
   Unesp -> "da Vunesp"
@@ -256,7 +303,7 @@ cardOf :: Question -> [Block]
 cardOf question =
   Block 0 (tagged (T.intercalate "\n\n" asked))
     : zipWith option [0 ..] question.options
-      <> [Block 1 ("Gabarito oficial " <> keyOwner question.exam <> ": " <> letterOf question.answer)]
+      <> [Block 1 ("Gabarito oficial " <> keyOwner question <> ": " <> answerLabel question)]
   where
     asked =
       originOf question
@@ -286,8 +333,7 @@ textsOf = mapMaybe text'
 originOf :: Question -> Text
 originOf question = maybe place (\source -> "[" <> place <> "](" <> source <> ")") question.source
   where
-    place = sourceName question <> " " <> shown question.year <> ", questão " <> shown question.number
-    shown = T.pack . show
+    place = placeOf question
 
 isCarded :: Question -> [Block] -> Bool
 isCarded question = any ((originOf question `T.isInfixOf`) . (.text))
