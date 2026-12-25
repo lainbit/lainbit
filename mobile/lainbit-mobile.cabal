@@ -25,6 +25,7 @@ library
                       Lainbit.Mobile.Choices
                       Lainbit.Mobile.Clock
                       Lainbit.Mobile.Drafting
+                      Lainbit.Mobile.Drilling
                       Lainbit.Mobile.Dress
                       Lainbit.Mobile.Finder
                       Lainbit.Mobile.Examiner
@@ -71,7 +72,11 @@ library
                       Lainbit.Mobile.Screen.Library
                       Lainbit.Mobile.Screen.Note
                       Lainbit.Mobile.Screen.Parts
+                      Lainbit.Mobile.Screen.Careers
+                      Lainbit.Mobile.Screen.Drills
+                      Lainbit.Mobile.Screen.Drills.Subjects
                       Lainbit.Mobile.Screen.Projects
+                      Lainbit.Mobile.Screen.Quiz
                       Lainbit.Mobile.Screen.Review
                       Lainbit.Mobile.Screen.Room
                       Lainbit.Mobile.Screen.Start

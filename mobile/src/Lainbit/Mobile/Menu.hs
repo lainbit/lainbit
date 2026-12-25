@@ -6,10 +6,12 @@ module Lainbit.Mobile.Menu
 
 import Data.Maybe (maybeToList)
 import Data.Text (Text)
+import Data.Text qualified as T
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces (covering)
 import Lainbit.Mobile.Tokens
+import Lainbit.Search (simplify)
 import Native.Runtime (Window (..))
 import Native.View
 
@@ -24,7 +26,7 @@ data Entry = Entry
 menu :: Model -> Spot -> Double -> Contact -> [Entry] -> [View Msg]
 menu model side widest at entries =
   [ column [keyed "menu-veil", wide, tall, onTap Close] []
-  , scroll
+  , column
       [ keyed "menu"
       , width across
       , height down
@@ -37,14 +39,44 @@ menu model side widest at entries =
       , corner radius.bar
       , fill raised
       ]
-      (column [keyed "inside", pad 8, gap rowGap] (map option entries))
+      ( [searching model.query | isSearchable]
+          <> [ scroll
+                 [keyed "options", wide, grow]
+                 (column [keyed "inside", pad 8, gap rowGap] (map option (take manyShown found)))
+             ]
+      )
   ]
   where
+    isSearchable = length entries > manyEntries
+    wanted = simplify (T.strip model.query)
+    found
+      | T.null wanted = entries
+      | otherwise = filter ((wanted `T.isInfixOf`) . simplify . (.name)) entries
     across = min widest (model.window.across - 2 * gutter)
     room = model.window.down - systemBars
     content = fromIntegral (length entries) * (rowHeight + rowGap) - rowGap + 16
     down = minimum [430, room - 16, content]
-    top = max 8 (min (at.down + 24) (room - down - 8))
+    top
+      | isSearchable = 64
+      | otherwise = max 8 (min (at.down + 24) (room - down - 8))
+
+searching :: Text -> View Msg
+searching query =
+  row
+    [keyed "searching", height 50, padding 0 14 0 16, gap 10]
+    [ icon "search" 18 muted [keyed "glass"]
+    , field
+        ( [ keyed "query"
+          , grow
+          , ink foreground
+          , tint accent
+          , hint "Buscar"
+          , onType (const . Search)
+          ]
+            <> body 500 16
+        )
+        query
+    ]
 
 option :: Entry -> View Msg
 option entry =
@@ -61,7 +93,7 @@ option entry =
     ( [label ([keyed "name", grow, single, ink front] <> body weight 16) entry.name]
         <> [ label
                ([keyed "count", ink (if entry.chosen then darkInk else muted)] <> body weight 15)
-               (number amount)
+               (thousands amount)
            | amount <- maybeToList entry.count
            ]
         <> [icon "check-bold" 17 darkInk [keyed "check"] | entry.chosen]
@@ -69,6 +101,10 @@ option entry =
   where
     front = if entry.chosen then darkInk else foreground
     weight = if entry.chosen then 600 else 500
+
+manyEntries, manyShown :: Int
+manyEntries = 12
+manyShown = 80
 
 rowHeight, rowGap, systemBars :: Double
 rowHeight = 46

@@ -7,6 +7,7 @@ import Data.Maybe (fromMaybe, isJust, listToMaybe)
 import Data.Text qualified as T
 import Lainbit.Mobile.Clock (isRunning)
 import Lainbit.Mobile.Dress (dress, isLight)
+import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Footsteps (load)
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
@@ -15,10 +16,12 @@ import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Pieces (covering, tally)
 import Lainbit.Mobile.Screen.Areas (areas)
+import Lainbit.Mobile.Screen.Careers (careersOf, teacherMenu)
 import Lainbit.Mobile.Screen.Course (course)
 import Lainbit.Mobile.Screen.Customize (customize)
 import Lainbit.Mobile.Screen.Discipline (discipline)
 import Lainbit.Mobile.Screen.Drawer (drawer, pageOptions)
+import Lainbit.Mobile.Screen.Drills (drillMenu, drills)
 import Lainbit.Mobile.Screen.Exam (exam, shownAt)
 import Lainbit.Mobile.Screen.Exam.Dates (warningMenu)
 import Lainbit.Mobile.Screen.Exam.Desk (examMenu)
@@ -42,7 +45,7 @@ import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Update (retreating, update)
 import Lainbit.Mobile.Writing.Figure (enlarged)
 import Lainbit.Mobile.Writing.Toolbar (suggestions, toolbar)
-import Lainbit.Roadmap (Course (Computing, Enem))
+import Lainbit.Roadmap (Course (CivilService, Computing, Enem))
 import Lainbit.Study qualified as Study
 import Native.Runtime (App (..), Device, Window (..))
 import Native.View
@@ -113,6 +116,8 @@ view model =
         ]
       Just (Customization shown) -> [("customization", customize model shown)]
       Just (DeckChoice at) -> [("deck", deckOptions model at)]
+      Just (CareerMenu (ByTeacher track) at) -> [("career-menu", teacherMenu model track at)]
+      Just (CareerMenu choice at) -> [("career-menu", drillMenu model choice at)]
       Just (ExamMenu AboutTopic at) -> [("topics", topicMenu model at)]
       Just (ExamMenu (AboutPaper aspect) at) -> [("papers", paperMenu model aspect at)]
       Just (ExamMenu (Grading essay skill) at) -> [("grades", gradeMenu model essay skill at)]
@@ -157,6 +162,8 @@ view model =
       Room _ _ -> maybe (course model) (uncurry (room model)) lecture
       Projects -> projects model
       Review -> review model
+      Careers track -> careersOf model track
+      Drills deal -> drills model deal
       Vestibular corner' -> exam model corner'
     screenKey = \case
       Journal -> "journal"
@@ -170,6 +177,8 @@ view model =
       Room _ address -> "room-" <> address
       Projects -> "projects"
       Review -> "review"
+      Careers track -> "careers-" <> trackKey track
+      Drills deal -> "drills-" <> T.pack (show deal)
       Vestibular corner' -> "exam-" <> T.pack (show (shownAt model corner'))
 
 shortWindow :: Double
@@ -227,10 +236,19 @@ tabs model current =
       ]
         <> [tab "Prova" (course' == Just Enem) 0 (Tab (Vestibular Today)) | isStudying model Enem]
         <> [tab "Computação" (course' == Just Computing) 0 (Tab Course) | isStudying model Computing]
+        <> [ tab "Concursos" (course' == Just CivilService) 0 (Tab (Careers model.drilling.career))
+           | isStudying model CivilService
+           ]
     )
   where
     narrow = model.window.across < 400
-    side = if narrow then 2 else 3
+    crowded = all (isStudying model) [Enem, Computing, CivilService]
+    side = if narrow || crowded then 2 else 3
+    lettering
+      | narrow && crowded = body 600 10.6
+      | crowded = body 600 12.2
+      | narrow = body 600 12.8
+      | otherwise = captionText
     course' = courseOf current
     onPages = \case
       Library -> True
@@ -247,7 +265,7 @@ tabs model current =
                   , single
                   , ink (if active then darkInk else muted)
                   ]
-                    <> (if narrow then body 600 12.8 else captionText)
+                    <> lettering
                 )
                 name
                 : [tally count | count > 0]

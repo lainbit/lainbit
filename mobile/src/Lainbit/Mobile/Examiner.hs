@@ -9,7 +9,8 @@ import Data.Maybe (catMaybes, mapMaybe)
 import Data.Text qualified as T
 import Data.Time.Calendar (Day)
 import Data.Time.Clock (getCurrentTime)
-import Lainbit.Exam (Board (..), Plan (..), drilled)
+import Lainbit.Exam (Board (..), Plan (..))
+import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Admission (Admission (..), listed)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Footsteps
@@ -79,7 +80,7 @@ rehearse step model = case step of
 
 handed :: Day -> Mock -> [(Question, Int)] -> Plan -> Plan
 handed today mock given plan =
-  foldl' (flip drilled) settled (mapMaybe (uncurry (drillOf today)) given)
+  foldl' (flip Exam.drilled) settled (mapMaybe (uncurry (drillOf today)) given)
   where
     settled = plan {mocks = plan.mocks <> [mock], sitting = Nothing}
 

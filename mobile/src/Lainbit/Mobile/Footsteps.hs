@@ -8,6 +8,8 @@ module Lainbit.Mobile.Footsteps
   , replanning
   , bundled
   , practising
+  , drilled
+  , keepDrilling
   , keepAnswers
   , keepPractice
   , keepClock
@@ -30,21 +32,25 @@ import Data.Text.IO qualified as TIO
 import Data.Time.Calendar (Day)
 import Data.Time.LocalTime (LocalTime (..), TimeOfDay (..), getZonedTime, zonedTimeToLocalTime)
 import Lainbit.Calendar (nameOf)
+import Lainbit.Drills (Booklet (file), originOf)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Album (gathered)
 import Lainbit.Mobile.Clock (Clock)
+import Lainbit.Mobile.Drilling (Drilling (..))
+import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
-import Lainbit.Mobile.Studies (Studies, everything)
+import Lainbit.Mobile.Studies (Studies, former)
 import Lainbit.Mobile.Syllabus (Syllabus (hasTip), untouched)
 import Lainbit.Mobile.Tape (Sound (..), Tape (sounds), silent)
 import Lainbit.Mobile.Welcome (welcome)
 import Lainbit.Notes (Page (..), PageName)
 import Lainbit.Progress (Progress, emptyProgress)
-import Lainbit.Questions (Answers, Shelf (file))
+import Lainbit.Questions (Answers, Question (origin), Shelf (file))
+import Lainbit.Roadmap (Course (CivilService), Topic (..), trackCourse)
 import Lainbit.Store
   ( Media (..)
   , Store
@@ -58,6 +64,7 @@ import Lainbit.Store
   , saveExam
   , savePage
   )
+import Lainbit.Study (topicAt)
 import Native.Runtime (Device (..))
 import Text.Read (readMaybe)
 
@@ -84,6 +91,7 @@ load device = do
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
   settings <- recalled standard (preferences folder)
   places <- recalled Map.empty (whereabouts folder)
+  (filters, career) <- recalled (Drilling.unopened.filters, Drilling.unopened.career) (counter folder)
   hasTip <- recalled True (hint folder)
   studies <- greeted store folder progress
   (today, _) <- moment
@@ -94,6 +102,7 @@ load device = do
       , album
       , tape = silent (Map.intersectionWith Sound recordings lengths)
       , practice = idle {shelves, answers, language, board, subject}
+      , drilling = Drilling.unopened {Drilling.filters = filters, Drilling.career = career}
       , clock
       , opened = Set.fromList opened
       , folded
@@ -123,7 +132,7 @@ greeted store folder progress = do
   unless wasGreeted $ do
     pages <- loadPages store
     when (null pages) (void (savePage store welcome.name welcome.blocks))
-    unless (null pages && progress == emptyProgress) (stored (enrolment folder) (Just everything))
+    unless (null pages && progress == emptyProgress) (stored (enrolment folder) (Just former))
     stored (greeting folder) True
   recalled Nothing (enrolment folder)
 
@@ -148,6 +157,33 @@ practising device model
       pure model {practice = dealt today plan practice}
   where
     opened shelf = (shelf.file,) . fromMaybe [] <$> bundled device ("questions/" <> shelf.file)
+
+drilled :: Device -> Model -> IO Model
+drilled device model = case model.screens of
+  Drills deal : _ -> browsed >>= maybe pure streamed deal
+  Careers _ : _ -> browsed
+  Discipline slug : _ | fmap (trackCourse . (.track)) (topicAt slug) == Just CivilService -> browsed
+  _ -> pure model
+  where
+    browsed
+      | null model.drilling.booklets = do
+          booklets <- fromMaybe [] <$> bundled device "questions/concurso.json"
+          pure model {drilling = Drilling.catalogued booklets model.drilling}
+      | otherwise = pure model
+    streamed deal now = do
+      (today, _) <- moment
+      drilling <-
+        Drilling.dealt (fmap concat . traverse opened) today deal now.practice.answers now.drilling
+      pure now {drilling}
+    opened booklet =
+      maybe [] (map (stamped (originOf booklet))) <$> bundled device ("questions/" <> booklet.file)
+    stamped origin question = question {origin = Just origin}
+
+keepDrilling :: Model -> IO Model
+keepDrilling model = do
+  when (isJust model.store) $
+    stored (counter model.folder) (model.drilling.filters, model.drilling.career)
+  pure model
 
 batchesOf :: Int -> [a] -> [[a]]
 batchesOf amount = takeWhile (not . null) . unfoldr (Just . splitAt amount)
@@ -210,6 +246,7 @@ saved
   , enrolment
   , whereabouts
   , recordingTimes
+  , counter
     :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
@@ -222,6 +259,7 @@ greeting folder = folder <> "/greeted.txt"
 enrolment folder = folder <> "/studies.txt"
 whereabouts folder = folder <> "/lectures.txt"
 recordingTimes folder = folder <> "/sounds.txt"
+counter folder = folder <> "/careers.txt"
 
 remember :: Model -> IO Model
 remember model = do

@@ -16,7 +16,8 @@ import Lainbit.Mobile.Choices
 import Lainbit.Mobile.Look hiding (Piece (..))
 import Lainbit.Mobile.Rich (runs)
 import Lainbit.Mobile.Tokens
-import Lainbit.Questions
+import Lainbit.Questions hiding (placeOf)
+import Lainbit.Questions qualified as Questions
 import Native.Runtime (Window (..))
 import Native.View
 
@@ -90,11 +91,7 @@ originOf question =
 
 placeOf :: Question -> Text
 placeOf question =
-  sourceName question
-    <> " "
-    <> number question.year
-    <> ", questão "
-    <> number question.number
+  Questions.placeOf question
     <> foldMap (\case English -> ", inglês"; Spanish -> ", espanhol") question.language
 
 white :: Color

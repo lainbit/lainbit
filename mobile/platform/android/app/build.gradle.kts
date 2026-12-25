@@ -24,10 +24,38 @@ android {
 }
 
 val boards = listOf("enem", "fuvest", "unicamp", "unesp")
-val props = listOf(
-    "Biology", "Career", "Chemistry", "Geography", "History", "Physics", "Portuguese", "SchoolMath", "Society",
-    "Writing", "flask", "pencil",
-)
+val bookletNames = rootDir.resolve("../../../frontend/src/Lainbit/Exam/Questions.purs")
+val careerNames = rootDir.resolve("../../../frontend/src/Lainbit/Exam/Careers.purs")
+
+fun namesIn(source: String): Map<String, String> =
+    Regex("""(?:Tuple )?"(\w+)"(?: ->)? "([^"]+)"""").findAll(source).associate { it.groupValues[1] to it.groupValues[2] }
+
+fun yearsIn(source: String, table: String): Map<String, List<Int>> =
+    Regex("""Tuple "(\w+)" \[ ([\d, ]+) ]""")
+        .findAll(source.substringAfter("\n$table = ").substringBefore("\n  ]"))
+        .associate { match -> match.groupValues[1] to match.groupValues[2].split(", ").map(String::toInt) }
+
+fun publicExams(index: List<Map<String, Any>>): List<Map<String, Any>> {
+    val careers = careerNames.readText()
+    val names = namesIn(careers) + namesIn(bookletNames.readText().substringAfter("\nexamName = ").substringBefore("\nsourceName"))
+    val papers = Regex("""banca: "([^"]+)", years: (\w+)""").findAll(careers)
+        .map { it.groupValues[1] to yearsIn(careers, it.groupValues[2]) }.toList()
+    val cesgranrio = setOf("bb", "caixa", "basa", "banrisul", "cnu", "cnubloco4", "cnubloco8", "cnubloco8lp")
+
+    fun bancaOf(exam: String, year: Int): String = when {
+        exam == "bnb" && year >= 2024 -> "Cesgranrio"
+        exam == "banese" && year >= 2025 -> "Cesgranrio"
+        exam == "tjdft" && year >= 2022 -> "FGV"
+        exam == "tjsp" -> "Vunesp"
+        exam in cesgranrio -> "Cesgranrio"
+        else -> papers.firstOrNull { (_, years) -> year in years[exam].orEmpty() }?.first ?: "Cebraspe"
+    }
+
+    return index.filter { it["area"] == "careers" }.map { shelf ->
+        val exam = shelf["exam"] as String
+        shelf + mapOf("name" to (names[exam] ?: exam.uppercase()), "banca" to bancaOf(exam, shelf["year"] as Int))
+    }
+}
 
 val siteAssets by tasks.registering(Sync::class) {
     val site = rootDir.resolve("../../../frontend/public")
@@ -37,18 +65,18 @@ val siteAssets by tasks.registering(Sync::class) {
     from(bank) {
         into("questions")
         include(boards.map { "vestibular/$it/**" })
+        include("concurso/**")
     }
     from(site.resolve("sisu")) { into("sisu") }
-    from(site.resolve("props")) {
-        into("props")
-        include(props.map { "$it.webp" })
-    }
+    from(site.resolve("props")) { into("props") }
     into(shelf)
-    inputs.file(bank.resolve("index.json"))
+    inputs.files(bank.resolve("index.json"), bookletNames, careerNames)
     doLast {
-        val index = JsonSlurper().parse(bank.resolve("index.json")) as List<*>
-        val known = index.filter { (it as Map<*, *>)["exam"] in boards }
+        @Suppress("UNCHECKED_CAST")
+        val index = JsonSlurper().parse(bank.resolve("index.json")) as List<Map<String, Any>>
+        val known = index.filter { it["exam"] in boards }
         shelf.get().file("questions/index.json").asFile.writeText(JsonOutput.toJson(known))
+        shelf.get().file("questions/concurso.json").asFile.writeText(JsonOutput.toJson(publicExams(index)))
     }
 }
 

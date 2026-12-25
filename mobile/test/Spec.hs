@@ -18,6 +18,7 @@ import Data.Time.Calendar (addDays, fromGregorian)
 import Data.Time.Clock (UTCTime (..), addUTCTime)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Dates qualified as Dates
+import Lainbit.Drills qualified as Drills
 import Lainbit.Editor (Field (cursor))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
@@ -31,6 +32,8 @@ import Lainbit.Mobile.Atlas (Chart (..), Edge (..), Place (..), chart, nodeHeigh
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
+import Lainbit.Mobile.Drilling (Drilling (..))
+import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
 import Lainbit.Mobile.Lessons
@@ -43,6 +46,7 @@ import Lainbit.Mobile.Lessons
   , slices
   , videoOf
   )
+import Lainbit.Mobile.Menu qualified as Menu
 import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Model
   ( Aspect (ByBoard)
@@ -58,6 +62,7 @@ import Lainbit.Mobile.Model
   , open
   , propertiesOf
   )
+import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Pieces (leadingTo)
 import Lainbit.Mobile.Planning qualified as Planning
@@ -112,7 +117,14 @@ import Lainbit.Outline (Block (..))
 import Lainbit.Picture (Picture (..))
 import Lainbit.Picture qualified as Picture
 import Lainbit.Progress (Mark (..), TopicProgress (..), emptyProgress, updateTopic)
-import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
+import Lainbit.Questions
+  ( Area (..)
+  , Language (..)
+  , Origin (..)
+  , Question (..)
+  , Shelf (..)
+  , topicsOn
+  )
 import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Course (Computing, Enem), Lesson (..), Topic (..), Track (..))
 import Lainbit.Sisu qualified as Sisu
@@ -1027,6 +1039,74 @@ main = hspec $ do
       forgotten <- app.update (Know topic) learned
       finished forgotten `shouldBe` False
       forgotten.exam.kept `shouldSatisfy` null
+  describe "public exams" $ do
+    let papers =
+          [ Drills.Booklet
+              { exam = "pf"
+              , name = "PF"
+              , banca = "Cebraspe"
+              , year
+              , file = "concurso/pf/" <> T.pack (show year) <> "/careers.json"
+              , count = 20
+              , topics = Map.fromList [("portugues-concursos", 5), ("direito-penal", 5)]
+              }
+          | year <- [2018, 2021]
+          ]
+        ready =
+          (open window Nothing (fromGregorian 2026 1 1) emptyProgress)
+            { drilling = Drilling.catalogued papers Drilling.unopened
+            }
+        drilling' = foldl (\model msg -> model >>= app.update msg) (pure ready)
+        asked model = model.drilling.stream >>= Drills.facing
+        penal = Drills (Just (Drills.About "direito-penal"))
+        wrongOn model = maybe 0 (\question -> if question.answer == 0 then 1 else 0) (asked model)
+        reply index = Drill (Drilling.Reply index)
+    it "opens every career and the way back from a topic" $ do
+      forM_ [Core .. Education] $ \track -> do
+        model <- drilling' [Tab (Careers track)]
+        keysIn (app.view model) `shouldContain` ["careers"]
+        model.drilling.career `shouldBe` track
+      topic <- drilling' [Go (Discipline "direito-penal")]
+      keysIn (app.view topic) `shouldContain` ["practice"]
+      keysIn (app.view topic) `shouldContain` ["Concursos"]
+    it "asks about the chosen topic and names who made the paper" $ do
+      model <- drilling' [Go penal]
+      forM_ ["drill-training", "options", "skip"] $ \key -> keysIn (app.view model) `shouldContain` [key]
+      fmap (.topics) (asked model) `shouldSatisfy` maybe False (elem "direito-penal")
+      (asked model >>= (.origin)) `shouldBe` Just (Origin {name = "PF", banca = "Cebraspe"})
+    it "keeps the first answer and brings the mistakes back" $ do
+      model <- drilling' [Go penal]
+      wrong <- app.update (reply (wrongOn model)) model
+      same <- app.update (reply 0) wrong
+      map (.right) (Map.elems same.practice.answers) `shouldBe` [False]
+      keysIn (app.view wrong) `shouldContain` ["verdict"]
+      again <- app.update (Go (Drills (Just Drills.Mistakes))) wrong
+      fmap (.code) (asked again) `shouldBe` fmap (.code) (asked model)
+      lobby <- app.update (Tab (Drills Nothing)) wrong
+      keysIn (app.view lobby) `shouldContain` ["Para você agora"]
+    it "turns a missed question into a card in the topic" $ do
+      model <- drilling' [Go penal]
+      done <- app.update (reply (wrongOn model)) model >>= app.update (Drill Drilling.Carding)
+      map (.carded) (Map.elems done.practice.answers) `shouldBe` [True]
+      map (.name) done.pages `shouldBe` ["Direito Penal"]
+    it "filters by year and says so when nothing is left" $ do
+      let recent = Drills.Filters {banca = Nothing, since = Drills.TwoYears, exam = Nothing}
+      model <- drilling' [Go penal, Drill (Drilling.Filtering recent)]
+      asked model `shouldBe` Nothing
+      keysIn (app.view model) `shouldContain` ["nothing"]
+      whole <- app.update (Drill (Drilling.Filtering Drills.unfiltered)) model
+      asked whole `shouldSatisfy` isJust
+    it "searches a long list of choices" $ do
+      let entry index = T.pack ("Prova " <> show index)
+          listing query =
+            keysIn
+              ( stack
+                  []
+                  (Menu.menu ready {Model.query = query} Start 300 (Contact 0 0 0) (map choiceOf [1 .. 30 :: Int]))
+              )
+          choiceOf index = Menu.Entry (entry index) (entry index) Nothing False Close
+      listing "" `shouldContain` ["Prova 7"]
+      listing "prova 7" `shouldNotContain` ["Prova 8"]
   describe "questions" $ do
     let asking model = (.question) <$> (model.practice.ongoing >>= Practice.facing)
         codeOf model = fmap (.code) (asking model)

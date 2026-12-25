@@ -3,6 +3,7 @@ module Lainbit.Mobile.Lessons
   , trackKey
   , pathTopics
   , computing
+  , careers
   , statusOf
   , nextOnPath
   , nextAfter
@@ -40,7 +41,7 @@ import Lainbit.Mobile.Syllabus (Syllabus (..))
 import Lainbit.Notes (PageName)
 import Lainbit.Parts (Part (..), partsOf)
 import Lainbit.Roadmap
-  ( Course (Computing, Enem)
+  ( Course (..)
   , Lesson (..)
   , Slug
   , Status (..)
@@ -58,6 +59,9 @@ pathTopics = mapMaybe Study.topicAt essentials
 
 computing :: [Track]
 computing = [Foundations .. Career]
+
+careers :: [Track]
+careers = [Core .. Education]
 
 statusOf :: Model -> Topic -> Status
 statusOf model = Study.statusIn model.progress
@@ -169,6 +173,8 @@ courseOf = \case
   Course -> Just Computing
   Areas _ -> Just Computing
   Projects -> Just Computing
+  Careers _ -> Just CivilService
+  Drills _ -> Just CivilService
   _ -> Nothing
   where
     ofTopic slug = trackCourse . (.track) <$> Study.topicAt slug

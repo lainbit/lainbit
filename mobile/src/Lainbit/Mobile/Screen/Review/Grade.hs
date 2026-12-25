@@ -33,4 +33,3 @@ wait days
   where
     per :: Double -> Int
     per unit = round (fromIntegral days / unit)
-    several amount one many = number amount <> " " <> if amount == 1 then one else many

@@ -5,20 +5,20 @@ module Lainbit.Mobile.Screen.Exam.Questions
 
 import Data.List (nub, sortOn)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust, isNothing, listToMaybe, maybeToList)
+import Data.Maybe (isJust, isNothing, listToMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Exam (Board, examName)
-import Lainbit.Mobile.Choices
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Menu
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces (gridOf)
 import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Screen.Exam.Desk
-import Lainbit.Mobile.Screen.Exam.Sheet
+import Lainbit.Mobile.Screen.Exam.Sheet (placeOf)
+import Lainbit.Mobile.Screen.Quiz
 import Lainbit.Mobile.Tokens
-import Lainbit.Questions
+import Lainbit.Questions hiding (placeOf)
 import Lainbit.Roadmap (Slug, Topic (..), Track (..))
 import Lainbit.Search (simplify)
 import Lainbit.Study qualified as Study
@@ -222,169 +222,35 @@ stage model hue now = case facing now of
 
 drill :: Model -> Tone -> Round -> Pick -> View Msg
 drill model hue now pick =
-  column
-    [keyed ("question-" <> question.code), margin 24 0 0 0, gap 28]
-    [ column
-        ( [keyed "reading", margin 0 (-8) 0 (-8), pad 20, corner 22, fill panel, gap 16]
-            <> [reveal | now.isTurning]
-        )
-        ( [ column
-              [keyed "words", gap 4]
-              ( [ label ([keyed "topic", ink foreground] <> display 600 18 <> [leading 21.6]) (titleOf slug)
-                | hasTitle
-                , slug <- take 1 question.topics
-                ]
-                  <> [label ([keyed "origin", ink muted] <> body 400 14 <> [leading 19.6]) origin]
-              )
-          , column [keyed "line", wide, height 1, margin (-2) 0 0 0, fill line] []
-          ]
-            <> [ column [keyed "support", gap 12] (passages cardRoom hue "support" question.support)
-               | not (null question.support)
-               ]
-            <> (if isLong then [] else statement cardRoom (body 500 18 <> [leading 28.8]))
-        )
-    , column
-        [keyed "answer", gap 18]
-        ( (if isLong then statement room (body 600 18 <> [leading 27]) else [])
-            <> [ column [keyed "options", gap 10] (zipWith option [0 ..] question.options)
-               , maybe (skipping now) (verdict model pick) picked
-               ]
-        )
-    ]
+  quiz
+    model
+    Quiz
+      { hue
+      , question
+      , title = if hasTitle then titleOf <$> listToMaybe question.topics else Nothing
+      , origin = placeOf question <> (if pick.wasMissed then ". Você errou esta antes." else "")
+      , picked = repliedTo now question
+      , isTurning = now.isTurning
+      , reply = Train . Reply
+      , next = Train (Moving 1)
+      , card = Train Carding
+      , skipping = skipping now
+      }
   where
     question = pick.question
-    picked = repliedTo now question
-    room = model.window.across - 2 * gutter
-    cardRoom = room - 24
     hasTitle = case focusOf model.practice of
       OnTopic _ -> False
       OnSubject subject -> isNothing subject.tongue
       OnMissed -> True
-    origin = placeOf question <> (if pick.wasMissed then ". Você errou esta antes." else "")
-    isLong = any isDrawing question.support || sum (map lengthOf question.support) > 420
-    isDrawing = \case
-      Drawing _ -> True
-      _ -> False
-    lengthOf = \case
-      Passage text -> T.length text
-      Heading text -> T.length text
-      Credit text -> T.length text
-      Drawing _ -> 0
-    statement across style =
-      written hue "statement" style question.statement
-        : [ column [keyed "below", gap 12] (passages across hue "below" question.below)
-          | not (null question.below)
-          ]
-    option index one =
-      row
-        ( [ keyed (letterOf index)
-          , least 62
-          , padding 12 18 12 13
-          , corner radius.bar
-          , gap 14
-          , fill (choiceGround mark)
-          ]
-            <> [onTap (Train (Reply index)) | mark == Untried]
-        )
-        [ stack
-            ([keyed "letter", fill ground] <> circle 36)
-            [label ([keyed "name", hug, place Middle Middle, ink front] <> body 700 16) (letterOf index)]
-        , optionBody (room - 81) hue mark one
-        ]
-      where
-        mark = markOf index
-        (ground, front) = case mark of
-          Untried -> (hue.tone, darkInk)
-          Dimmed -> (raised, muted)
-          _ -> (darkInk, white)
-    markOf index = case picked of
-      Nothing -> Untried
-      Just chosen
-        | isRight question index -> Correct
-        | chosen == index -> Mistaken
-        | otherwise -> Dimmed
 
 skipping :: Round -> View Msg
 skipping now =
   row
     [keyed "skipping"]
-    ( [soft "back" "Voltar" (-1) | now.at > 0]
+    ( [softly "back" "Voltar" (Train (Moving (-1))) | now.at > 0]
         <> [column [keyed "space", grow] [] | now.at > 0]
-        <> [soft "skip" "Pular" 1]
+        <> [softly "skip" "Pular" (Train (Moving 1))]
     )
-  where
-    soft key content step =
-      label
-        ( [ keyed key
-          , hug
-          , padding 10 18 10 18
-          , corner radius.card
-          , fill panel
-          , ink foreground
-          , onTap (Train (Moving step))
-          ]
-            <> body 500 15
-        )
-        content
-
-verdict :: Model -> Pick -> Int -> View Msg
-verdict model pick chosen =
-  stack
-    [keyed "verdict", margin (-9) 0 0 0]
-    [ column
-        [keyed "board", wide, margin 9 0 0 0, padding 14 16 14 14, corner 24, fill ground, gap 12]
-        [ row
-            [keyed "top", least 49, padding 0 0 0 86, gap 14]
-            [ column
-                [keyed "words", grow, gap 4]
-                [ label
-                    ([keyed "said", ink darkInk] <> display 600 20 <> [leading 24])
-                    (if right then "Acertou!" else "Não foi dessa vez")
-                , label
-                    ([keyed "key", ink darkInk] <> body 500 14 <> [leading 19.6])
-                    ("Gabarito oficial " <> letterOf question.answer)
-                ]
-            , button
-                ( [ keyed "next"
-                  , hug
-                  , padding 11 20 11 20
-                  , corner radius.card
-                  , fill darkInk
-                  , ink white
-                  , onTap (Train (Moving 1))
-                  ]
-                    <> body 600 17
-                    <> [leading 27.2]
-                )
-                "Próxima"
-            ]
-        , column
-            [keyed "more"]
-            [ column [keyed "line", wide, height 1, fill (faded darkInk 0.18)] []
-            , flow
-                [keyed "actions", margin 10 (-18) (-8) 4]
-                (map spaced (card <> study <> source))
-            ]
-        ]
-    , image [keyed "bit", width 72, height 75, margin 0 0 0 14, contain] (drawing "bit")
-    ]
-  where
-    question = pick.question
-    right = isRight question chosen
-    ground = if right then green.tone else danger
-    spaced item = item {props = item.props <> [Margin 0 18 8 0]}
-    action key content msg =
-      label ([keyed key, hug, ink darkInk, onTap msg] <> body 600 15 <> [leading 24]) content
-    card
-      | right || hasDrawnOptions question = []
-      | maybe False (.carded) (Map.lookup question.code model.practice.answers) =
-          [label ([keyed "carded", hug, ink darkInk] <> body 600 15 <> [leading 24]) "Já virou cartão"]
-      | otherwise = [action "card" "Virar cartão" (Train Carding)]
-    study =
-      [ action "study" "Estudar" (Go (Discipline topic.slug))
-      | topic <- maybeToList (listToMaybe question.topics >>= Study.topicAt)
-      ]
-    source = [action "source" "Ver na prova" (Visit address) | address <- maybeToList question.source]
 
 outcome :: Model -> Tone -> Round -> View Msg
 outcome model hue now =

@@ -22,6 +22,8 @@ module Lainbit.Mobile.Look
   , prose
   , Piece (..)
   , number
+  , thousands
+  , several
   ) where
 
 import Data.Char (ord)
@@ -222,3 +224,11 @@ prose attrs spacing pieces = flow attrs (zipWith spaced tokens (drop 1 (map fst 
 
 number :: Int -> Text
 number = T.pack . show
+
+thousands :: Int -> Text
+thousands amount
+  | amount < 1000 = number amount
+  | otherwise = thousands (amount `div` 1000) <> "." <> T.drop 1 (number (1000 + amount `mod` 1000))
+
+several :: Int -> Text -> Text -> Text
+several amount one many = thousands amount <> " " <> (if amount == 1 then one else many)

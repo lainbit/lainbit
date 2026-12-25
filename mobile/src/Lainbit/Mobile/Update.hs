@@ -3,7 +3,7 @@ module Lainbit.Mobile.Update
   , retreating
   ) where
 
-import Control.Monad (foldM, when)
+import Control.Monad (foldM, when, (<=<))
 import Data.List (find)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isJust, isNothing, listToMaybe, mapMaybe, maybeToList)
@@ -13,6 +13,8 @@ import Data.Text qualified as T
 import Data.Time.Clock (getCurrentTime)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Completion (Lens (..))
+import Lainbit.Drills (Stream (picked))
+import Lainbit.Drills qualified as Drills
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (..))
 import Lainbit.Essay qualified as Essay
@@ -23,6 +25,8 @@ import Lainbit.Mobile.Atlas (chart)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
 import Lainbit.Mobile.Drafting qualified as Drafting
+import Lainbit.Mobile.Drilling (Drilling (..))
+import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Lessons
@@ -153,24 +157,28 @@ update device msg model = case msg of
           keepAnswers
             (Questions.answered today question index)
             model {practice = model.practice {ongoing = Just (Practice.replied question index now)}}
-        drilled <- replanning (maybe id Exam.drilled (Questions.drillOf today question index)) answered
-        revise drilled (Progress.recordNote today)
-  Train Carding
-    | Just question <- model.practice.ongoing >>= Practice.asking
-    , Just topic <- listToMaybe (mapMaybe Study.topicAt question.topics) -> do
-        let blocks = concat [page.blocks | page <- model.pages, sameName page.name topic.title]
-            written = filter (not . T.null . (.text)) blocks
-        saved <-
-          if Questions.isCarded question blocks
-            then pure model
-            else
-              record
-                model
-                topic.title
-                ((if null written then [] else blocks) <> Questions.cardOf question)
-        keepAnswers
-          (Questions.carded question)
-          saved {notebook = Notebook.gather (nameOf saved.today) saved.pages}
+        replanned <- replanning (maybe id Exam.drilled (Questions.drillOf today question index)) answered
+        revise replanned (Progress.recordNote today)
+  Train Carding -> maybe (pure model) (carding model) (model.practice.ongoing >>= Practice.asking)
+  Drill step
+    | Drills place : _ <- model.screens -> do
+        (today, _) <- moment
+        let deal = fromMaybe Drills.Anything place
+            facing' = model.drilling.stream >>= Drills.facing
+            moved =
+              model
+                { drilling = Drilling.stepped today deal model.practice.answers step model.drilling
+                , choosing = Nothing
+                }
+        case (step, facing') of
+          (Drilling.Carding, Just question) -> carding model question
+          (Drilling.Reply index, Just question)
+            | Just Nothing <- (.picked) <$> model.drilling.stream ->
+                keepAnswers (Questions.answered today question index) moved
+                  >>= (`revise` Progress.recordNote today)
+            | otherwise -> pure model
+          _ -> keepDrilling moved >>= drilled device
+    | otherwise -> pure model
   Propose content
     | "\n" `T.isInfixOf` content
     , Just theme <- Essay.ownTheme [] proposal ->
@@ -245,7 +253,7 @@ update device msg model = case msg of
   Train step -> training step model
   Back ->
     leave model >>= \left ->
-      preparing device . seating . charting $
+      (drilled device <=< preparing device . seating . charting) $
         left {screens = if length left.screens > 1 then drop 1 left.screens else left.screens}
   Toggle topic goal ->
     let changed = Study.toggled goal topic model.progress
@@ -457,6 +465,12 @@ update device msg model = case msg of
     entering arrived =
       attending arrived >>= \now -> case now.screens of
         Vestibular Questions : _ -> practising device now {practice = unfocused now.practice}
+        Drills _ : _ ->
+          drilled
+            device
+            now {drilling = now.drilling {passing = Drills.unfiltered, onlyMissed = False, stream = Nothing}}
+        Careers track : _ -> keepDrilling now {drilling = now.drilling {career = track}} >>= drilled device
+        Discipline _ : _ -> drilled device now >>= preparing device
         _ -> preparing device now
     charting now
       | take 1 now.screens == [Atlas] =
@@ -505,6 +519,20 @@ update device msg model = case msg of
       Just store -> do
         progress <- exclusively store (reviseProgress store change)
         pure now {progress}
+
+carding :: Model -> Questions.Question -> IO Model
+carding model question = case listToMaybe (mapMaybe Study.topicAt question.topics) of
+  Nothing -> pure model
+  Just topic -> do
+    let blocks = concat [page.blocks | page <- model.pages, sameName page.name topic.title]
+        written = filter (not . T.null . (.text)) blocks
+    saved <-
+      if Questions.isCarded question blocks
+        then pure model
+        else record model topic.title ((if null written then [] else blocks) <> Questions.cardOf question)
+    keepAnswers
+      (Questions.carded question)
+      saved {notebook = Notebook.gather (nameOf saved.today) saved.pages}
 
 nestedIn :: PageName -> Block
 nestedIn holder = Block 0 (Properties.toText (Map.singleton "dentro" (Tree.inside holder)))

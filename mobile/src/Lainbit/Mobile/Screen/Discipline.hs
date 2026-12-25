@@ -7,7 +7,9 @@ import Data.Maybe (maybeToList)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Books (booksOf)
+import Lainbit.Drills (Deal (About))
 import Lainbit.Editor (Msg (WriteAtEnd))
+import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model hiding (Msg)
@@ -24,10 +26,11 @@ import Lainbit.Progress (Mark (..))
 import Lainbit.Questions (topicsOn)
 import Lainbit.Roadmap
   ( Book (..)
-  , Course (Enem)
+  , Course (..)
   , Resource (..)
   , Status (..)
   , Topic (..)
+  , Track (Core)
   , trackCourse
   , trackName
   )
@@ -44,7 +47,7 @@ discipline model topic =
         [keyed "topic-body", padding 0 gutter 0 gutter, gap 64]
         ( [tip | model.syllabus.hasTip]
             <> [partList OnPage model topic, notes model topic]
-            <> [practice count | Just count <- [Map.lookup topic.slug (topicsOn model.practice.shelves)]]
+            <> [practice count | Just count <- [Map.lookup topic.slug asked]]
             <> [reading topic | not (T.null topic.project && null (booksOf topic.slug) && null topic.resources)]
             <> [neighbours "Antes deste" earlier | not (null earlier)]
             <> [neighbours "Depois deste" later | not (null later)]
@@ -54,15 +57,20 @@ discipline model topic =
   where
     hue = toneOf topic.track
     (earlier, later) = (Study.before topic, Study.after topic)
+    isPublic = trackCourse topic.track == CivilService
+    asked = if isPublic then model.drilling.totals else topicsOn model.practice.shelves
+    rehearsing
+      | isPublic = Go (Drills (Just (About topic.slug)))
+      | otherwise = Practise (OnTopic topic.slug)
     practice count =
       section
         "Questões deste tópico"
         22
         [ label
-            ([keyed "practice", ink (legible hue.tone), onTap (Practise (OnTopic topic.slug))] <> copyText)
+            ([keyed "practice", ink (legible hue.tone), onTap rehearsing] <> copyText)
             ( if count == 1
                 then "Responder 1 questão de prova anterior"
-                else "Responder " <> number count <> " questões de provas anteriores"
+                else "Responder " <> thousands count <> " questões de provas anteriores"
             )
         ]
     restart =
@@ -92,12 +100,10 @@ banner model topic =
     )
   where
     hue = toneOf topic.track
-    path
-      | trackCourse topic.track == Enem = [("Matérias", Tab (Vestibular Subjects))]
-      | otherwise =
-          [ ("Computação", Tab Course)
-          , (trackName topic.track, Go (Areas (Just topic.track)))
-          ]
+    path = case trackCourse topic.track of
+      Enem -> [("Matérias", Tab (Vestibular Subjects))]
+      CivilService -> [("Concursos", Tab (Careers Core)), (trackName topic.track, Go (Careers topic.track))]
+      Computing -> [("Computação", Tab Course), (trackName topic.track, Go (Areas (Just topic.track)))]
     lessons = lessonsIn model topic
     seen = length (filter (watched model) lessons)
     status = statusOf model topic

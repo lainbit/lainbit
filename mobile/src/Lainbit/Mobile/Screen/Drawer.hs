@@ -9,6 +9,7 @@ import Data.Maybe (fromMaybe, isJust, isNothing, listToMaybe, maybeToList)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
+import Lainbit.Drills (listed)
 import Lainbit.Editor (Msg (SetProperty))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Lessons
@@ -21,7 +22,7 @@ import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Studies (Studies (..), offered)
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (PageInfo (..), PageName, pageInfo)
-import Lainbit.Roadmap (Course (Computing, Enem), Status (Learned))
+import Lainbit.Roadmap (Course (..), Status (Learned), trackName)
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
 import Native.Runtime (Window (..))
@@ -52,6 +53,7 @@ drawer model =
           ( [switch model, places]
               <> [examPlaces | isStudying model Enem]
               <> [computingPlaces | isStudying model Computing]
+              <> [careerPlaces | isStudying model CivilService]
               <> [ column
                      [ keyed "pinned"
                      , gap 1
@@ -155,6 +157,32 @@ drawer model =
       , spot "areas" "Áreas" (isAreas here) (Go (Areas Nothing)) []
       , spot "projects" "Projetos" (here == Just Projects) (Go Projects) []
       ]
+    careerPlaces =
+      column
+        [keyed "careers", gap 1, margin 0 0 22 0]
+        ( row
+            [keyed "heading", hug, height 34, padding 0 10 0 10]
+            [label ([keyed "name", ink muted] <> captionText) "Concursos"]
+            : spot "exam-questions" "Questões" (isDrilling here) (Tab (Drills Nothing)) []
+            : map career careers
+        )
+    career track =
+      place'
+        ("career-" <> trackKey track)
+        ("props/" <> trackKey track <> ".webp")
+        (trackName track)
+        (here == Just (Careers track))
+        (Tab (Careers track))
+        [ label
+            ([keyed "learned", ink muted] <> body 400 14)
+            (number seen <> "/" <> number (length (Study.topicsOf track)))
+        | seen > 0
+        ]
+      where
+        seen = length (filter ((== Learned) . statusOf model) (Study.topicsOf track))
+    isDrilling = \case
+      Just (Drills _) -> True
+      _ -> False
     isAreas = \case
       Just (Areas _) -> True
       _ -> False
@@ -165,9 +193,10 @@ drawer model =
             <> "/"
             <> number (length pathTopics)
         )
-    spot shape title active msg extra =
+    spot shape = place' shape ("marks/" <> shape <> ".png")
+    place' key picture title active msg extra =
       row
-        ( [ keyed shape
+        ( [ keyed key
           , height 42
           , padding 0 10 0 8
           , gap 9
@@ -178,7 +207,7 @@ drawer model =
         )
         ( [ image
               [keyed "mark", width 26, height 26, contain, alpha (if active then 1 else 0.92)]
-              ("marks/" <> shape <> ".png")
+              picture
           , named active title
           ]
             <> extra
@@ -364,7 +393,7 @@ switch model =
             [ label ([keyed "caption", ink muted] <> body 500 12.5 <> [leading 15.6]) "Você estuda"
             , label
                 ([keyed "names", ink foreground] <> body 650 15 <> [leading 18])
-                (T.intercalate " e " (map nameOf chosen))
+                (listed (map nameOf chosen))
             ]
         , icon "chevron-down" 16 muted [keyed "chevron", turned (if isOpen then 180 else 0)]
         ]
@@ -421,22 +450,43 @@ marksOf chosen =
     [keyed "marks", width 38, height 38, corner radius.control, fill bg]
     ( case chosen of
         [one] -> [markOf one 28 [place Middle Middle]]
-        _ ->
+        [_, _] ->
           zipWith
             (`markOf` 24)
             chosen
             [[place Start Start, margin 3 0 0 3], [place End End, margin 0 2 3 0]]
+        _ ->
+          zipWith
+            (`markOf` 20)
+            chosen
+            [ [place Middle Start, margin 2 0 0 0]
+            , [place Start End, margin 0 0 2 1]
+            , [place End End, margin 0 1 2 0]
+            ]
     )
 
 markOf :: Course -> Double -> [Attr Model.Msg] -> View Model.Msg
 markOf course side attrs =
   image
     ([keyed ("mark-" <> nameOf course), width side, height side, contain] <> attrs)
-    (if course == Enem then "marks/exam-today.png" else "marks/course.png")
+    ( case course of
+        Enem -> "marks/exam-today.png"
+        Computing -> "marks/course.png"
+        CivilService -> "props/CivilService.webp"
+    )
 
 nameOf, hintOf :: Course -> Text
-nameOf course = if course == Enem then "Vestibular" else "Computação"
-hintOf course = if course == Enem then "Enem, Fuvest e outras" else "Curso de faculdade"
+nameOf = \case
+  Enem -> "Vestibular"
+  Computing -> "Computação"
+  CivilService -> "Concursos"
+hintOf = \case
+  Enem -> "Enem, Fuvest e outras"
+  Computing -> "Curso de faculdade"
+  CivilService -> "Básicas e carreiras públicas"
 
 groundOf :: Course -> Color
-groundOf course = rgb (if course == Enem then 0xffd3bf else 0xd9ccff)
+groundOf = \case
+  Enem -> rgb 0xffd3bf
+  Computing -> rgb 0xd9ccff
+  CivilService -> rgb 0xbfe8d2

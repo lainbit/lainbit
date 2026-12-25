@@ -2,7 +2,7 @@ module Lainbit.Mobile.Studies
   ( Studies (..)
   , offered
   , only
-  , everything
+  , former
   , toggled
   , current
   ) where
@@ -18,13 +18,13 @@ data Studies = Studies
   deriving stock (Show, Read, Eq)
 
 offered :: [Course]
-offered = [Enem, Computing]
+offered = [Enem, Computing, CivilService]
 
 only :: Course -> Studies
 only course = Studies {courses = [course], latest = course}
 
-everything :: Studies
-everything = Studies {courses = offered, latest = Computing}
+former :: Studies
+former = Studies {courses = [Enem, Computing], latest = Computing}
 
 toggled :: Course -> Studies -> Studies
 toggled course studies

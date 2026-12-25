@@ -11,7 +11,7 @@ import Lainbit.Mobile.Model
 import Lainbit.Mobile.Screen.Exam.Desk (opening)
 import Lainbit.Mobile.Studies (Studies (..), offered)
 import Lainbit.Mobile.Tokens
-import Lainbit.Roadmap (Course (..))
+import Lainbit.Roadmap (Course (..), Track (Core))
 import Native.View
 
 start :: Model -> View Msg
@@ -58,6 +58,7 @@ destination :: Model -> Screen
 destination model
   | (studiesOf model).courses == [Computing] = Course
   | isJust model.exam.started = Journal
+  | (studiesOf model).courses == [CivilService] = Careers Core
   | otherwise = Vestibular Setup
 
 choice :: Model -> Course -> View Msg
@@ -103,7 +104,13 @@ faceOf = \case
     , purple
     , drawing "Algorithms"
     )
-  _ ->
+  CivilService ->
+    ( "Concursos"
+    , "As básicas de todo edital e as disciplinas de cada carreira, em cursos gratuitos"
+    , blue
+    , drawing "CivilService"
+    )
+  Enem ->
     ( "Vestibular"
     , "Enem, Fuvest e outras provas, com um pouquinho por dia"
     , orange

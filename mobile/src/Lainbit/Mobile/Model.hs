@@ -9,6 +9,7 @@ module Lainbit.Mobile.Model
   , Destination (..)
   , ExamChoice (..)
   , Aspect (..)
+  , CareerChoice (..)
   , open
   , propertiesOf
   , within
@@ -23,6 +24,7 @@ import Data.Text (Text)
 import Data.Time.Calendar (Day)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Dates (Row)
+import Lainbit.Drills (Deal)
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Skill, Theme)
 import Lainbit.Exam qualified as Exam
@@ -32,6 +34,8 @@ import Lainbit.Mobile.Album (Album, Shot)
 import Lainbit.Mobile.Atlas (Chart, chart)
 import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
+import Lainbit.Mobile.Drilling (Drilling)
+import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Milestones (Milestones, unopened)
 import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Notebook (Notebook (..))
@@ -42,7 +46,7 @@ import Lainbit.Mobile.Practice (Practice, Training, idle)
 import Lainbit.Mobile.Rehearsal (Rehearsal, Step, unrehearsed)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), standard)
-import Lainbit.Mobile.Studies (Studies, everything)
+import Lainbit.Mobile.Studies (Studies, former)
 import Lainbit.Mobile.Syllabus (Syllabus, untouched)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
 import Lainbit.Mobile.Tape (Tape, silent)
@@ -73,6 +77,8 @@ data Screen
   | Room Slug Text
   | Projects
   | Review
+  | Careers Track
+  | Drills (Maybe Deal)
   | Vestibular Corner
   deriving stock (Show, Read, Eq)
 
@@ -110,6 +116,7 @@ data Choice
   | Customization Section
   | DeckChoice Contact
   | ExamMenu ExamChoice Contact
+  | CareerMenu CareerChoice Contact
   | Enlarged Picture
   deriving stock (Show, Eq)
 
@@ -120,6 +127,9 @@ data ExamChoice
   | AboutPaper Aspect
   | Grading Int Skill
   | Warned Row
+  deriving stock (Show, Eq)
+
+data CareerChoice = ByTeacher Track | ByBanca | BySince | ByExam
   deriving stock (Show, Eq)
 
 data Aspect = ByBoard | ByYear | ByLanguage
@@ -164,6 +174,7 @@ data Model = Model
   , charted :: Chart
   , exam :: Exam.Plan
   , practice :: Practice
+  , drilling :: Drilling
   , drafting :: Drafting
   , rehearsal :: Rehearsal
   , admission :: Admission
@@ -189,6 +200,7 @@ data Msg
   | Dismiss
   | Train Training
   | Practise Focus
+  | Drill Drilling.Step
   | Propose Text
   | BeginEssay Theme
   | Edit Int Edit
@@ -285,13 +297,14 @@ open window store today progress =
     , charted = chart 0 []
     , exam = Exam.blank
     , practice = idle
+    , drilling = Drilling.unopened
     , drafting = undrafted
     , rehearsal = unrehearsed
     , admission = unlisted
     , milestones = unopened today
     , planning = unplanned today
     , syllabus = untouched
-    , studies = Just everything
+    , studies = Just former
     , clock = Nothing
     }
 
