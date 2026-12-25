@@ -120,6 +120,7 @@ import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Sound qualified as Sound
 import Lainbit.Srs (Grade (..))
 import Lainbit.Study qualified as Study
+import Lainbit.Table qualified as Table
 import Lainbit.Training (Focus (..), Pick (question), Subject (..))
 import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
@@ -1429,6 +1430,48 @@ main = hspec $ do
       keysIn (app.view near) `shouldContain` ["enlarged"]
       back <- maybe (pure near) (\msg -> app.update msg near) (app.back near)
       keysIn (app.view back) `shouldNotContain` ["enlarged"]
+  describe "tables" $ do
+    let name = "Ideias"
+        command =
+          [ CreateNamed name
+          , Write name [Editor.WriteAtEnd]
+          , Typing name "/tabela" 7
+          , Write name [Editor.Choose 0]
+          ]
+        written model = concat [page.blocks | page <- model.pages, page.name == name]
+    it "opens on the first cell with tools for lines and columns" $ do
+      chosen <- steps command
+      written chosen `shouldBe` [Block 0 (Table.toText Table.blank)]
+      keysIn (app.view chosen) `shouldSatisfy` \keys -> all (`elem` keys) ["editor-0", "row-add", "column-drop"]
+      rested <- steps (command <> [Rest])
+      keysIn (app.view rested) `shouldSatisfy` \keys -> all (`notElem` keys) ["editor-0", "row-add"]
+    it "goes to the cell below with a line break" $ do
+      typed <- steps (command <> [Typing name "rio" 3, Typing name "rio\n" 4, Typing name "Nilo" 4])
+      take 3 (T.lines (T.concat [text | Block _ text <- written typed]))
+        `shouldBe` ["| rio |  |  |", "| --- | --- | --- |", "| Nilo |  |  |"]
+    it "turns a pasted text into one cell" $ do
+      pasted <- steps (command <> [Typing name "a\nb\nc" 5])
+      take 1 (T.lines (T.concat [text | Block _ text <- written pasted])) `shouldBe` ["| a b c |  |  |"]
+  describe "mind maps" $
+    it "shows the lines inside as a map while folded" $ do
+      let name = "Ideias"
+          lines' =
+            [ CreateNamed name
+            , Write
+                name
+                [ Editor.WriteAtEnd
+                , Editor.Type "Célula #map" 11
+                , Editor.Break (Editor.Range 11 11)
+                , Editor.Type "Núcleo" 6
+                , Editor.Nest 1
+                ]
+            , Rest
+            ]
+      opened <- steps lines'
+      keysIn (app.view opened) `shouldNotContain` ["mind-map"]
+      folded <- steps (lines' <> [Write name [Editor.ToggleFold 0]])
+      keysIn (app.view folded) `shouldContain` ["mind-map"]
+      keysIn (app.view folded) `shouldContain` ["leaf"]
   describe "sounds" $ do
     let name = "Ideias"
         withTape act = do

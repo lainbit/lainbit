@@ -12,7 +12,7 @@ module Lainbit.Mobile.Notebook
 
 import Data.Map (Map)
 import Data.Map qualified as Map
-import Data.Maybe (fromMaybe)
+import Data.Maybe (fromMaybe, isJust)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Document (Row (..))
@@ -44,7 +44,7 @@ gather today pages =
     names = map (.name) pages
 
 opened :: PageName -> [PageName] -> [Block] -> Editor.Model
-opened today names blocks = (Editor.open today names blocks) {Editor.captures = True}
+opened today names blocks = (Editor.open today names blocks) {Editor.captures = True, Editor.grids = True}
 
 sheet :: PageName -> Notebook -> Editor.Model
 sheet name book = fromMaybe (opened book.today [] []) (Map.lookup name book.sheets)
@@ -62,7 +62,8 @@ tell name msgs book = (written {range = maybe book.range (atCaret . snd) (Editor
 
 typing :: Editor.Model -> Text -> Int -> [Msg]
 typing model content at = case T.splitOn "\n" content of
-  first : second : others
+  pieces@(first : second : others)
+    | inGrid, not (null others) -> let flat = T.unwords pieces in [Type flat (T.length flat)]
     | not inCode ->
         if null others
           then
@@ -72,6 +73,7 @@ typing model content at = case T.splitOn "\n" content of
           else [Type first (T.length first), Paste (T.intercalate "\n" (second : others))]
   _ -> [Type content at]
   where
+    inGrid = isJust (Editor.focusedGrid model)
     inCode = maybe False (Format.isCode . (.text)) (Editor.focusedRow model)
 
 picked :: Int -> Int -> Notebook -> Notebook

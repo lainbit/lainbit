@@ -6,7 +6,7 @@ module Lainbit.Mobile.Writing
 
 import Data.Maybe (isJust)
 import Data.Text qualified as T
-import Lainbit.Editor (Content (..), Field (..), Line (..), Msg (..), Screen (..))
+import Lainbit.Editor (Content (..), Field (..), Fold (Collapsed), Line (..), Msg (..), Screen (..))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Format (Kind (..), isItem)
 import Lainbit.Formula (blockOf)
@@ -24,11 +24,10 @@ import Lainbit.Mobile.Writing.CardTag (cardTag)
 import Lainbit.Mobile.Writing.Figure (figure)
 import Lainbit.Mobile.Writing.Lettering
 import Lainbit.Mobile.Writing.Marks (marks)
+import Lainbit.Mobile.Writing.MindMap (mindMap, opening)
 import Lainbit.Mobile.Writing.Table (table)
 import Lainbit.Mobile.Writing.Voice (voice)
 import Lainbit.Notes (PageName, isJournal)
-import Lainbit.Table qualified as Table
-import Native.Runtime (Window (..))
 import Native.View
 
 outline :: Model -> PageName -> Maybe Double -> View Model.Msg
@@ -38,7 +37,7 @@ lined :: Bool -> Model -> PageName -> Maybe Double -> View Model.Msg
 lined isRead model page room =
   column
     [keyed ("outline-" <> page)]
-    ( zipWith (\first -> framed . blockFor first) (True : repeat False) shown
+    ( zipWith (\first -> mapping . blockFor first) (True : repeat False) shown
         <> [below free | Just free <- [room]]
     )
   where
@@ -65,6 +64,18 @@ reading model page = opened <$> lined True model page Nothing
 isWritten :: Model -> PageName -> Bool
 isWritten model page = not (all (T.null . (.source)) (Editor.screen (Notebook.sheet page model.notebook)).body)
 
+mapping :: Block -> View Model.Msg
+mapping block = case block.line.mapped of
+  Nothing -> framed block
+  Just nodes ->
+    column
+      [keyed ("map-" <> number block.line.key)]
+      [ framed block
+      , column
+          [keyed "map", padding 0 gutter 0 gutter]
+          [if block.line.fold == Collapsed then mindMap block nodes else opening block]
+      ]
+
 framed :: Block -> View Model.Msg
 framed block
   | guided =
@@ -86,6 +97,7 @@ framed block
     isAttached = case line.content of
       Figure _ -> True
       Voice _ -> True
+      Grid _ _ -> True
       _ -> False
     rail level =
       column
@@ -127,7 +139,7 @@ content :: Block -> [Attr Model.Msg] -> View Model.Msg
 content block placing = case (line.content, line.field) of
   (Voice sound, _) -> voice block sound placing
   (Figure picture, _) -> figure block picture placing
-  (Prose _, _) | Just found <- Table.fromText line.source -> table (textSize settings) room block.tone found attrs
+  (Grid found cell, _) -> table block found cell placing
   (_, Just writing) -> editing block writing (attrs <> dressed block)
   (Code _ source, _) ->
     label
@@ -160,7 +172,6 @@ content block placing = case (line.content, line.field) of
     attrs = keyed "text" : placing
     line = block.line
     settings = block.model.settings
-    room = block.model.window.across - 2 * gutter - step * fromIntegral line.level
     ground = case block.paint of
       Filled color -> mix color deep 0.16
       _ -> deep
@@ -192,6 +203,14 @@ phrase block placing
         ([keyed "card", gap 4, focusing block] <> washed block <> placing)
         [ sentence (keyed "text" : lettered settings block.paint line.kind) question
         , cardTag block
+        ]
+  | Just title <- T.stripSuffix " #map" source =
+      flow
+        ([keyed "mapped", gap 6, focusing block] <> washed block <> placing)
+        [ sentence (keyed "text" : lettered settings block.paint line.kind) title
+        , stack
+            [keyed "tag", height (leadingOf settings line.kind)]
+            [icon "branches" (textSize settings) muted [keyed "icon", place Middle Middle]]
         ]
   | otherwise = sentence (attrs <> dressed block) source
   where

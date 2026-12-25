@@ -4,15 +4,16 @@ module Lainbit.Mobile.Writing.Toolbar
   ) where
 
 import Lainbit.Completion (Item (..))
-import Lainbit.Editor (Msg (Apply, Choose, InsertCode, Nest, Redo, Undo))
+import Lainbit.Editor (Msg (Apply, Choose, InsertCode, Nest, Redo, Reshape, Undo))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Format (Style (Card, Checkbox, Formula))
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model qualified as Model
-import Lainbit.Mobile.Notebook (Notebook (..))
+import Lainbit.Mobile.Notebook (Notebook (..), sheet)
 import Lainbit.Mobile.Tokens
 import Lainbit.Notes (PageName)
+import Lainbit.Table (Change (..))
 import Native.View
 
 toolbar :: Notebook -> PageName -> View Model.Msg
@@ -21,23 +22,38 @@ toolbar book name =
     [keyed "toolbar", place Middle End, margin 0 12 12 12, height 46, corner 18, fill raised]
     ( row
         [keyed "tools", pad 5]
-        [ symbol "bold" (Apply Format.Bold book.range)
-        , divider "marks"
-        , insert "block" "Código" purple.tone (InsertCode "")
-        , insert "task" "Tarefa" green.tone (Apply Checkbox book.range)
-        , insert "card" "Cartão" pink.tone (Apply Card book.range)
-        , insert "blank" "Lacuna" accent (Apply Format.Blank book.range)
-        , insert "formula" "Fórmula" yellow.tone (Apply Formula book.range)
-        , insert "link" "Link" blue.tone (Apply Format.PageLink book.range)
-        , divider "blocks"
-        , symbol "outdent" (Nest (-1))
-        , symbol "indent" (Nest 1)
-        , divider "history"
-        , symbol "undo-thin" Undo
-        , symbol "redo" Redo
-        ]
+        (maybe writing shaping (Editor.focusedGrid (sheet name book)))
     )
   where
+    writing =
+      [ symbol "bold" (Apply Format.Bold book.range)
+      , divider "marks"
+      , insert "block" "Código" purple.tone (InsertCode "")
+      , insert "task" "Tarefa" green.tone (Apply Checkbox book.range)
+      , insert "card" "Cartão" pink.tone (Apply Card book.range)
+      , insert "blank" "Lacuna" accent (Apply Format.Blank book.range)
+      , insert "formula" "Fórmula" yellow.tone (Apply Formula book.range)
+      , insert "link" "Link" blue.tone (Apply Format.PageLink book.range)
+      , divider "blocks"
+      , symbol "outdent" (Nest (-1))
+      , symbol "indent" (Nest 1)
+      , divider "history"
+      , symbol "undo-thin" Undo
+      , symbol "redo" Redo
+      ]
+    shaping key =
+      [ symbol "bold" (Apply Format.Bold book.range)
+      , insert "formula" "Fórmula" yellow.tone (Apply Formula book.range)
+      , divider "grow"
+      , insert "row-add" "Linha" foreground (Reshape key AddRow)
+      , insert "column-add" "Coluna" foreground (Reshape key AddColumn)
+      , divider "drop"
+      , insert "row-drop" "Tirar linha" foreground (Reshape key DropRow)
+      , insert "column-drop" "Tirar coluna" foreground (Reshape key DropColumn)
+      , divider "history"
+      , symbol "undo-thin" Undo
+      , symbol "redo" Redo
+      ]
     divider place' = column [keyed place', width 2, height 20, margin 0 7 0 7, fill line] []
     symbol shape msg =
       stack
