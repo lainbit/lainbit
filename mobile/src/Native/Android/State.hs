@@ -47,16 +47,16 @@ data Stage = Stage
   , requested :: IORef (Set Text)
   , errands :: Chan Errand
   , arrived :: IORef [Arrival]
-  , wished :: IORef (Maybe FilePath)
+  , wished :: IORef (Maybe (Text -> Errand))
   , player :: IORef (Maybe (Ref MediaPlayer))
   , voice :: IORef (Maybe (Ref MediaPlayer))
   , recorder :: IORef (Maybe (Ref MediaRecorder))
   , expected :: IORef (Maybe Double)
   }
 
-data Errand = Fetch Text | Keep Text FilePath
+data Errand = Fetch Text | Keep Text FilePath | Carry Text Text FilePath
 
-data Arrival = Fetched Text (Ref Bitmap) | Stored FilePath
+data Arrival = Fetched Text (Ref Bitmap) | Stored FilePath | Carried FilePath Bool
 
 data Edge = Edge
   { thickness :: Double

@@ -26,10 +26,12 @@ library
                       Lainbit.Mobile.Clock
                       Lainbit.Mobile.Drafting
                       Lainbit.Mobile.Drilling
+                      Lainbit.Mobile.Copying
                       Lainbit.Mobile.Dress
                       Lainbit.Mobile.Finder
                       Lainbit.Mobile.Examiner
                       Lainbit.Mobile.Footsteps
+                      Lainbit.Mobile.Keeper
                       Lainbit.Mobile.Lessons
                       Lainbit.Mobile.Look
                       Lainbit.Mobile.Menu
@@ -45,6 +47,7 @@ library
                       Lainbit.Mobile.Rehearsal
                       Lainbit.Mobile.Rich
                       Lainbit.Mobile.Screen.Areas
+                      Lainbit.Mobile.Screen.Copies
                       Lainbit.Mobile.Screen.Course
                       Lainbit.Mobile.Screen.Customize
                       Lainbit.Mobile.Screen.Discipline
@@ -135,6 +138,7 @@ library
                     , aeson >=2.1 && <2.4
                     , bytestring
                     , containers
+                    , directory
                     , lainbit-core
                     , lainbit-storage
                     , text >=2.0 && <2.2

@@ -14,6 +14,7 @@ import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Rich (runs)
+import Lainbit.Mobile.Screen.Copies (reviewReminder)
 import Lainbit.Mobile.Screen.Review.Flashcard
 import Lainbit.Mobile.Screen.Review.Grade (GradeLook (..), gradeLook)
 import Lainbit.Mobile.Session
@@ -37,6 +38,7 @@ finished :: Model -> [View Msg]
 finished model =
   flashcard green (Just picture) idle (heading : if idle then resting else [score, tally, actions])
     : [missedList forgotten | not (null forgotten)]
+      <> [reviewReminder model]
       <> [column [keyed "end", height 112] []]
   where
     past = model.session.past

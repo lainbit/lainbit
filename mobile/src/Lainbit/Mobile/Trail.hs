@@ -3,9 +3,10 @@ module Lainbit.Mobile.Trail
   ) where
 
 import Data.List (find)
-import Data.Maybe (fromMaybe, isJust, listToMaybe)
+import Data.Maybe (fromMaybe, isJust, isNothing, listToMaybe)
 import Data.Text qualified as T
 import Lainbit.Mobile.Clock (isRunning)
+import Lainbit.Mobile.Copying (due)
 import Lainbit.Mobile.Dress (dress, isLight)
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Footsteps (load)
@@ -19,6 +20,7 @@ import Lainbit.Mobile.Pieces (covering, tally)
 import Lainbit.Mobile.Reckoning (Reckoning (..), Stage (..))
 import Lainbit.Mobile.Screen.Areas (areas)
 import Lainbit.Mobile.Screen.Careers (careersOf, teacherMenu)
+import Lainbit.Mobile.Screen.Copies (copyReminder, hourMenu)
 import Lainbit.Mobile.Screen.Course (course)
 import Lainbit.Mobile.Screen.Customize (customize)
 import Lainbit.Mobile.Screen.Discipline (discipline)
@@ -65,6 +67,7 @@ trail device =
     , resized = Resize
     , beat = beating
     , pictured = Pictured
+    , carried = Landed
     , allowed = Taping . Allowed
     , vanished = Taping Hush
     }
@@ -122,6 +125,7 @@ view model =
         ]
       Just (Customization shown) -> [("customization", customize model shown)]
       Just (DeckChoice at) -> [("deck", deckOptions model at)]
+      Just (HourChoice at) -> [("hours", hourMenu model at)]
       Just (CareerMenu (ByTeacher track) at) -> [("career-menu", teacherMenu model track at)]
       Just (CareerMenu choice at) -> [("career-menu", drillMenu model choice at)]
       Just (ExamMenu AboutTopic at) -> [("topics", topicMenu model at)]
@@ -157,6 +161,11 @@ view model =
       | otherwise =
           tabs model current
             : [finish model topic | Just topic <- [model.concluded]]
+              <> [ copyReminder wanted
+                 | isNothing model.concluded
+                 , current `elem` [Journal, Library]
+                 , Just wanted <- [due model.today model.copies]
+                 ]
               <> [shower "done" | Finished _ _ <- [model.reckoning.stage]]
     writing = case model.notebook.front of
       Nothing -> []

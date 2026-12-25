@@ -12,6 +12,7 @@ module Native.Runtime
   , resize
   , pulse
   , deliver
+  , land
   , allow
   , vanish
   ) where
@@ -48,6 +49,9 @@ data Device = Device
   , steer :: Steering -> IO ()
   , pick :: FilePath -> IO ()
   , snap :: FilePath -> IO ()
+  , export :: FilePath -> Text -> IO ()
+  , bring :: FilePath -> IO ()
+  , remind :: Text -> Text -> Int -> IO Bool
   , dictate :: FilePath -> IO Bool
   , cease :: IO ()
   , tune :: Tune -> IO ()
@@ -68,6 +72,7 @@ data App model msg = App
   , resized :: Window -> msg
   , beat :: model -> Maybe (Double, msg)
   , pictured :: FilePath -> msg
+  , carried :: FilePath -> Bool -> msg
   , allowed :: Bool -> msg
   , vanished :: msg
   }
@@ -137,6 +142,9 @@ pulse (Runtime app live busy) platform = do
 
 deliver :: FilePath -> Runtime -> Platform -> IO ()
 deliver path = report (\app -> app.pictured path)
+
+land :: FilePath -> Bool -> Runtime -> Platform -> IO ()
+land path isWhole = report (\app -> app.carried path isWhole)
 
 allow :: Bool -> Runtime -> Platform -> IO ()
 allow isAllowed = report (\app -> app.allowed isAllowed)

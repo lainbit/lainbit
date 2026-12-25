@@ -46,7 +46,6 @@ import Native.Jni
   ( Chars (..)
   , Env
   , Jni
-  , Method
   , Raw
   , Ref (..)
   , assume
@@ -74,6 +73,7 @@ import Native.Runtime
   , allow
   , deliver
   , dispatch
+  , land
   , pulse
   , resize
   , retreat
@@ -144,8 +144,15 @@ open env this folder app = do
           , copy = onStage stage env . copied stage
           , play = onStage stage env . played stage
           , steer = onStage stage env . steered stage
-          , pick = onStage stage env . picturing stage pickPicture
-          , snap = onStage stage env . picturing stage takePicture
+          , pick = \path -> onStage stage env (wishing stage (`Keep` path) (`call` pickPicture))
+          , snap = \path -> onStage stage env (wishing stage (`Keep` path) (`call` takePicture))
+          , export = \path name ->
+              onStage stage env $
+                wishing stage (\to -> Carry (fileAt path) to path) (\activity -> call activity saveFile name)
+          , bring = \path ->
+              onStage stage env (wishing stage (\from -> Carry from (fileAt path) path) (`call` chooseFile))
+          , remind = \title details start ->
+              onStage stage env (call stage.activity addReminder title details (fromIntegral start))
           , dictate = onStage stage env . taped stage
           , cease = onStage stage env (ceased stage)
           , tune = onStage stage env . tuned stage
@@ -282,10 +289,13 @@ steered stage steering = do
       Halt -> "halt()"
       SeekTo seconds -> "seek(" <> T.pack (show seconds) <> ")"
 
-picturing :: Stage -> Method MainActivity (Jni ()) -> FilePath -> Jni ()
-picturing stage ask path = do
-  liftIO (writeIORef stage.wished (Just path))
-  call stage.activity ask
+wishing :: Stage -> (Text -> Errand) -> (Ref MainActivity -> Jni a) -> Jni a
+wishing stage errandFor ask = do
+  liftIO (writeIORef stage.wished (Just errandFor))
+  ask stage.activity
+
+fileAt :: FilePath -> Text
+fileAt path = "file://" <> T.pack path
 
 expecting :: Stage -> Double -> Jni ()
 expecting stage period = do
@@ -328,10 +338,10 @@ followed env session viewId seconds phase =
 chosen :: Env -> Session -> JString -> IO ()
 chosen env session address = do
   wished <- readIORef stage.wished
-  for_ wished $ \path -> do
+  for_ wished $ \errandFor -> do
     writeIORef stage.wished Nothing
-    from <- onStage stage env (fromJava (Ref address))
-    writeChan stage.errands (Keep from path)
+    place <- onStage stage env (fromJava (Ref address))
+    writeChan stage.errands (errandFor place)
   where
     stage = session.stage
 
@@ -369,7 +379,7 @@ laidOut env session viewId width height =
 woken :: Env -> Session -> IO ()
 woken env session = do
   onStage stage env (drain stage)
-    >>= traverse_ (\path -> deliver path session.runtime (platform stage env))
+    >>= traverse_ (\arrival -> announced arrival session.runtime (platform stage env))
   now <- getMonotonicTime
   expected <- readIORef stage.expected
   when (maybe False (<= now) expected) $ do
@@ -377,6 +387,10 @@ woken env session = do
     pulse session.runtime (platform stage env)
   where
     stage = session.stage
+    announced = \case
+      Stored path -> deliver path
+      Carried path isWhole -> land path isWhole
+      Fetched _ _ -> \_ _ -> pure ()
 
 configured :: Env -> Session -> IO ()
 configured env session = do

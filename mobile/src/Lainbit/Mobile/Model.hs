@@ -33,6 +33,8 @@ import Lainbit.Mobile.Admission qualified as Admission
 import Lainbit.Mobile.Album (Album, Shot)
 import Lainbit.Mobile.Atlas (Chart, chart)
 import Lainbit.Mobile.Clock (Clock)
+import Lainbit.Mobile.Copying (Copying, uncopied)
+import Lainbit.Mobile.Copying qualified as Copying
 import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
 import Lainbit.Mobile.Drilling (Drilling)
 import Lainbit.Mobile.Drilling qualified as Drilling
@@ -119,6 +121,7 @@ data Choice
   | Searching
   | Customization Section
   | DeckChoice Contact
+  | HourChoice Contact
   | ExamMenu ExamChoice Contact
   | CareerMenu CareerChoice Contact
   | Enlarged Picture
@@ -139,7 +142,7 @@ data CareerChoice = ByTeacher Track | ByBanca | BySince | ByExam
 data Aspect = ByBoard | ByYear | ByLanguage
   deriving stock (Show, Eq)
 
-data Section = Colors | Lettering | Paging | Diary
+data Section = Colors | Lettering | Paging | Diary | Own
   deriving stock (Show, Eq, Enum, Bounded)
 
 data Model = Model
@@ -187,6 +190,7 @@ data Model = Model
   , planning :: Planning
   , syllabus :: Syllabus
   , studies :: Maybe Studies
+  , copies :: Copying
   , clock :: Maybe (Clock Destination)
   }
 
@@ -207,6 +211,8 @@ data Msg
   | Practise Focus
   | Drill Drilling.Step
   | Reckon Reckoning.Step
+  | Copy Copying.Step
+  | Landed FilePath Bool
   | Propose Text
   | BeginEssay Theme
   | Edit Int Edit
@@ -312,6 +318,7 @@ open window store today progress =
     , planning = unplanned today
     , syllabus = untouched
     , studies = Just former
+    , copies = uncopied today
     , clock = Nothing
     }
 

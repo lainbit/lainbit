@@ -9,6 +9,7 @@ import Lainbit.Mobile.Dress (dress, fontFile)
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces (covering, gridOf)
+import Lainbit.Mobile.Screen.Copies (ownNotes)
 import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Tokens
 import Native.Runtime (Window (..))
@@ -52,10 +53,10 @@ customize model shown =
                 [ keyed "body"
                 , padding 22 20 32 20
                 ]
-                (section settings shown)
+                (if shown == Own then ownNotes model else section settings shown)
             )
         ]
-          <> [reset | settings /= standard]
+          <> [reset | settings /= standard, shown /= Own]
       )
   ]
   where
@@ -113,11 +114,13 @@ title = \case
   Lettering -> "Texto"
   Paging -> "Página"
   Diary -> "Diário"
+  Own -> "Notas"
 symbol = \case
   Colors -> "paint"
   Lettering -> "text"
   Paging -> "page"
   Diary -> "day"
+  Own -> "down"
 
 banner :: Settings -> View Msg
 banner settings =
@@ -308,6 +311,7 @@ section settings = \case
         settings {streak = not settings.streak}
     , switch "Urso" "O ursinho da capa." settings.friend settings {friend = not settings.friend}
     ]
+  Own -> []
 
 setting :: Text -> Maybe Text -> View Msg -> View Msg
 setting name explained control =

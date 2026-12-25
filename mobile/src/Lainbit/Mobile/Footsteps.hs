@@ -18,6 +18,7 @@ module Lainbit.Mobile.Footsteps
   , keepStudies
   , keepPlaces
   , keepSounds
+  , keepCopying
   ) where
 
 import Control.Exception (IOException, try)
@@ -37,6 +38,7 @@ import Lainbit.Drills (Booklet (file), originOf)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Album (gathered)
 import Lainbit.Mobile.Clock (Clock)
+import Lainbit.Mobile.Copying (keptOf, recalling, uncopied)
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Model
@@ -102,6 +104,8 @@ load device = do
   hasTip <- recalled True (hint folder)
   studies <- greeted store folder progress
   (today, _) <- moment
+  copies <- recalling <$> recalled (keptOf (uncopied today)) (copyNotes folder)
+  stored (copyNotes folder) (keptOf copies)
   freshen
     (open device.window (Just store) today progress)
       { recent
@@ -118,6 +122,7 @@ load device = do
       , syllabus = untouched {hasTip}
       , screens = [if isJust studies then beginning settings.start else Welcome]
       , studies
+      , copies
       , folder
       , pace
       , teachers = Map.fromList teachers
@@ -264,6 +269,7 @@ saved
   , recordingTimes
   , counter
   , sums
+  , copyNotes
     :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
@@ -278,6 +284,7 @@ whereabouts folder = folder <> "/lectures.txt"
 recordingTimes folder = folder <> "/sounds.txt"
 counter folder = folder <> "/careers.txt"
 sums folder = folder <> "/facts.txt"
+copyNotes folder = folder <> "/copy.txt"
 
 remember :: Model -> IO Model
 remember model = do
@@ -318,6 +325,11 @@ keepSounds :: Model -> IO Model
 keepSounds model = do
   when (isJust model.store) $
     stored (recordingTimes model.folder) (Map.map (.seconds) model.tape.sounds)
+  pure model
+
+keepCopying :: Model -> IO Model
+keepCopying model = do
+  when (isJust model.store) (stored (copyNotes model.folder) (keptOf model.copies))
   pure model
 
 keepPlaces :: Model -> IO Model

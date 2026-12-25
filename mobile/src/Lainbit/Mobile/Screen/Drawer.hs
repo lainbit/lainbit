@@ -18,6 +18,7 @@ import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
 import Lainbit.Mobile.Reckoning qualified as Reckoning
+import Lainbit.Mobile.Screen.Copies (copyFoot)
 import Lainbit.Mobile.Screen.Exam.Timer (timer)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Studies (Studies (..), offered)
@@ -75,7 +76,7 @@ drawer model =
                      problem
                  | problem <- maybeToList model.notice
                  ]
-              <> [newPage]
+              <> [newPage, copyFoot model]
           )
       )
   ]

@@ -165,6 +165,7 @@ errand stage vm = attached vm $ \env -> forever $ do
       Keep from path -> do
         isSaved <- call stage.activity shrink from (T.pack path) longest
         pure (if isSaved then Just (Stored path) else Nothing)
+      Carry from to path -> Just . Carried path <$> call stage.activity carry from to
     for_ arrival $ \found -> do
       liftIO (atomicModifyIORef' stage.arrived (\waiting -> (found : waiting, ())))
       call stage.activity runOnUiThread (upcast stage.activity)
@@ -181,11 +182,15 @@ loaded address = do
   where
     pixelPerPoint = 160
 
-drain :: Stage -> Jni [FilePath]
+drain :: Stage -> Jni [Arrival]
 drain stage = do
   arrivals <- liftIO (atomicModifyIORef' stage.arrived ([],))
   for_ [(address, bitmap) | Fetched address bitmap <- arrivals] $ \(address, bitmap) -> do
     liftIO (modifyIORef' stage.pictures (Map.insert address bitmap))
     known <- liftIO (readIORef stage.lives)
     for_ known $ \live -> when (live.wanted == Just address) $ wear stage live bitmap
-  pure [path | Stored path <- reverse arrivals]
+  pure (reverse (filter (not . isBitmap) arrivals))
+  where
+    isBitmap = \case
+      Fetched _ _ -> True
+      _ -> False

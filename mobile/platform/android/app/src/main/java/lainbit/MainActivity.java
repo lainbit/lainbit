@@ -2,6 +2,7 @@ package lainbit;
 
 import android.app.Activity;
 import android.Manifest;
+import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.res.Configuration;
@@ -10,6 +11,7 @@ import android.graphics.ImageDecoder;
 import android.graphics.Insets;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.CalendarContract;
 import android.provider.MediaStore;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -31,6 +33,7 @@ import androidx.core.content.FileProvider;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.io.InputStream;
 import java.io.OutputStream;
 
 public final class MainActivity
@@ -43,6 +46,8 @@ public final class MainActivity
     private static final int PICKING = 1;
     private static final int TAKING = 2;
     private static final int LISTENING = 3;
+    private static final int SAVING = 4;
+    private static final int BRINGING = 5;
     private static final int QUALITY = 84;
 
     private long session;
@@ -166,6 +171,47 @@ public final class MainActivity
         startActivityForResult(
                 new Intent(MediaStore.ACTION_IMAGE_CAPTURE).putExtra(MediaStore.EXTRA_OUTPUT, photo()),
                 TAKING);
+    }
+
+    void saveFile(String name) {
+        startActivityForResult(
+                new Intent(Intent.ACTION_CREATE_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE)
+                        .setType("application/zip")
+                        .putExtra(Intent.EXTRA_TITLE, name),
+                SAVING);
+    }
+
+    void chooseFile() {
+        startActivityForResult(
+                new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE)
+                        .setType("*/*"),
+                BRINGING);
+    }
+
+    boolean carry(String from, String to) {
+        try (InputStream source = getContentResolver().openInputStream(Uri.parse(from));
+                OutputStream target = getContentResolver().openOutputStream(Uri.parse(to), "wt")) {
+            source.transferTo(target);
+            return true;
+        } catch (IOException | RuntimeException problem) {
+            return false;
+        }
+    }
+
+    boolean addReminder(String title, String details, long start) {
+        try {
+            startActivity(new Intent(Intent.ACTION_INSERT, CalendarContract.Events.CONTENT_URI)
+                    .putExtra(CalendarContract.Events.TITLE, title)
+                    .putExtra(CalendarContract.Events.DESCRIPTION, details)
+                    .putExtra(CalendarContract.Events.RRULE, "FREQ=DAILY")
+                    .putExtra(CalendarContract.EXTRA_EVENT_BEGIN_TIME, start)
+                    .putExtra(CalendarContract.EXTRA_EVENT_END_TIME, start + 15 * 60 * 1000));
+            return true;
+        } catch (ActivityNotFoundException problem) {
+            return false;
+        }
     }
 
     private Uri photo() {

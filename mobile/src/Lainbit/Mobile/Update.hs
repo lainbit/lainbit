@@ -23,12 +23,14 @@ import Lainbit.Mobile.Admission (applied, decided, relisted)
 import Lainbit.Mobile.Album (Shot (..), sourceAt)
 import Lainbit.Mobile.Atlas (chart)
 import Lainbit.Mobile.Clock qualified as Clock
+import Lainbit.Mobile.Copying (Copying (outcome))
 import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
 import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Drilling (Drilling (..))
 import Lainbit.Mobile.Drilling qualified as Drilling
 import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
+import Lainbit.Mobile.Keeper (copying, landed)
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
@@ -184,6 +186,8 @@ update device msg model = case msg of
     (today, _) <- moment
     now <- getCurrentTime
     keepReckoning model {reckoning = Reckoning.stepped now today step model.reckoning}
+  Copy step -> settled model >>= copying device step
+  Landed path isWhole -> landed device path isWhole model
   Propose content
     | "\n" `T.isInfixOf` content
     , Just theme <- Essay.ownTheme [] proposal ->
@@ -282,6 +286,7 @@ update device msg model = case msg of
       named
         { choosing = if model.choosing == Just choice then Nothing else Just choice
         , query = ""
+        , copies = named.copies {outcome = Nothing}
         , notebook = if choice `elem` [Menu, Searching] then Notebook.rest named.notebook else named.notebook
         , opened = if choice == Menu then Set.union (above named) named.opened else named.opened
         }

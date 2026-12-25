@@ -222,6 +222,18 @@ pickPicture, takePicture :: Method MainActivity (Jni ())
 pickPicture = Method "pickPicture"
 takePicture = Method "takePicture"
 
+saveFile :: Method MainActivity (Text -> Jni ())
+saveFile = Method "saveFile"
+
+chooseFile :: Method MainActivity (Jni ())
+chooseFile = Method "chooseFile"
+
+carry :: Method MainActivity (Text -> Text -> Jni Bool)
+carry = Method "carry"
+
+addReminder :: Method MainActivity (Text -> Text -> Int64 -> Jni Bool)
+addReminder = Method "addReminder"
+
 shrink :: Method MainActivity (Text -> Text -> Int32 -> Jni Bool)
 shrink = Method "shrink"
 

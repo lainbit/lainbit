@@ -7,7 +7,7 @@ import Data.Aeson.KeyMap qualified as KeyMap
 import Data.ByteString (ByteString)
 import Data.ByteString qualified as BS
 import Data.IORef (modifyIORef, newIORef, readIORef, writeIORef)
-import Data.List (nub, permutations, subsequences)
+import Data.List (nub, permutations, sort, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe, maybeToList)
@@ -31,6 +31,7 @@ import Lainbit.Mobile.Admission (Admission (..))
 import Lainbit.Mobile.Admission qualified as Admission
 import Lainbit.Mobile.Atlas (Chart (..), Edge (..), Place (..), chart, nodeHeight)
 import Lainbit.Mobile.Clock qualified as Clock
+import Lainbit.Mobile.Copying qualified as Copying
 import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
 import Lainbit.Mobile.Drilling (Drilling (..))
@@ -119,7 +120,13 @@ import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
 import Lainbit.Picture (Picture (..))
 import Lainbit.Picture qualified as Picture
-import Lainbit.Progress (Mark (..), TopicProgress (..), emptyProgress, updateTopic)
+import Lainbit.Progress
+  ( Mark (..)
+  , Progress (reviews)
+  , TopicProgress (..)
+  , emptyProgress
+  , updateTopic
+  )
 import Lainbit.Questions
   ( Area (..)
   , Language (..)
@@ -142,7 +149,13 @@ import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
 import Native.Runtime (App (..), Device (..), Steering (..), Tune (..), Window (..))
 import Native.View hiding (Place)
-import System.Directory (createDirectoryIfMissing, getTemporaryDirectory, removePathForcibly)
+import System.Directory
+  ( copyFile
+  , createDirectoryIfMissing
+  , doesFileExist
+  , getTemporaryDirectory
+  , removePathForcibly
+  )
 import System.FilePath ((</>))
 import Test.Hspec
 
@@ -249,6 +262,9 @@ deviceOn folder window =
     , steer = const (pure ())
     , pick = const (pure ())
     , snap = const (pure ())
+    , export = \_ _ -> pure ()
+    , bring = const (pure ())
+    , remind = \_ _ _ -> pure True
     , dictate = const (pure True)
     , cease = pure ()
     , tune = const (pure ())
@@ -1059,6 +1075,95 @@ main = hspec $ do
       forM_ ["group-Básico", "group-Cor"] $ \name -> keysIn (app.view offered) `shouldContain` [name]
       listed <- steps [Write day [Editor.WriteAtEnd], key "/ndice", Write day [Editor.Choose 0]]
       keysIn (app.view listed) `shouldNotContain` ["suggestions"]
+  describe "copies" $ do
+    let withPhones :: (FilePath -> (String -> IO (IO Model -> Msg -> IO Model, Model)) -> IO ()) -> IO ()
+        withPhones act = do
+          folder <- (</> "lainbit-copies") <$> getTemporaryDirectory
+          removePathForcibly folder
+          let phone name = do
+                createDirectoryIfMissing True (folder </> name)
+                let device =
+                      (deviceOn (folder </> name) window)
+                        { export = \path _ -> copyFile path (folder </> "shared.zip")
+                        , bring = copyFile (folder </> "shared.zip")
+                        }
+                    app' = trail device
+                launched <- app'.initial
+                begun <- app'.update (Embark Journal) launched
+                pure (\model msg -> model >>= app'.update msg, begun)
+          act (folder </> "shared.zip") phone
+          removePathForcibly folder
+        saving go model = foldl' go (pure model) [Copy Copying.Save, Landed (model.folder <> "/copia.zip") True]
+        bringing go model = foldl' go (pure model) [Copy Copying.Bring, Landed (model.folder <> "/trazida.zip") True]
+        namesOf model = sort (map (.name) model.pages)
+    it "carries notes, progress and choices to another phone" $
+      withPhones $ \_ phone -> do
+        (go, begun) <- phone "old"
+        written <-
+          foldl'
+            go
+            (pure begun)
+            [ CreateNamed "Ideias"
+            , Write "Ideias" [Editor.WriteAtEnd]
+            , Typing "Ideias" "uma" 3
+            , Adjust standard {Settings.theme = Ocean}
+            ]
+        saved <- saving go written
+        fmap fst saved.copies.latest `shouldBe` Just saved.today
+        doesFileExist (saved.folder <> "/copia.zip") `shouldReturn` False
+        (go', other) <- phone "new"
+        edited <-
+          foldl'
+            go'
+            (pure other)
+            [ CreateNamed "Minha"
+            , CreateNamed "Ideias"
+            , Write "Ideias" [Editor.WriteAtEnd]
+            , Typing "Ideias" "outra" 5
+            ]
+        brought <- bringing go' edited
+        brought.copies.outcome `shouldBe` Just Copying.Brought
+        namesOf brought
+          `shouldBe` sort (["Ideias", "Ideias (da cópia)", "Minha"] <> filter (`notElem` ["Ideias"]) (namesOf begun))
+        brought.settings.theme `shouldBe` Ocean
+        twice <- bringing go' brought
+        namesOf twice `shouldBe` namesOf brought
+    it "refuses a strange file and changes nothing" $
+      withPhones $ \shared phone -> do
+        (go, begun) <- phone "only"
+        forM_ ["oi", "PK oi", "{\"format\":\"outro\",\"pages\":[]}"] $ \content -> do
+          writeFile shared content
+          refused <- bringing go begun
+          namesOf refused `shouldBe` namesOf begun
+          refused.copies.outcome `shouldSatisfy` \case
+            Just (Copying.Refused _) -> True
+            _ -> False
+    it "reads a copy saved by the site" $
+      withPhones $ \shared phone -> do
+        (go, begun) <- phone "only"
+        writeFile shared $
+          "{\"format\":\"lainbit-1\",\"pages\":[{\"name\":\"Site\",\"blocks\":[{\"indent\":0,\"text\":\"oi\"}]}],"
+            <> "\"progress\":{\"topics\":{\"logica\":{\"mark\":\"Done\",\"doneGoals\":[]}},\"cards\":{},\"activity\":{\"2026-01-01\":2},\"reviews\":4},"
+            <> "\"exam\":null,\"lessons\":{},\"answers\":{},\"keeps\":{}}"
+        brought <- bringing go begun
+        brought.copies.outcome `shouldBe` Just Copying.Brought
+        namesOf brought `shouldContain` ["Site"]
+        brought.progress.reviews `shouldBe` 4
+    it "asks for a copy after three days, and again a week after the last" $ do
+      let first = fromGregorian 2026 1 1
+          never = Copying.uncopied first
+          on days = addDays days first
+          saved = never {Copying.latest = Just (first, "10:00")}
+      map ((`Copying.due` never) . on) [2, 3] `shouldBe` [Nothing, Just Copying.Never]
+      map ((`Copying.due` saved) . on) [6, 7] `shouldBe` [Nothing, Just (Copying.Overdue 7)]
+      Copying.due (on 5) (Copying.snoozed (on 3) never) `shouldBe` Nothing
+      Copying.due (on 6) (Copying.snoozed (on 3) never) `shouldBe` Just Copying.Never
+    it "offers the reminder again when the calendar did not keep it" $ do
+      set <- steps [Tab Review, Copy (Copying.At 20), Copy Copying.Remind]
+      set.copies.reminder `shouldBe` Just 20
+      keysIn (app.view set) `shouldContain` ["again"]
+      again <- app.update (Copy Copying.Forget) set
+      keysIn (app.view again) `shouldContain` ["add"]
   describe "sums" $ do
     let playing = foldl (\now msg -> now >>= app.update msg) . pure
         solving model = case model.reckoning.stage of
