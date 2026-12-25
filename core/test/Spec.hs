@@ -1,5 +1,6 @@
 module Main (main) where
 
+import BodySpec qualified
 import CopySpec qualified
 import Data.Aeson (eitherDecode, encode)
 import Data.List (sort)
@@ -43,6 +44,7 @@ today = fromGregorian 2026 12 13
 
 main :: IO ()
 main = hspec $ do
+  BodySpec.spec
   CopySpec.spec
   DatesSpec.spec
   DrillsSpec.spec

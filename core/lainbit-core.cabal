@@ -19,6 +19,7 @@ library
     import:           shared
     hs-source-dirs:   src
     exposed-modules:  Lainbit.Archive
+                      Lainbit.Body
                       Lainbit.Books
                       Lainbit.Board
                       Lainbit.Calendar
@@ -43,6 +44,7 @@ library
                       Lainbit.Format
                       Lainbit.Formula
                       Lainbit.History
+                      Lainbit.Hunt
                       Lainbit.Keymap
                       Lainbit.Lessons
                       Lainbit.Markup
@@ -89,7 +91,8 @@ test-suite spec
     type:             exitcode-stdio-1.0
     hs-source-dirs:   test
     main-is:          Spec.hs
-    other-modules:    CopySpec
+    other-modules:    BodySpec
+                      CopySpec
                       DatesSpec
                       DrillsSpec
                       FactsSpec
