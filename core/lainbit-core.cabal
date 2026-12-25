@@ -36,6 +36,7 @@ library
                       Lainbit.Entry
                       Lainbit.Essay
                       Lainbit.Exam
+                      Lainbit.Facts
                       Lainbit.Flashcard
                       Lainbit.Format
                       Lainbit.Formula
@@ -58,6 +59,7 @@ library
                       Lainbit.Questions
                       Lainbit.Rich
                       Lainbit.Roadmap
+                      Lainbit.Round
                       Lainbit.Scale
                       Lainbit.Search
                       Lainbit.Sisu
@@ -66,6 +68,7 @@ library
                       Lainbit.Srs
                       Lainbit.Study
                       Lainbit.Table
+                      Lainbit.Tips
                       Lainbit.Training
                       Lainbit.Tree
                       Lainbit.Wrap
@@ -82,6 +85,7 @@ test-suite spec
     main-is:          Spec.hs
     other-modules:    DatesSpec
                       DrillsSpec
+                      FactsSpec
                       EditorSpec
                       EssaySpec
                       ExamSpec

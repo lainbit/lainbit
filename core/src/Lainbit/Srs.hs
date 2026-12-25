@@ -26,7 +26,7 @@ data CardState = CardState
   , due :: Day
   , born :: Maybe Day
   }
-  deriving stock (Show, Eq)
+  deriving stock (Show, Read, Eq)
 
 instance ToJSON CardState where
   toJSON card =

@@ -11,6 +11,7 @@ import DrillsSpec qualified
 import EditorSpec qualified
 import EssaySpec qualified
 import ExamSpec qualified
+import FactsSpec qualified
 import Lainbit.Curriculum (curriculum, essentials, stepOf)
 import Lainbit.Flashcard
 import Lainbit.Notes (Backlink (..), Page (..), backlinks)
@@ -43,6 +44,7 @@ main :: IO ()
 main = hspec $ do
   DatesSpec.spec
   DrillsSpec.spec
+  FactsSpec.spec
   EditorSpec.spec
   EssaySpec.spec
   ExamSpec.spec
