@@ -1,5 +1,6 @@
 module Main (main) where
 
+import CopySpec qualified
 import Data.Aeson (eitherDecode, encode)
 import Data.List (sort)
 import Data.Map.Strict qualified as Map
@@ -42,6 +43,7 @@ today = fromGregorian 2026 12 13
 
 main :: IO ()
 main = hspec $ do
+  CopySpec.spec
   DatesSpec.spec
   DrillsSpec.spec
   FactsSpec.spec

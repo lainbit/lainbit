@@ -18,7 +18,8 @@ common shared
 library
     import:           shared
     hs-source-dirs:   src
-    exposed-modules:  Lainbit.Books
+    exposed-modules:  Lainbit.Archive
+                      Lainbit.Books
                       Lainbit.Board
                       Lainbit.Calendar
                       Lainbit.CivilService
@@ -57,6 +58,8 @@ library
                       Lainbit.Progress
                       Lainbit.Properties
                       Lainbit.Questions
+                      Lainbit.Readable
+                      Lainbit.Reunion
                       Lainbit.Rich
                       Lainbit.Roadmap
                       Lainbit.Round
@@ -74,6 +77,8 @@ library
                       Lainbit.Wrap
     build-depends:    base >=4.18 && <5
                     , aeson >=2.1 && <2.4
+                    , array
+                    , bytestring
                     , containers
                     , text >=2.0 && <2.2
                     , time
@@ -83,7 +88,8 @@ test-suite spec
     type:             exitcode-stdio-1.0
     hs-source-dirs:   test
     main-is:          Spec.hs
-    other-modules:    DatesSpec
+    other-modules:    CopySpec
+                      DatesSpec
                       DrillsSpec
                       FactsSpec
                       EditorSpec
@@ -97,6 +103,7 @@ test-suite spec
                       TrainingSpec
     build-depends:    base
                     , aeson
+                    , bytestring
                     , containers
                     , hspec >=2.10 && <2.12
                     , lainbit-core
