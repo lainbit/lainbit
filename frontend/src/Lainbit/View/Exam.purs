@@ -43,7 +43,7 @@ mkExam = do
     Mocks -> mocks desk
     Sitting id -> sitting { desk, timer: timer unit, id }
     Sisu -> sisu desk
-    Anatomy -> anatomy unit
+    Anatomy -> anatomy { touch: desk.touch }
     Dates -> dates desk
     Questions topic -> questions { desk, topic }
     _ -> setup desk

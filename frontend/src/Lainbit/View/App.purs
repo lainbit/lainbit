@@ -11,6 +11,7 @@ import Effect (Effect)
 import Effect.Timer (setTimeout)
 import Effect.Exception (message, try)
 import Foreign.Object as Object
+import Lainbit.Anatomy.Practice as Practice
 import Lainbit.Api as Api
 import Lainbit.Global (copyText)
 import Lainbit.Preferences as Preferences
@@ -160,6 +161,7 @@ mkApp loaders = do
     finishedTopic /\ setFinishedTopic <- useState' Nothing
     examPlan /\ setExamPlan <- useState' savedExam
     examDay /\ setExamDay <- useState' (dayOf today)
+    drilled /\ setDrilled <- useState' 0
     copied /\ setCopied <- useState' { file: Nothing, latest: savedCopy }
     copyReminder /\ setCopyReminder <- useState' savedReminder
     shelves /\ setShelves <- useState' []
@@ -169,7 +171,9 @@ mkApp loaders = do
     let
       onError = setProblem <<< Just
       refreshPages = Api.run onError Api.pages setPages
-      refreshStats = Api.run onError Api.stats (setStats <<< Just)
+      refreshStats = do
+        Practice.due <$> Practice.today <*> Practice.load >>= (setDrilled <<< Array.length)
+        Api.run onError Api.stats (setStats <<< Just)
       refreshFacts = do
         day <- Route.todayIso
         Facts.leftToday (fromMaybe 0 (Days.fromIso day)) >>= setFactsLeft
@@ -438,7 +442,7 @@ mkApp loaders = do
       touch = when Device.active (Api.run onError Api.touch \_ -> refreshStats)
       schedule = { plan: examPlan, day: examDay, revise: reviseExam }
       recalls = Exam.dueTopics examDay examPlan plan.topics
-      waiting = map (\s -> s { dueCards = s.dueCards + Array.length recalls }) stats
+      waiting = map (\s -> s { dueCards = s.dueCards + Array.length recalls + drilled }) stats
 
       classroom =
         { visits

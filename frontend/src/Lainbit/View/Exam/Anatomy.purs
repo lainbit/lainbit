@@ -13,10 +13,13 @@ import Effect.Aff (attempt, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Random (randomInt)
 import Effect.Ref as Ref
+import Foreign.Object as Object
 import Lainbit.Anatomy (Part, Viewer)
 import Lainbit.Anatomy as Anatomy
 import Lainbit.Anatomy.Map (Chart, loadChart, mkFigures, thumb)
 import Lainbit.Anatomy.Organs (insides, journey, layers, organ)
+import Lainbit.Anatomy.Practice (Miss)
+import Lainbit.Anatomy.Practice as Practice
 import Lainbit.Anatomy.Regions (groups, mainBones, mainMuscles, mainRegions, region, regions)
 import Lainbit.Route (Corner(..), Route(..), href)
 import React.Basic (empty)
@@ -29,17 +32,31 @@ import React.Basic.Hooks as React
 import Web.DOM (Node)
 import Web.DOM.Element as Element
 
-type Hunt = { asked :: String, answer :: String, right :: Int, total :: Int }
+type Score = { right :: Int, total :: Int, missed :: Array Miss }
 
-type Quiz = { asked :: Part, naming :: Boolean, options :: Array String, answer :: String, right :: Int, total :: Int }
+type Hunt = { asked :: String, answer :: String, score :: Score }
+
+type Quiz = { asked :: Part, naming :: Boolean, options :: Array String, answer :: String, score :: Score }
+
+type Summary = { spatial :: Boolean, score :: Score }
+
+fresh :: Score
+fresh = { right: 0, total: 0, missed: [] }
+
+scored :: Miss -> Boolean -> Score -> Score
+scored miss right score =
+  { right: if right then score.right + 1 else score.right
+  , total: score.total + 1
+  , missed: if right then score.missed else Array.snoc score.missed miss
+  }
 
 bare :: String -> String
 bare name = fromMaybe name (Array.findMap (\side -> stripSuffix (Pattern side) name) [ " direito", " direita", " esquerdo", " esquerda" ])
 
-mkAnatomy :: Component Unit
+mkAnatomy :: Component { touch :: Effect Unit }
 mkAnatomy = do
   bodyMap <- mkFigures
-  component "Anatomy" \_ -> React.do
+  component "Anatomy" \{ touch } -> React.do
     stageRef <- useRef (null :: Nullable Node)
     latest <- useRef ((\_ -> pure unit) :: String -> Effect Unit)
     viewer /\ setViewer <- useState' (Nothing :: Maybe Viewer)
@@ -61,9 +78,15 @@ mkAnatomy = do
     essential /\ setEssential <- useState' true
     tab /\ setTab <- useState' "Perna"
     chart /\ setChart <- useState' (Nothing :: Maybe Chart)
+    book /\ setBook <- useState' (Object.empty :: Practice.Book)
+    day /\ setDay <- useState' 0
+    summary /\ setSummary <- useState' (Nothing :: Maybe Summary)
+    previous <- useRef ""
 
     useEffectOnce do
       launchAff_ (loadChart >>= (liftEffect <<< setChart))
+      Practice.load >>= setBook
+      Practice.today >>= setDay
       pure (pure unit)
 
     useEffectOnce do
@@ -168,6 +191,7 @@ mkAnatomy = do
       pool = Array.filter (\part -> part.quiz && Array.elem part.system visible && matter part) listed
 
       enter id = do
+        setSummary Nothing
         setQuiz Nothing
         setStep (-1)
         setPicked ""
@@ -184,12 +208,24 @@ mkAnatomy = do
         setPicked ""
         setStep 0
 
-      ask :: Int -> Int -> Effect Unit
-      ask right total = do
+      keyOf part = Practice.partKey part.kind (bare part.name)
+
+      draw :: Array String -> Effect (Maybe Int)
+      draw keys = do
+        before <- readRef previous
+        let other = Array.filter (_ /= before) keys
+        chosenAt <- Practice.pick day book other
+        let key = chosenAt >>= Array.index other
+        for_ key (writeRef previous)
+        pure (key >>= \found -> Array.elemIndex found keys)
+
+      ask :: Score -> Effect Unit
+      ask score = do
         when (Array.length pool >= 4) do
-          at <- randomInt 0 (Array.length pool - 1)
+          at <- draw (map keyOf pool)
           naming <- (_ == 0) <$> randomInt 0 1
-          for_ (Array.index pool at) \asked -> do
+          for_ (at >>= Array.index pool) \asked -> do
+            setSummary Nothing
             let
               others = Array.delete (bare asked.name) (Array.nub (map (bare <<< _.name) pool))
             from <- randomInt 0 (max 0 (Array.length others - 3))
@@ -199,9 +235,18 @@ mkAnatomy = do
               options = fromMaybe wrong (Array.insertAt (min place (Array.length wrong)) (bare asked.name) wrong)
             setPicked ""
             setStep (-1)
-            setQuiz (Just { asked, naming, options, answer: "", right, total })
+            setQuiz (Just { asked, naming, options, answer: "", score })
 
-      reply q given = setQuiz (Just q { answer = given, right = if given == bare q.asked.name then q.right + 1 else q.right, total = q.total + 1 })
+      remember miss right = do
+        Practice.record miss right >>= setBook
+        unless right touch
+
+      reply q given = do
+        let
+          miss = { key: keyOf q.asked, label: bare q.asked.name }
+          right = given == miss.label
+        setQuiz (Just q { answer = given, score = scored miss right q.score })
+        remember miss right
 
       look isBack = do
         setBack isBack
@@ -215,19 +260,21 @@ mkAnatomy = do
         setPeeking false
         for_ (region id) \found -> look found.back
 
-      seek right total = do
+      seek score = do
         setMuscle ""
-        at <- randomInt 0 (Array.length offered - 1)
-        for_ (Array.index offered at) \item -> do
+        at <- draw (map (Practice.zoneKey <<< _.id) offered)
+        for_ (at >>= Array.index offered) \item -> do
+          setSummary Nothing
           setArea ""
           setPeeking false
-          setHunt (Just { asked: item.id, answer: "", right, total })
+          setHunt (Just { asked: item.id, answer: "", score })
 
       switch toAtlas = do
         setSolo false
         setAtlas toAtlas
         setMuscle ""
         setHunt Nothing
+        setSummary Nothing
         setPeeking false
         setArea ""
         look false
@@ -236,7 +283,9 @@ mkAnatomy = do
       tappedZone id = case hunt of
         Just h
           | h.answer == "" -> do
-              setHunt (Just h { answer = id, right = if id == h.asked then h.right + 1 else h.right, total = h.total + 1 })
+              let miss = { key: Practice.zoneKey h.asked, label: areaName h.asked }
+              setHunt (Just h { answer = id, score = scored miss (id == h.asked) h.score })
+              remember miss (id == h.asked)
               for_ (region h.asked) \found -> look found.back
           | otherwise -> pure unit
         Nothing -> do
@@ -274,8 +323,44 @@ mkAnatomy = do
         , children: [ R.strong_ [ R.text title ], R.span_ [ R.text text ] ]
         }
 
+      next score again = if score.total < Practice.round then button "button" "Próxima" (again score) else empty
+
+      finish spatial score =
+        if score.total < Practice.round then empty
+        else button "button" "Ver resumo" do
+          setQuiz Nothing
+          setHunt Nothing
+          setPicked ""
+          setMuscle ""
+          setArea ""
+          setSummary (Just { spatial, score })
+
+      progress score = R.p { className: "anatomy-count", children: [ R.text ("Acertos: " <> show score.right <> " de " <> show score.total <> ", rodada de " <> show Practice.round) ] }
+
+      revisit miss =
+        case stripPrefix (Pattern "zone:") miss.key of
+          Just zone -> pickArea zone
+          Nothing -> for_ (Array.find (\part -> keyOf part == miss.key) listed) \part -> setPicked part.id
+
+      recap done = card
+        [ R.p { className: "anatomy-count", children: [ R.text "Fim da rodada" ] }
+        , R.h2_ [ R.text (show done.score.right <> " de " <> show done.score.total <> " certas") ]
+        , if Array.null done.score.missed then R.p_ [ R.text "Nenhum erro. Boa!" ]
+          else React.fragment
+            [ R.p_ [ R.text "Toque para rever na figura. O que você errou volta mais vezes no treino e entra no Revisar." ]
+            , R.div
+                { className: "anatomy-tags"
+                , children: Array.nubEq done.score.missed <#> \miss -> R.button { key: miss.key, type: "button", className: "anatomy-tag", onClick: handler_ (revisit miss), children: [ R.text miss.label ] }
+                }
+            ]
+        , actions
+            [ button "button" "Outra rodada" (if done.spatial then seek fresh else ask fresh)
+            , button "quiet" "Fechar" (setSummary Nothing)
+            ]
+        ]
+
       training q = card
-        [ R.p { className: "anatomy-count", children: [ R.text ("Acertos: " <> show q.right <> " de " <> show q.total) ] }
+        [ progress q.score
         , if q.answer == "" then empty
           else if q.answer == bare q.asked.name then verdict true "Certo!" (q.answer <> " está em verde.")
           else verdict false "Não foi dessa vez" ("O certo é " <> bare q.asked.name <> ", em verde. Em vermelho está " <> q.answer <> ", que você marcou.")
@@ -293,7 +378,8 @@ mkAnatomy = do
             }
           else empty
         , actions
-            [ if q.answer == "" then empty else button "button" "Próxima" (ask q.right q.total)
+            [ if q.answer == "" then empty else next q.score ask
+            , if q.answer == "" then empty else finish false q.score
             , button "quiet" "Encerrar treino" (setQuiz Nothing)
             ]
         ]
@@ -325,12 +411,12 @@ mkAnatomy = do
         Nothing | Just found <- inner ->
           [ R.h2_ [ R.text found.title ]
           , R.p_ [ R.text found.text ]
-          , actions [ button "button" "Treinar nomes" (ask 0 0), button "quiet" "Voltar ao corpo" (enter "") ]
+          , actions [ button "button" "Treinar nomes" (ask fresh), button "quiet" "Voltar ao corpo" (enter "") ]
           ]
         Nothing ->
           [ R.h2_ [ R.text "Toque em uma parte" ]
           , R.p_ [ R.text "Gire o corpo arrastando e aproxime com a rolagem ou com dois dedos." ]
-          , actions [ button "button" "Treinar nomes" (ask 0 0), button "quiet" "Seguir o alimento" start ]
+          , actions [ button "button" "Treinar nomes" (ask fresh), button "quiet" "Seguir o alimento" start ]
           ]
 
       drawn = mapping && flat
@@ -431,19 +517,20 @@ mkAnatomy = do
         , if query == "" then R.div { className: "anatomy-parts", children: map partTile groups } else empty
         , R.div { className: "anatomy-rows", children: map row hits }
         , if Array.null hits then R.p { className: "anatomy-count", children: [ R.text "Nada com esse nome." ] } else empty
-        , button "button anatomy-train" "Treinar onde fica" (seek 0 0)
+        , button "button anatomy-train" "Treinar onde fica" (seek fresh)
         ]
 
       regionPanel = case hunt of
         Just h -> card
-          [ R.p { className: "anatomy-count", children: [ R.text ("Acertos: " <> show h.right <> " de " <> show h.total) ] }
+          [ progress h.score
           , if h.answer == "" then empty
             else if h.answer == h.asked then verdict true "Certo!" (areaName h.asked <> " está em verde.")
             else verdict false "Não foi dessa vez" ("O certo está em verde. Em vermelho está " <> areaName h.answer <> ", onde você tocou.")
           , R.h2_ [ R.text ("Toque em: " <> areaName h.asked) ]
           , if h.answer == "" then R.p_ [ R.text "Vale tanto a figura da frente quanto a de costas." ] else empty
           , actions
-              [ if h.answer == "" then empty else button "button" "Próxima" (seek h.right h.total)
+              [ if h.answer == "" then empty else next h.score seek
+              , if h.answer == "" then empty else finish true h.score
               , button "quiet" "Encerrar treino" (setHunt Nothing)
               ]
           ]
@@ -468,7 +555,9 @@ mkAnatomy = do
                 , R.h2_ [ R.text muscle ]
                 , actions [ isolator ]
                 ]
-            | otherwise -> card browse
+            | otherwise -> case summary of
+                Just done | done.spatial -> recap done
+                _ -> card browse
 
       systemsPanel = R.div
         { className: "anatomy-systems"
@@ -478,7 +567,11 @@ mkAnatomy = do
                 { className: "anatomy-tabs"
                 , children: Array.cons (R.span { key: "inside", className: "anatomy-inside", children: [ R.text "Por dentro" ] }) $ insides <#> \inside -> pill inside.id inside.label (within == inside.id) (enter (if within == inside.id then "" else inside.id))
                 }
-            , maybe (maybe exploring walking stop) training quiz
+            , case quiz, stop, chosen, summary of
+                Just q, _, _, _ -> training q
+                Nothing, Just found, _, _ -> walking found
+                Nothing, Nothing, Nothing, Just done | not done.spatial -> recap done
+                _, _, _, _ -> exploring
             ]
         }
 

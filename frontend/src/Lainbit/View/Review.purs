@@ -11,6 +11,7 @@ import Data.String.CodeUnits as String
 import Effect (Effect)
 import Effect.Aff (Aff)
 import Foreign.Object as Object
+import Lainbit.Anatomy.Practice as Practice
 import Lainbit.Api as Api
 import Lainbit.Art (art)
 import Lainbit.Device as Device
@@ -22,7 +23,7 @@ import Lainbit.Look as Look
 import Lainbit.Markup as Markup
 import Lainbit.Memory as Memory
 import Lainbit.Outline as Outline
-import Lainbit.Route (Route(..), href)
+import Lainbit.Route (Corner(..), Route(..), href)
 import Lainbit.Stage as Stage
 import Lainbit.Types (Ahead, Card, Grade(..), Option, Roadmap, Topic)
 import Lainbit.View.Finish (Schedule)
@@ -77,7 +78,9 @@ mkReview = mkSheet >>= \sheetView -> mkSound >>= \soundView -> component "Review
   let begin queue = setLoaded (Just { queue, past: [], revealed: false, chosen: Nothing, sending: false, only: "" })
 
   useEffectOnce do
-    Api.run onError (append <$> (Api.pages >>= \written -> traverse (recallCard schedule (map _.name written)) recalls) <*> Api.dueCards) begin
+    book <- Practice.load
+    day <- Practice.today
+    Api.run onError (append <$> (Api.pages >>= \written -> traverse (recallCard schedule (map _.name written)) recalls) <*> Api.dueCards) (begin <<< (_ <> Practice.cards day book))
     pure (pure unit)
 
   let
@@ -96,11 +99,15 @@ mkReview = mkSheet >>= \sheetView -> mkSound >>= \soundView -> component "Review
 
     sendAnswer grade card session next = case card.topic of
       Just slug -> schedule.revise (recordRecall grade schedule.day slug) *> touch *> next 0
-      Nothing -> Api.run (failed session) (Api.review card.cardId grade) next
+      Nothing
+        | Practice.isCard card -> Practice.grade grade card *> touch *> next 0
+        | otherwise -> Api.run (failed session) (Api.review card.cardId grade) next
 
     sendBack { card, before } session next = case card.topic of
       Just slug -> for_ before (schedule.revise <<< restore slug) *> next 0
-      Nothing -> Api.run (failed session) (Api.takeBack card.cardId) next
+      Nothing
+        | Practice.isCard card -> Practice.restore card *> next 0
+        | otherwise -> Api.run (failed session) (Api.takeBack card.cardId) next
 
     actionsFor session card =
       { reveal: setLoaded (Just (session { revealed = true }))
@@ -342,7 +349,7 @@ missedList cards = R.section
     { key: card.cardId
     , children:
         [ R.div_ (Markup.render (body card.front))
-        , R.a { href: href (maybe (Page card.page) Topic card.topic), children: [ R.text (pageTitle card.page), Icon.arrow ] }
+        , R.a { href: href (if Practice.isCard card then Exam Anatomy else maybe (Page card.page) Topic card.topic), children: [ R.text (pageTitle card.page), Icon.arrow ] }
         ]
     }
 
@@ -397,7 +404,7 @@ cardView views plan schedule session card actions = R.div
               [ look.art
               , R.a
                   { className: "card-source"
-                  , href: href (maybe (Page card.page) (Topic <<< _.slug) topic)
+                  , href: href (if Practice.isCard card then Exam Anatomy else maybe (Page card.page) (Topic <<< _.slug) topic)
                   , children: [ Icon.page, R.text (maybe (pageTitle card.page) (const words.topicDone) topic) ]
                   }
               , R.div { className: if String.length shownFront > 90 then "card-front is-long" else "card-front", children: Markup.render (body shownFront) }
