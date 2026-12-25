@@ -9,6 +9,7 @@ import Data.Time.LocalTime (LocalTime (..), TimeOfDay (..))
 import Lainbit.Archive
 import Lainbit.Board (Board (..))
 import Lainbit.Essay (Essay (..), Theme (..))
+import Lainbit.Essay qualified as Essay
 import Lainbit.Exam qualified as Exam
 import Lainbit.Notes (Page (..))
 import Lainbit.Outline (Block (..))
@@ -42,8 +43,8 @@ spec = do
       unpack packed `shouldBe` Just [(one.path, Right one.content) | one <- entries]
     it "are told by their first letters" $ map isArchive [packed, "{}"] `shouldBe` [True, False]
     it "tell a damaged entry" $ do
-      let (before, after) = BS.breakSubstring "gua\n" packed
-      fmap (take 1) (unpack (before <> "gui\n" <> BS.drop 4 after))
+      let (start, rest) = BS.breakSubstring "gua\n" packed
+      fmap (take 1) (unpack (start <> "gui\n" <> BS.drop 4 rest))
         `shouldBe` Just [("Páginas/Água.md", Left Broken)]
     it "are nothing when cut short" $ unpack (BS.take 40 packed) `shouldBe` Nothing
 
@@ -85,12 +86,12 @@ spec = do
       let theirs = emptyProgress {topics = Map.fromList [("a", TopicProgress (Just Studying) Set.empty)]}
       progressOf emptyProgress theirs `shouldBe` theirs
     it "keeps the longer of two drafts" $ do
-      let plan text = Exam.blank {Exam.essays = [essay {text}]}
+      let plan text = Exam.blank {Exam.essays = [essay {Essay.text = text}]}
           texts own copy = [one.text | one <- (planOf (plan own) (plan copy)).essays]
       texts "O país" "O país seco" `shouldBe` ["O país seco"]
       texts "O país seco" "O país" `shouldBe` ["O país seco"]
       texts "Outro" "O país" `shouldBe` ["Outro", "O país"]
     it "changes nothing the second time" $ do
       let own = Exam.blank {Exam.started = Just today, Exam.essays = [essay]}
-          copy = Exam.blank {Exam.essays = [essay {text = "Outro"}]}
+          copy = Exam.blank {Exam.essays = [essay {Essay.text = "Outro"}]}
       planOf (planOf own copy) copy `shouldBe` planOf own copy
